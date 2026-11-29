@@ -261,7 +261,10 @@ def render(p, pages):
   <meta property="og:locale" content="{'fr_FR' if lang == 'fr' else 'en_GB'}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/fonts/source-serif-4-latin-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css?v={CSS_V}">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -269,7 +272,7 @@ def render(p, pages):
 <body>
   <a class="skip" href="#contenu">{t['skip']}</a>
   <header class="site-header"><div class="wrap">
-    <a class="brand" href="{t['home']}"><svg class="logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="#a8432a"><rect x="10" y="10" width="20" height="20"/><rect x="10" y="10" width="20" height="20" transform="rotate(45 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#e0b25c"/></svg>Morocco Fan Guide</a>
+    <a class="brand" href="{t['home']}"><svg class="logo" width="30" height="30" viewBox="0 0 256 256" aria-hidden="true"><path fill="#A8432A" fill-rule="evenodd" d="M24,203 V113 A60,60 0 0 1 128,72.21 A60,60 0 0 1 232,113 V203 Z M56,203 V113 A28,28 0 0 1 112,113 V203 Z M144,203 V113 A28,28 0 0 1 200,113 V203 Z"/></svg>Morocco Fan Guide</a>
     {lang_link}
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="burger" aria-hidden="true"></span>Menu</button>
     <nav class="nav" id="nav">{nav}</nav>

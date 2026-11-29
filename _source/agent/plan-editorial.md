@@ -74,3 +74,9 @@ Ordre de travail :
 5. Chaque lundi : relevé Search Console dans stats-gsc.md (étape 5 bis de la routine, non faite depuis le 02/11).
 
 Consigne d'abdallah du 21/11 : il n'écrit pas de vécu et rien n'est publié sans lui. Donc aucun nouvel article, les 4 brouillons bloqués restent en brouillon. Sites inclus : moroccofanguide.com, spfdkimdmarc.com, wp-doctor.net.
+
+## Décision d'abdallah du 21/11 (remplace sa consigne plus haut) : aucun blocage de publication
+Plus aucune publication n'attend son vécu ni une action de sa part. Il n'écrit pas de vécu.
+Le vécu vient de sources tierces datées et citées (blogs, forums, Reddit, YouTube ; skill lived-experience-sources, outils/sources_vecu.py), jamais inventé.
+Si un fait reste contradictoire ou sans source, on le dit dans l'article (fourchette, « selon X en 2025 ») ou on le laisse de côté : on ne bloque pas la page.
+Les 4 brouillons (Sète–Tanger, Chefchaouen, Essaouira, aéroport) sont à terminer et publier sur cette base.
