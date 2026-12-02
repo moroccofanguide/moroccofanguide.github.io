@@ -56,6 +56,16 @@ T = {
         'months': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     },
 }
+# Icônes d'onglets au trait (même épaisseur, même grille 24 px), dessinées pour ce site
+TAB_ICONS = {
+    'home': '<path d="M4 11.5 12 5l8 6.500V19a1 1 0 0 1-1 1h-4v-5.500H9V20H5a1 1 0 0 1-1-1z"/>',
+    'boat': '<path d="M3 16.500 4.500 12h15L21 16.500M12 12V4.500l4.500 3.500H12M3 20c1.500 0 1.500-1 3-1s1.500 1 3 1 1.500-1 3-1 1.500 1 3 1 1.500-1 3-1 1.500 1 3 1"/>',
+    'arch': '<path d="M5 20V11a7 7 0 0 1 14 0v9M9 20v-6a3 3 0 0 1 6 0v6M3 20h18"/>',
+    'pin': '<path d="M12 21s6.500-5.700 6.500-11A6.500 6.500 0 0 0 5.500 10C5.500 15.300 12 21 12 21zM12 12.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/>',
+    'cup': '<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.500c0 3 1.500 4.500 4 4.700M16 6h3.500c0 3-1.500 4.500-4 4.700M12 13v4M8.500 20h7M10 17h4"/>',
+}
+TAB_KEYS = ['boat', 'arch', 'pin', 'cup']
+TAB_HOME = {'fr': 'Accueil', 'en': 'Home'}
 e = html.escape
 
 
@@ -189,7 +199,12 @@ def render(p, pages):
     url = DOMAIN + p['path']
     used = []
     fr_path, en_path = (p['path'], p['alt']) if lang == 'fr' else (p['alt'], p['path'])
-    nav = ''.join(f'<a href="{h}">{e(l)}</a>' for h, l in t['nav'])
+    def tab(h, l, k, cls=''):
+        cur = ' aria-current="page"' if (h == p['path'] or (k != 'home' and l == p.get('crumb'))) else ''
+        return (f'<a{(" class=" + chr(34) + cls + chr(34)) if cls else ""} href="{h}" data-tab="{k}"{cur}><svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+                f'{TAB_ICONS[k]}</svg><span class="t-lab">{e(l)}</span></a>')
+    nav = (tab(t['home'], TAB_HOME[lang], 'home', 'nav-home')
+           + ''.join(tab(h, l, k) for (h, l), k in zip(t['nav'], TAB_KEYS)) + '<span class="t-pill" aria-hidden="true"></span>')
     other_lang = 'en' if lang == 'fr' else 'fr'
     lang_link = f'<a class="lang" href="{p["alt"]}" hreflang="{other_lang}" lang="{other_lang}">{t["other"]}</a>'
     articles = by_date(q for q in pages if q['lang'] == lang and q['type'] == 'article')
@@ -287,7 +302,22 @@ def render(p, pages):
     </div>
     <div class="legal"><div class="wrap">{t['indep']}</div></div>
   </footer>
-  <script>(function(){{var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');document.documentElement.classList.add('js');var c=document.querySelector('.s-copy');if(c&&navigator.clipboard){{c.hidden=false;c.addEventListener('click',function(){{navigator.clipboard.writeText(c.dataset.url).then(function(){{var l=c.querySelector('span');l.textContent=c.dataset.done;c.classList.add('ok')}})}})}}b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}})}})();</script>
+  <script>(function(){{var d=document,de=d.documentElement,b=d.querySelector('.menu-btn'),n=d.getElementById('nav');de.classList.add('js');
+var c=d.querySelector('.s-copy');if(c&&navigator.clipboard){{c.hidden=false;c.addEventListener('click',function(){{if(c.classList.contains('busy'))return;c.classList.add('busy');navigator.clipboard.writeText(c.dataset.url).then(function(){{var l=c.querySelector('span');l.textContent=c.dataset.done;c.classList.add('ok')}}).then(function(){{c.classList.remove('busy')}},function(){{c.classList.remove('busy')}})}})}}
+b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
+var m=matchMedia('(prefers-reduced-motion: reduce)').matches,P=n.querySelector('.t-pill'),T=[].slice.call(n.querySelectorAll('a')),H=location.pathname;
+function cur(){{var h=location.hash,a=null;T.forEach(function(x){{if(h&&x.getAttribute('href').split('#')[1]==h.slice(1)&&x.pathname==H)a=x}});if(!a)a=n.querySelector('a[aria-current]')||(H==T[0].pathname?T[0]:null);return a}}
+function go(a,still){{T.forEach(function(x){{x.classList.toggle('on',x==a)}});if(!a)return;P.classList.toggle('still',!!still);P.style.width=a.offsetWidth+'px';P.style.transform='translateX('+a.offsetLeft+'px)'}}
+function follow(a){{var t=performance.now(),x=parseFloat((P.style.transform.match(/-?[0-9.]+/)||[a.offsetLeft])[0]),w=parseFloat(P.style.width)||a.offsetWidth;(function f(){{var k=m?1:.22;x+=(a.offsetLeft-x)*k;w+=(a.offsetWidth-w)*k;P.style.width=w+'px';P.style.transform='translateX('+x+'px)';if(performance.now()-t<520)requestAnimationFrame(f);else{{P.style.width=a.offsetWidth+'px';P.style.transform='translateX('+a.offsetLeft+'px)'}}}})()}}
+function place(a,still){{go(a,true);follow(a);try{{sessionStorage.setItem('mfgTab',T.indexOf(a))}}catch(x){{}}}}
+var a=cur(),pv=null;try{{pv=T[+sessionStorage.getItem('mfgTab')]}}catch(x){{}}
+if(a){{if(pv&&pv!=a&&!m){{go(pv,true);requestAnimationFrame(function(){{requestAnimationFrame(function(){{place(a,false)}})}})}}else place(a,true)}}
+setTimeout(function(){{var q=cur();if(q)go(q,true)}},450);addEventListener('resize',function(){{var q=cur();if(q)go(q,true)}});addEventListener('hashchange',function(){{var q=cur();if(q)place(q,false)}});
+T.forEach(function(x){{x.addEventListener('click',function(){{place(x,false)}})}});
+function lz(i){{if(i.complete)return;i.classList.add('lz');var f=function(){{i.classList.remove('lz');i.classList.add('lz-ok')}};i.addEventListener('load',f);i.addEventListener('error',f)}}
+[].forEach.call(d.images,lz);
+if('IntersectionObserver' in window&&!m){{var io=new IntersectionObserver(function(es){{es.forEach(function(x){{if(x.isIntersecting){{x.target.classList.add('in');io.unobserve(x.target)}}}})}},{{rootMargin:'0px 0px -6% 0px'}}),k=0;[].forEach.call(d.querySelectorAll('.post,.city'),function(x){{var r=x.getBoundingClientRect();if(r.top>innerHeight){{x.classList.add('rv');x.style.setProperty('--d',(k++%3)*.08+'s');io.observe(x)}}}})}}
+}})();</script>
 {webmcp(pages) if p['type'] == 'home' else ''}</body>
 </html>
 '''
