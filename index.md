@@ -14,6 +14,16 @@ Venir au Maroc, s'y déplacer, profiter des villes et préparer la Coupe du mond
 
 ## Derniers articles
 
+[![Les remparts et la citadelle d'Essaouira face à l'océan](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/essaouira/)
+
+Marrakech
+
+### [Essaouira depuis Marrakech](https://moroccofanguide.com/essaouira/)
+
+Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
+
+3 décembre 2026 · 3 min de lecture
+
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/quad-agafay-marrakech/)
 
 Marrakech
@@ -112,7 +122,7 @@ Marrakech
 
 Jemaa el-Fna, souks, Koutoubia, palais de la Bahia, jardin Majorelle, médersa Ben Youssef : que voir à Marrakech et comment organiser 2-3 jours.
 
-21 octobre 2026 · 8 min de lecture
+3 décembre 2026 · 8 min de lecture
 
 [![Ferry rapide à quai dans le port de Tarifa, avant le départ pour Tanger](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/traversee-bateau-espagne-maroc/)
 
@@ -132,7 +142,7 @@ Marrakech
 
 Agafay, Ourika, Imlil, Ouzoud, Essaouira, Aït-Ben-Haddou, Merzouga : quelle excursion choisir depuis Marrakech et combien de temps prévoir.
 
-17 octobre 2026 · 5 min de lecture
+3 décembre 2026 · 5 min de lecture
 
 ## Les villes à suivre pour 2030
 

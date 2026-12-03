@@ -188,7 +188,7 @@ def share_bar(p, t, url):
             + a('whatsapp', 'WhatsApp', f'https://wa.me/?text={msg}')
             + a('facebook', 'Facebook', f'https://www.facebook.com/sharer/sharer.php?u={fb}')
             + a('telegram', 'Telegram', f'https://t.me/share/url?url={fb}&text={quote(t["share_msg"])}')
-            + f'<a class="s-mail" href="mailto:?subject={quote(p["title"])}&body={msg}">{ico("mail")}<span>{x["mail"]}</span></a>'
+            + f'<!--email_off--><a class="s-mail" href="mailto:?subject={quote(p["title"])}&body={msg}">{ico("mail")}<span>{x["mail"]}</span></a><!--/email_off-->'
             + f'<button type="button" class="s-copy" hidden data-url="{e(url)}" data-done="{x["done"]}">{ico("link")}<span>{x["copy"]}</span></button>'
             + '</p></aside>')
 

@@ -3,7 +3,7 @@
 > Agafay, Ourika, Imlil, Ouzoud, Essaouira, Aït-Ben-Haddou, Merzouga : quelle excursion choisir depuis Marrakech et combien de temps prévoir.
 
 URL: https://moroccofanguide.com/excursions-depuis-marrakech/  
-Mis à jour: 2026-10-17
+Mis à jour: 2026-12-03
 
 Marrakech est une base idéale pour découvrir le sud du Maroc : en moins d'une heure de route, on passe de la médina au désert de pierre d'Agafay ou aux premiers villages de l'Atlas. Voici les excursions les plus intéressantes, classées par durée, avec ce qu'il faut savoir pour bien choisir. Pour visiter la ville elle-même, voir notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
 
@@ -52,7 +52,7 @@ Ces chutes d'environ 110 mètres sont parmi les plus spectaculaires du Maroc. On
 
 ### Essaouira
 
-Changement total d'ambiance sur la côte atlantique : remparts face à l'océan, port de pêche animé, médina inscrite au patrimoine mondial de l'UNESCO et vent qui attire les surfeurs. L'aller-retour dans la journée est faisable, mais une nuit sur place permet de profiter de la ville au calme, après le départ des excursions.
+Changement total d'ambiance sur la côte atlantique : remparts face à l'océan, port de pêche animé, médina inscrite au patrimoine mondial de l'UNESCO et vent qui attire les surfeurs. L'aller-retour dans la journée est faisable, mais une nuit sur place permet de profiter de la ville au calme, après le départ des excursions. Détails dans notre guide [Essaouira depuis Marrakech](https://moroccofanguide.com/essaouira/).
 
 ### Aït-Ben-Haddou et Ouarzazate
 

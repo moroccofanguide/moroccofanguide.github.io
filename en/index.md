@@ -14,6 +14,16 @@ Getting to Morocco, getting around, enjoying the cities and preparing for the 20
 
 ## Latest articles
 
+[![The ramparts and citadel of Essaouira facing the ocean](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/en/essaouira/)
+
+Marrakech
+
+### [Essaouira from Marrakech](https://moroccofanguide.com/en/essaouira/)
+
+Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
+
+3 December 2026 · 3 min read
+
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/quad-biking-agafay-marrakech/)
 
 Marrakech
@@ -112,7 +122,7 @@ Marrakech
 
 Jemaa el-Fna, the souks, Koutoubia, Bahia Palace, Majorelle Garden, Ben Youssef Madrasa: what to see in Marrakech and how to plan 2 to 3 days.
 
-21 October 2026 · 7 min read
+3 December 2026 · 7 min read
 
 [![Fast ferry docked in Tarifa harbour before leaving for Tangier](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/en/ferry-spain-morocco/)
 
@@ -132,7 +142,7 @@ Marrakech
 
 Agafay, Ourika, Imlil, Ouzoud, Essaouira, Aït-Ben-Haddou, Merzouga: which trip to choose from Marrakech and how long to allow.
 
-17 October 2026 · 4 min read
+3 December 2026 · 4 min read
 
 ## Cities to watch for 2030
 

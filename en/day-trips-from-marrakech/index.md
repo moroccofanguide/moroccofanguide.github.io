@@ -3,7 +3,7 @@
 > Agafay, Ourika, Imlil, Ouzoud, Essaouira, Aït-Ben-Haddou, Merzouga: which trip to choose from Marrakech and how long to allow.
 
 URL: https://moroccofanguide.com/en/day-trips-from-marrakech/  
-Updated: 2026-10-17
+Updated: 2026-12-03
 
 Marrakech is a perfect base for exploring southern Morocco: in under an hour you can swap the medina for the stony Agafay desert or the first villages of the Atlas. Here are the best excursions, sorted by length, with what you need to know to choose well. For the city itself, see our guide to [things to do in Marrakech](https://moroccofanguide.com/en/things-to-do-in-marrakech/).
 
@@ -52,7 +52,7 @@ At around 110 metres, these falls are among the most spectacular in Morocco. A p
 
 ### Essaouira
 
-A complete change of mood on the Atlantic coast: ramparts facing the ocean, a lively fishing port, a UNESCO-listed medina and the wind that draws surfers. A same-day return is doable, but a night there lets you enjoy the town in peace once the day-trippers have left.
+A complete change of mood on the Atlantic coast: ramparts facing the ocean, a lively fishing port, a UNESCO-listed medina and the wind that draws surfers. A same-day return is doable, but a night there lets you enjoy the town in peace once the day-trippers have left. Details in our guide to [Essaouira from Marrakech](https://moroccofanguide.com/en/essaouira/).
 
 ### Aït-Ben-Haddou and Ouarzazate
 

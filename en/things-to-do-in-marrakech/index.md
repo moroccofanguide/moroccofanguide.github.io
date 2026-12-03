@@ -3,7 +3,7 @@
 > Jemaa el-Fna, the souks, Koutoubia, Bahia Palace, Majorelle Garden, Ben Youssef Madrasa: what to see in Marrakech and how to plan 2 to 3 days.
 
 URL: https://moroccofanguide.com/en/things-to-do-in-marrakech/  
-Updated: 2026-10-21
+Updated: 2026-12-03
 
 Marrakech is Morocco's most visited city, and it is easy to see why: a UNESCO-listed medina, palaces with carved cedar ceilings, colourful gardens and a main square, Jemaa el-Fna, that hardly ever sleeps. Here are the must-sees, grouped by area to save time, plus a plan for two or three days.
 
@@ -103,7 +103,7 @@ Partner links: if you book through them, we earn a small commission at no extra 
 
 - **Day 1 – Northern medina:** Ben Youssef Madrasa in the morning, the souks, lunch, Le Jardin Secret, then Jemaa el-Fna at sunset.
 - **Day 2 – Kasbah and new town:** Bahia Palace at opening time, El Badi Palace, the Saadian Tombs, then Majorelle Garden and the YSL Museum in the late afternoon (booked slot), and the Koutoubia on the way back.
-- **Day 3 – Out of town:** a trip to the Ourika valley, Imlil or Essaouira, or an evening in Agafay (see [our day-trip guide](https://moroccofanguide.com/en/day-trips-from-marrakech/)).
+- **Day 3 – Out of town:** a trip to the Ourika valley, Imlil or [Essaouira](https://moroccofanguide.com/en/essaouira/), or an evening in Agafay (see [our day-trip guide](https://moroccofanguide.com/en/day-trips-from-marrakech/)).
 
 **Tip:** group your visits by area. The kasbah (Bahia, El Badi, Saadian Tombs) is easy on foot in one morning; Majorelle Garden is further away in the new town, so take a petit taxi.
 

@@ -3,7 +3,7 @@
 > Jemaa el-Fna, souks, Koutoubia, palais de la Bahia, jardin Majorelle, médersa Ben Youssef : que voir à Marrakech et comment organiser 2-3 jours.
 
 URL: https://moroccofanguide.com/que-faire-a-marrakech/  
-Mis à jour: 2026-10-21
+Mis à jour: 2026-12-03
 
 Marrakech est la ville la plus visitée du Maroc, et l'on comprend vite pourquoi : une médina classée au patrimoine mondial de l'UNESCO, des palais aux plafonds de cèdre sculpté, des jardins colorés et une place, Jemaa el-Fna, qui ne s'endort presque jamais. Voici les incontournables, regroupés par quartier pour gagner du temps, et un programme pour deux ou trois jours.
 
@@ -103,7 +103,7 @@ Liens partenaires : si vous réservez par ce biais, nous touchons une petite com
 
 - **Jour 1 – Médina nord :** médersa Ben Youssef le matin, souks, déjeuner, Jardin Secret, puis Jemaa el-Fna au coucher du soleil.
 - **Jour 2 – Kasbah et ville nouvelle :** palais de la Bahia dès l'ouverture, palais El Badi, tombeaux saadiens, puis jardin Majorelle et musée YSL en fin d'après-midi (créneau réservé), et la Koutoubia en rentrant.
-- **Jour 3 – Hors de la ville :** une excursion à l'Ourika, à Imlil ou à Essaouira, ou une soirée à Agafay (voir [notre guide des excursions](https://moroccofanguide.com/excursions-depuis-marrakech/)).
+- **Jour 3 – Hors de la ville :** une excursion à l'Ourika, à Imlil ou à [Essaouira](https://moroccofanguide.com/essaouira/), ou une soirée à Agafay (voir [notre guide des excursions](https://moroccofanguide.com/excursions-depuis-marrakech/)).
 
 **Astuce :** regroupez les visites par quartier. La kasbah (Bahia, El Badi, tombeaux saadiens) se fait à pied en une matinée ; le jardin Majorelle est plus loin, en ville nouvelle : prenez un petit taxi.
 
