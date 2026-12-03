@@ -119,7 +119,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; colo
 @media (max-width: 760px) {
   .posts { display: block; margin-top: 18px; }
   .post { display: grid; grid-template-columns: 104px 1fr; column-gap: 14px; align-items: start; padding: 16px 0; border-top: 1px solid var(--line); }
-  .post .post-img { grid-row: 1 / span 3; border-radius: 14px; }
+  .post .post-img { grid-row: 1 / span 4; border-radius: 14px; }
+  .post > :not(.post-img) { grid-column: 2; }
   .post .post-img img { aspect-ratio: 1 / 1; }
   .post .kicker { margin: 0 0 4px; font-size: .68rem; }
   .post h3 { font-size: 1.05rem; line-height: 1.25; margin: 0 0 4px; }
