@@ -5,7 +5,7 @@
 URL: https://moroccofanguide.com/en/day-trips-from-marrakech/  
 Updated: 2026-12-03
 
-Marrakech is a perfect base for exploring southern Morocco: in under an hour you can swap the medina for the stony Agafay desert or the first villages of the Atlas. Here are the best excursions, sorted by length, with what you need to know to choose well. For the city itself, see our guide to [things to do in Marrakech](https://moroccofanguide.com/en/things-to-do-in-marrakech/).
+Marrakech is a perfect base for exploring southern Morocco: in under an hour you can swap the medina for the stony Agafay desert or the first villages of the Atlas. Here are 7 excursions, sorted by length, with what you need to know to choose well. For the city itself, see our guide to [things to do in Marrakech](https://moroccofanguide.com/en/things-to-do-in-marrakech/).
 
 **In this guide**
 
@@ -73,9 +73,9 @@ For real sand dunes you need to go much further. Zagora, about a day's drive awa
 
 Book a day trip
 
-- [All day trips from Marrakech](https://www.getyourguide.com/marrakech-l208/) — Ourika, Imlil, Ouzoud, Ait Ben Haddou, Merzouga desert
-- [Agafay Desert](https://www.getyourguide.com/agafay-desert-l166143/) — sunset, camel ride, quad biking and dinner in a tent
-- [Essaouira day trip](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — return transport from Marrakech
+- [See day trips from Marrakech on GetYourGuide](https://www.getyourguide.com/marrakech-l208/) — Ourika, Imlil, Ouzoud, Ait Ben Haddou, Merzouga desert
+- [See Agafay activities on GetYourGuide](https://www.getyourguide.com/agafay-desert-l166143/) — sunset, camel ride, quad biking and dinner in a tent
+- [See Essaouira day trips on GetYourGuide](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — return transport from Marrakech
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

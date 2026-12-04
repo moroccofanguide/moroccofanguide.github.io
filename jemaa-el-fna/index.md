@@ -82,9 +82,9 @@ Ce qu'on en retient : fixez le prix avant toute photo, ou passez votre chemin, e
 
 Réserver autour de Jemaa el-Fna
 
-- [Visites culinaires de Jemaa el-Fna](https://www.getyourguide.com/jemaa-el-fnaa-l3600/food-drinks-tc103/) — dégustations aux stands du soir avec un guide local
-- [Visites qui partent de la place](https://www.getyourguide.com/jemaa-el-fnaa-l3600/) — médina, souks, médersa Ben Youssef
-- [Riads et hôtels à Marrakech](https://www.booking.com/city/ma/marrakech.fr.html) — dormir dans la médina, à quelques minutes de la place
+- [Voir les visites culinaires de Jemaa el-Fna sur GetYourGuide](https://www.getyourguide.com/jemaa-el-fnaa-l3600/food-drinks-tc103/) — dégustations aux stands du soir avec un guide local
+- [Voir les visites au départ de la place sur GetYourGuide](https://www.getyourguide.com/jemaa-el-fnaa-l3600/) — médina, souks, médersa Ben Youssef
+- [Voir les riads et hôtels de Marrakech sur Booking.com](https://www.booking.com/city/ma/marrakech.fr.html) — dormir dans la médina, à quelques minutes de la place
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

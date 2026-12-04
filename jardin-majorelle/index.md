@@ -68,8 +68,8 @@ Ce qu'on en retient : réservez le premier créneau, arrivez un peu avant l'heur
 
 Organiser sa journée à Marrakech
 
-- [Visites guidées et activités à Marrakech](https://www.getyourguide.com/fr-fr/marrakech-l208/) — médina, souks, cuisine, excursions
-- [Riads et hôtels à Marrakech](https://www.booking.com/city/ma/marrakech.fr.html) — à Guéliz près du jardin ou dans la médina
+- [Voir les visites guidées à Marrakech sur GetYourGuide](https://www.getyourguide.com/fr-fr/marrakech-l208/) — médina, souks, cuisine, excursions
+- [Voir les riads et hôtels de Marrakech sur Booking.com](https://www.booking.com/city/ma/marrakech.fr.html) — à Guéliz près du jardin ou dans la médina
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous. Le billet d'entrée du Jardin Majorelle, lui, s'achète sur sa billetterie officielle.
 

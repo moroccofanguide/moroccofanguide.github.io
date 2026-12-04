@@ -64,7 +64,7 @@ Sète is France's main passenger port for Morocco. The crossing takes about 35 t
 
 Where to sleep on arrival
 
-- [Hotels in Tangier](https://www.booking.com/city/ma/tangier.en-gb.html) — handy after a late crossing to Tanger Ville or Tanger Med
+- [See Tangier hotels on Booking.com](https://www.booking.com/city/ma/tangier.en-gb.html) — handy after a late crossing to Tanger Ville or Tanger Med
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

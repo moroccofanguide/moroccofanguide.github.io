@@ -95,8 +95,8 @@ Don't be afraid to complain: in Morocco, tourists are taken seriously. For anyth
 
 Evenings out in Marrakech
 
-- [Tours and activities in Marrakech](https://www.getyourguide.com/marrakech-l208/): evening food tours, the medina with an official guide, dinner shows
-- [Hotels and riads in Marrakech](https://www.booking.com/city/ma/marrakech.en-gb.html): to walk out in the evening, stay near Jemaa el-Fna or in Gueliz
+- [See Marrakech tours on GetYourGuide](https://www.getyourguide.com/marrakech-l208/): evening food tours, the medina with an official guide, dinner shows
+- [See Marrakech hotels and riads on Booking.com](https://www.booking.com/city/ma/marrakech.en-gb.html): to walk out in the evening, stay near Jemaa el-Fna or in Gueliz
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

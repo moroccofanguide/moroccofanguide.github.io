@@ -95,8 +95,8 @@ N'ayez pas peur de réclamer : au Maroc, les touristes sont pris au sérieux. Po
 
 Sortir le soir à Marrakech
 
-- [Activités et visites guidées à Marrakech](https://www.getyourguide.com/fr-fr/marrakech-l208/) : visites gastronomiques du soir, médina avec un guide officiel, dîners-spectacles
-- [Hôtels et riads à Marrakech](https://www.booking.com/city/ma/marrakech.fr.html) : pour sortir le soir à pied, privilégiez un logement proche de Jemaa el-Fna ou à Guéliz
+- [Voir les visites guidées à Marrakech sur GetYourGuide](https://www.getyourguide.com/fr-fr/marrakech-l208/) : visites gastronomiques du soir, médina avec un guide officiel, dîners-spectacles
+- [Voir les hôtels et riads de Marrakech sur Booking.com](https://www.booking.com/city/ma/marrakech.fr.html) : pour sortir le soir à pied, privilégiez un logement proche de Jemaa el-Fna ou à Guéliz
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

@@ -96,9 +96,9 @@ Pour vous faire une idée des prix du quotidien (thé, café, taxi), voir notre 
 
 Visiter les souks avec un guide
 
-- [Visites guidées des souks de Marrakech](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — balades de 2 à 3 h avec un guide local, en groupe ou en privé
-- [Visites de la médina](https://www.getyourguide.com/medina-marrakech-l104985/) — souks, médersa Ben Youssef, Jardin Secret
-- [Riads et hôtels à Marrakech](https://www.booking.com/city/ma/marrakech.fr.html) — dormir dans la médina pour rejoindre les souks à pied
+- [Voir les visites guidées des souks sur GetYourGuide](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — balades de 2 à 3 h avec un guide local, en groupe ou en privé
+- [Voir les visites de la médina sur GetYourGuide](https://www.getyourguide.com/medina-marrakech-l104985/) — souks, médersa Ben Youssef, Jardin Secret
+- [Voir les riads et hôtels de Marrakech sur Booking.com](https://www.booking.com/city/ma/marrakech.fr.html) — dormir dans la médina pour rejoindre les souks à pied
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

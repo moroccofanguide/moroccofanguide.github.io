@@ -96,9 +96,9 @@ For everyday prices (tea, coffee, taxis), see our page on [prices in Morocco](ht
 
 Explore the souks with a guide
 
-- [Guided tours of the Marrakech souks](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — 2 to 3 hour walks with a local guide, shared or private
-- [Medina tours](https://www.getyourguide.com/medina-marrakech-l104985/) — souks, Ben Youssef Madrasa, Le Jardin Secret
-- [Riads and hotels in Marrakech](https://www.booking.com/city/ma/marrakech.en-gb.html) — stay in the medina and walk to the souks
+- [See guided souk tours on GetYourGuide](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — 2 to 3 hour walks with a local guide, shared or private
+- [See medina tours on GetYourGuide](https://www.getyourguide.com/medina-marrakech-l104985/) — souks, Ben Youssef Madrasa, Le Jardin Secret
+- [See Marrakech riads and hotels on Booking.com](https://www.booking.com/city/ma/marrakech.en-gb.html) — stay in the medina and walk to the souks
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

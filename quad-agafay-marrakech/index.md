@@ -65,8 +65,8 @@ Deux récits récents donnent une idée du ressenti. [Un couple parti en sortie 
 
 Réserver une sortie en quad
 
-- [Activités dans le désert d'Agafay](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, dromadaire au coucher du soleil, dîner sous la tente
-- [Toutes les excursions depuis Marrakech](https://www.getyourguide.com/fr-fr/marrakech-l208/) — pour comparer avec l'Ourika, Imlil ou Essaouira
+- [Voir les activités à Agafay sur GetYourGuide](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, dromadaire au coucher du soleil, dîner sous la tente
+- [Voir les excursions depuis Marrakech sur GetYourGuide](https://www.getyourguide.com/fr-fr/marrakech-l208/) — pour comparer avec l'Ourika, Imlil ou Essaouira
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

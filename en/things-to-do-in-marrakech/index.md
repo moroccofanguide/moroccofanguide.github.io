@@ -5,7 +5,7 @@
 URL: https://moroccofanguide.com/en/things-to-do-in-marrakech/  
 Updated: 2026-12-03
 
-Marrakech is Morocco's most visited city, and it is easy to see why: a UNESCO-listed medina, palaces with carved cedar ceilings, colourful gardens and a main square, Jemaa el-Fna, that hardly ever sleeps. Here are the must-sees, grouped by area to save time, plus a plan for two or three days.
+Marrakech is Morocco's most visited city, and it is easy to see why: a UNESCO-listed medina, palaces with carved cedar ceilings, colourful gardens and a main square, Jemaa el-Fna, that hardly ever sleeps. Here are 10 places to see, grouped by area to save time, plus a plan for two or three days.
 
 **In this guide**
 
@@ -93,9 +93,9 @@ The Menara Gardens, with their large pool and pavilion facing the Atlas, are at 
 
 Book in Marrakech
 
-- [Tours and activities in Marrakech](https://www.getyourguide.com/marrakech-l208/) — guided medina walks, hammams, cooking classes, balloon flights, most with free cancellation
-- [Guided souk tour](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — 2 to 3 hours with a local guide, so you don't get lost or fall for fake guides
-- [Hotels and riads in Marrakech](https://www.booking.com/city/ma/marrakech.en-gb.html) — stay in the medina to walk everywhere, or in Gueliz and Hivernage for a quieter base
+- [See Marrakech tours on GetYourGuide](https://www.getyourguide.com/marrakech-l208/) — guided medina walks, hammams, cooking classes, balloon flights, most with free cancellation
+- [See guided souk tours on GetYourGuide](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — 2 to 3 hours with a local guide, so you don't get lost or fall for fake guides
+- [See Marrakech hotels and riads on Booking.com](https://www.booking.com/city/ma/marrakech.en-gb.html) — stay in the medina to walk everywhere, or in Gueliz and Hivernage for a quieter base
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

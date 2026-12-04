@@ -10,7 +10,7 @@ A practical guide, written from Morocco
 
 # Morocco for visitors and football fans
 
-Getting to Morocco, getting around, enjoying the cities and preparing for the 2030 World Cup: concrete, checked and up-to-date advice.
+13 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one showing its update date.
 
 ## Latest articles
 
@@ -142,7 +142,7 @@ Marrakech
 
 Agafay, Ourika, Imlil, Ouzoud, Essaouira, Aït-Ben-Haddou, Merzouga: which trip to choose from Marrakech and how long to allow.
 
-3 December 2026 · 4 min read
+3 December 2026 · 5 min read
 
 ## Cities to watch for 2030
 
@@ -158,7 +158,7 @@ Morocco co-hosts the tournament with Spain and Portugal. Cities, stadiums, trans
 
 ## About us
 
-Morocco Fan Guide is an independent guide run by a football fan who lives in Morocco. Our goal: useful, checked and up-to-date information, in English and French.
+Morocco Fan Guide is an independent guide run by a football fan who lives in Morocco. Every guide comes in English and French and shows its update date. The site is free, with no account and no form.
 
 ---
 

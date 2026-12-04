@@ -68,8 +68,8 @@ The takeaway: book the first slot, arrive a little early, and accept that the ga
 
 Plan your day in Marrakech
 
-- [Guided tours and activities in Marrakech](https://www.getyourguide.com/marrakech-l208/) — medina, souks, cooking, day trips
-- [Riads and hotels in Marrakech](https://www.booking.com/city/ma/marrakech.en-gb.html) — in Gueliz near the garden or in the medina
+- [See guided tours in Marrakech on GetYourGuide](https://www.getyourguide.com/marrakech-l208/) — medina, souks, cooking, day trips
+- [See Marrakech riads and hotels on Booking.com](https://www.booking.com/city/ma/marrakech.en-gb.html) — in Gueliz near the garden or in the medina
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you. The Jardin Majorelle entry ticket itself is bought on its official ticket office.
 

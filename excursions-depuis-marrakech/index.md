@@ -5,7 +5,7 @@
 URL: https://moroccofanguide.com/excursions-depuis-marrakech/  
 Mis à jour: 2026-12-03
 
-Marrakech est une base idéale pour découvrir le sud du Maroc : en moins d'une heure de route, on passe de la médina au désert de pierre d'Agafay ou aux premiers villages de l'Atlas. Voici les excursions les plus intéressantes, classées par durée, avec ce qu'il faut savoir pour bien choisir. Pour visiter la ville elle-même, voir notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
+Marrakech est une base idéale pour découvrir le sud du Maroc : en moins d'une heure de route, on passe de la médina au désert de pierre d'Agafay ou aux premiers villages de l'Atlas. Voici 7 excursions, classées par durée, avec ce qu'il faut savoir pour bien choisir. Pour visiter la ville elle-même, voir notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
 
 **Au sommaire**
 
@@ -73,9 +73,9 @@ Pour les vraies dunes de sable, il faut aller beaucoup plus loin. Zagora, à env
 
 Réserver une excursion
 
-- [Toutes les excursions depuis Marrakech](https://www.getyourguide.com/fr-fr/marrakech-l208/) — Ourika, Imlil, Ouzoud, Aït-Ben-Haddou, désert de Merzouga
-- [Le désert d'Agafay](https://www.getyourguide.com/agafay-desert-l166143/) — coucher de soleil, dromadaire, quad et dîner sous la tente
-- [Essaouira à la journée](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — aller-retour avec transport depuis Marrakech
+- [Voir les excursions depuis Marrakech sur GetYourGuide](https://www.getyourguide.com/fr-fr/marrakech-l208/) — Ourika, Imlil, Ouzoud, Aït-Ben-Haddou, désert de Merzouga
+- [Voir les activités à Agafay sur GetYourGuide](https://www.getyourguide.com/agafay-desert-l166143/) — coucher de soleil, dromadaire, quad et dîner sous la tente
+- [Voir les journées à Essaouira sur GetYourGuide](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — aller-retour avec transport depuis Marrakech
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

@@ -10,7 +10,7 @@ Guide pratique, écrit depuis le Maroc
 
 # Le Maroc pour les visiteurs et les supporters
 
-Venir au Maroc, s'y déplacer, profiter des villes et préparer la Coupe du monde 2030 : des conseils concrets, vérifiés et mis à jour.
+13 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
 
 ## Derniers articles
 
@@ -158,7 +158,7 @@ Le Maroc coorganise le tournoi avec l'Espagne et le Portugal. Villes, stades, tr
 
 ## Qui sommes-nous ?
 
-Morocco Fan Guide est un guide indépendant tenu par un passionné de football qui vit au Maroc. Notre objectif : des informations utiles, vérifiées et mises à jour, en français et en anglais.
+Morocco Fan Guide est un guide indépendant tenu par un passionné de football qui vit au Maroc. Chaque guide existe en français et en anglais et affiche sa date de mise à jour. Le site est gratuit, sans compte ni formulaire.
 
 ---
 

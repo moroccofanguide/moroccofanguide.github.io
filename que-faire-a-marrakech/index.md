@@ -5,7 +5,7 @@
 URL: https://moroccofanguide.com/que-faire-a-marrakech/  
 Mis à jour: 2026-12-03
 
-Marrakech est la ville la plus visitée du Maroc, et l'on comprend vite pourquoi : une médina classée au patrimoine mondial de l'UNESCO, des palais aux plafonds de cèdre sculpté, des jardins colorés et une place, Jemaa el-Fna, qui ne s'endort presque jamais. Voici les incontournables, regroupés par quartier pour gagner du temps, et un programme pour deux ou trois jours.
+Marrakech est la ville la plus visitée du Maroc, et l'on comprend vite pourquoi : une médina classée au patrimoine mondial de l'UNESCO, des palais aux plafonds de cèdre sculpté, des jardins colorés et une place, Jemaa el-Fna, qui ne s'endort presque jamais. Voici 10 lieux à voir, regroupés par quartier pour gagner du temps, et un programme pour deux ou trois jours.
 
 **Au sommaire**
 
@@ -93,9 +93,9 @@ Les jardins de la Ménara, avec leur grand bassin et leur pavillon face à l'Atl
 
 Réserver à Marrakech
 
-- [Visites et activités à Marrakech](https://www.getyourguide.com/fr-fr/marrakech-l208/) — visite guidée de la médina, hammam, cours de cuisine, montgolfière, avec annulation gratuite sur la plupart des offres
-- [Visite guidée des souks](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — 2 à 3 h avec un guide local pour ne pas se perdre et éviter les faux guides
-- [Hôtels et riads à Marrakech](https://www.booking.com/city/ma/marrakech.fr.html) — dormir dans la médina pour tout faire à pied, ou à Guéliz et l'Hivernage pour plus de calme
+- [Voir les visites à Marrakech sur GetYourGuide](https://www.getyourguide.com/fr-fr/marrakech-l208/) — visite guidée de la médina, hammam, cours de cuisine, montgolfière, avec annulation gratuite sur la plupart des offres
+- [Voir les visites guidées des souks sur GetYourGuide](https://www.getyourguide.com/marrakesh-l208/markets-bazaars-souks-tc260/) — 2 à 3 h avec un guide local pour ne pas se perdre et éviter les faux guides
+- [Voir les hôtels et riads de Marrakech sur Booking.com](https://www.booking.com/city/ma/marrakech.fr.html) — dormir dans la médina pour tout faire à pied, ou à Guéliz et l'Hivernage pour plus de calme
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

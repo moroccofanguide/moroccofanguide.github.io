@@ -54,9 +54,9 @@ La plage est large, mais le vent souffle souvent fort. C'est un atout pour le ki
 
 Réserver Essaouira
 
-- [Excursions à Essaouira depuis Marrakech](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — aller-retour avec transport
-- [Activités à Essaouira](https://www.getyourguide.com/essaouira-l877/) — visites et sorties sur place
-- [Hébergements à Essaouira](https://www.booking.com/city/ma/essaouira.html) — riads dans la médina et hôtels près de la plage
+- [Voir les excursions à Essaouira depuis Marrakech sur GetYourGuide](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — aller-retour avec transport
+- [Voir les activités à Essaouira sur GetYourGuide](https://www.getyourguide.com/essaouira-l877/) — visites et sorties sur place
+- [Voir les hébergements à Essaouira sur Booking.com](https://www.booking.com/city/ma/essaouira.html) — riads dans la médina et hôtels près de la plage
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

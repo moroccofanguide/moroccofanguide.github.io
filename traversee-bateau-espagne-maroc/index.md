@@ -64,7 +64,7 @@ Le port de Sète est le principal port français de passagers vers le Maroc. La 
 
 Dormir à l'arrivée
 
-- [Hôtels à Tanger](https://www.booking.com/city/ma/tangier.fr.html) — pratique après une traversée tardive vers Tanger Ville ou Tanger Med
+- [Voir les hôtels à Tanger sur Booking.com](https://www.booking.com/city/ma/tangier.fr.html) — pratique après une traversée tardive vers Tanger Ville ou Tanger Med
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

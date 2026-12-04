@@ -54,9 +54,9 @@ The beach is wide, but the wind is often strong. That is great for kitesurfing a
 
 Book Essaouira
 
-- [Essaouira day trips from Marrakech](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — return transport included
-- [Things to do in Essaouira](https://www.getyourguide.com/essaouira-l877/) — tours and activities on the spot
-- [Places to stay in Essaouira](https://www.booking.com/city/ma/essaouira.html) — riads in the medina and hotels near the beach
+- [See Essaouira day trips from Marrakech on GetYourGuide](https://www.getyourguide.com/marrakesh-l208/day-trips-tc360/essaouira-tl877/) — return transport included
+- [See things to do in Essaouira on GetYourGuide](https://www.getyourguide.com/essaouira-l877/) — tours and activities on the spot
+- [See places to stay in Essaouira on Booking.com](https://www.booking.com/city/ma/essaouira.html) — riads in the medina and hotels near the beach
 
 Partner links: if you book through them we earn a small commission, at no extra cost to you.
 

@@ -65,8 +65,8 @@ Two recent accounts give an idea of the experience. [A couple on a group outing]
 
 Book a quad ride
 
-- [Activities in the Agafay desert](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, sunset camel ride, dinner in a tent
-- [All excursions from Marrakech](https://www.getyourguide.com/marrakech-l208/) — to compare with the Ourika, Imlil or Essaouira
+- [See Agafay activities on GetYourGuide](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, sunset camel ride, dinner in a tent
+- [See excursions from Marrakech on GetYourGuide](https://www.getyourguide.com/marrakech-l208/) — to compare with the Ourika, Imlil or Essaouira
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

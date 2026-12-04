@@ -81,9 +81,9 @@ Des voyageurs rapportent des expériences contrastées. [Un récit d'excursion �
 
 Réserver à Agafay
 
-- [Activités dans le désert d'Agafay](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, dromadaire au coucher du soleil, dîner sous la tente, avec transport depuis Marrakech sur la plupart des offres
-- [Toutes les activités à Marrakech](https://www.getyourguide.com/fr-fr/marrakech-l208/) — pour combiner Agafay avec une visite de la médina, un hammam ou une autre excursion
-- [Hôtels et riads à Marrakech](https://www.booking.com/city/ma/marrakech.fr.html) — une base pratique pour une soirée à Agafay
+- [Voir les activités à Agafay sur GetYourGuide](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, dromadaire au coucher du soleil, dîner sous la tente, avec transport depuis Marrakech sur la plupart des offres
+- [Voir les activités à Marrakech sur GetYourGuide](https://www.getyourguide.com/fr-fr/marrakech-l208/) — pour combiner Agafay avec une visite de la médina, un hammam ou une autre excursion
+- [Voir les hôtels et riads de Marrakech sur Booking.com](https://www.booking.com/city/ma/marrakech.fr.html) — une base pratique pour une soirée à Agafay
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

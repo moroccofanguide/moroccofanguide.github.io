@@ -82,9 +82,9 @@ The takeaway: agree on a price before any photo, or simply walk on, and arrive b
 
 Book around Jemaa el-Fna
 
-- [Jemaa el-Fna food tours](https://www.getyourguide.com/jemaa-el-fnaa-l3600/food-drinks-tc103/) — tastings at the night stalls with a local guide
-- [Tours starting from the square](https://www.getyourguide.com/jemaa-el-fnaa-l3600/) — medina, souks, Ben Youssef Madrasa
-- [Riads and hotels in Marrakech](https://www.booking.com/city/ma/marrakech.en-gb.html) — stay in the medina, a few minutes from the square
+- [See Jemaa el-Fna food tours on GetYourGuide](https://www.getyourguide.com/jemaa-el-fnaa-l3600/food-drinks-tc103/) — tastings at the night stalls with a local guide
+- [See tours starting from the square on GetYourGuide](https://www.getyourguide.com/jemaa-el-fnaa-l3600/) — medina, souks, Ben Youssef Madrasa
+- [See Marrakech riads and hotels on Booking.com](https://www.booking.com/city/ma/marrakech.en-gb.html) — stay in the medina, a few minutes from the square
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 

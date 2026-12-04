@@ -35,7 +35,7 @@ T = {
                 ('/#villes', 'Les villes'), ('/#cdm2030', '2030')],
         'other': 'EN', 'crumb_home': 'Accueil', 'updated': 'Mis à jour le', 'published': 'Publié le', 'by': 'Par la rédaction de Morocco Fan Guide',
         'photo': 'Photo', 'photos': 'Crédits photo', 'read': 'min de lecture', 'share': 'Utile à un proche qui voyage ? Envoie-lui ce guide', 'share_msg': 'Ce guide pourrait t\'aider :',
-        'f_about': ('Morocco Fan Guide', "Guide indépendant tenu par un passionné de football qui vit au Maroc : des conseils pratiques, vérifiés et mis à jour."),
+        'f_about': ('Morocco Fan Guide', "Guide indépendant tenu par un passionné de football qui vit au Maroc. Gratuit, en français et en anglais, avec la date de mise à jour sur chaque guide."),
         'f_links': 'À lire', 'f_info': 'Transparence', 'about': ('/a-propos/', 'À propos'), 'privacy': ('/confidentialite/', 'Confidentialité'),
         'indep': 'Site indépendant, sans lien avec la FIFA, la Fédération royale marocaine de football ni les organisateurs du tournoi.',
         'aff': "Certains liens peuvent être des liens affiliés : si vous réservez par leur intermédiaire, nous pouvons recevoir une commission, sans surcoût pour vous.",
@@ -48,7 +48,7 @@ T = {
                 ('/en/#cities', 'Cities'), ('/en/#wc2030', '2030')],
         'other': 'FR', 'crumb_home': 'Home', 'updated': 'Updated', 'published': 'Published', 'by': 'By the Morocco Fan Guide team',
         'photo': 'Photo', 'photos': 'Photo credits', 'read': 'min read', 'share': 'Know someone travelling? Send them this guide', 'share_msg': 'This guide might help you:',
-        'f_about': ('Morocco Fan Guide', 'An independent guide run by a football fan who lives in Morocco: practical, checked and up-to-date advice.'),
+        'f_about': ('Morocco Fan Guide', 'An independent guide run by a football fan who lives in Morocco. Free, in English and French, with the update date on every guide.'),
         'f_links': 'Read next', 'f_info': 'Transparency', 'about': ('/en/about/', 'About'), 'privacy': ('/en/privacy/', 'Privacy'),
         'indep': 'Independent website, not affiliated with FIFA, the Royal Moroccan Football Federation or the tournament organisers.',
         'aff': 'Some links may be affiliate links: if you book through them, we may earn a commission at no extra cost to you.',
@@ -209,7 +209,8 @@ def render(p, pages):
     lang_link = f'<a class="lang" href="{p["alt"]}" hreflang="{other_lang}" lang="{other_lang}">{t["other"]}</a>'
     articles = by_date(q for q in pages if q['lang'] == lang and q['type'] == 'article')
     links = ''.join(f'<li><a href="{q["path"]}">{e(q.get("short", q["title"]))}</a></li>' for q in articles)
-    body = p['body'].replace('[[articles]]', cards(p, pages, used) if '[[articles]]' in p['body'] else '')
+    nb = str(sum(q['lang'] == lang and q['type'] == 'article' for q in pages))
+    body = p['body'].replace('[[nb]]', nb).replace('[[articles]]', cards(p, pages, used) if '[[articles]]' in p['body'] else '')
     body = re.sub(r'\[\[img:([a-z0-9-]+)(?:\|([a-z -]+))?\]\]',
                   lambda m: img(m.group(1), lang, used, m.group(2) or '', big='big' in (m.group(2) or ''),
                                 eager='eager' in (m.group(2) or '')), body)

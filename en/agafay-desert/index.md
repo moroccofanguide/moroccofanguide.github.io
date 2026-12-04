@@ -81,9 +81,9 @@ Travellers report mixed experiences. [One visitor on a day trip](https://www.pos
 
 Book in Agafay
 
-- [Agafay Desert activities](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, sunset camel ride, dinner in a tent, most with transport from Marrakech
-- [All activities in Marrakech](https://www.getyourguide.com/marrakech-l208/) — combine Agafay with a medina tour, a hammam or another day trip
-- [Hotels and riads in Marrakech](https://www.booking.com/city/ma/marrakech.en-gb.html) — a handy base for an evening in Agafay
+- [See Agafay activities on GetYourGuide](https://www.getyourguide.com/agafay-desert-l166143/) — quad, buggy, sunset camel ride, dinner in a tent, most with transport from Marrakech
+- [See Marrakech activities on GetYourGuide](https://www.getyourguide.com/marrakech-l208/) — combine Agafay with a medina tour, a hammam or another day trip
+- [See Marrakech hotels and riads on Booking.com](https://www.booking.com/city/ma/marrakech.en-gb.html) — a handy base for an evening in Agafay
 
 Partner links: if you book through them, we earn a small commission at no extra cost to you.
 
