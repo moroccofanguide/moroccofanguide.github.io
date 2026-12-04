@@ -12,6 +12,8 @@ A practical guide, written from Morocco
 
 13 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one showing its update date.
 
+[See the 13 guides](#guides)
+
 ## Latest articles
 
 [![The ramparts and citadel of Essaouira facing the ocean](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/en/essaouira/)

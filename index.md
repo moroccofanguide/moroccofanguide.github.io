@@ -12,6 +12,8 @@ Guide pratique, écrit depuis le Maroc
 
 13 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
 
+[Voir les 13 guides](#guides)
+
 ## Derniers articles
 
 [![Les remparts et la citadelle d'Essaouira face à l'océan](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/essaouira/)

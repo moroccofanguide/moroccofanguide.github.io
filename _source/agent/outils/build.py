@@ -215,6 +215,8 @@ def render(p, pages):
                   lambda m: img(m.group(1), lang, used, m.group(2) or '', big='big' in (m.group(2) or ''),
                                 eager='eager' in (m.group(2) or '')), body)
     p['md'] = markdown(p, body)
+    # Encadré de réservation : la description d'un lien est un texte à part, petit, sous le lien (après le Markdown, inchangé)
+    body = re.sub(r'<aside class="book">.*?</aside>', lambda m: re.sub(r'</a> — (.*?)</li>', r'</a> <span class="book-d">\1</span></li>', m.group(0), flags=re.S), body, flags=re.S)
     hero = IMAGES[p['image']]
     ld = {'@context': 'https://schema.org', 'inLanguage': lang, 'url': url, 'description': p['description'],
           'image': DOMAIN + hero['file']}
