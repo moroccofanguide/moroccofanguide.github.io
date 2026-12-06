@@ -162,6 +162,8 @@ Le Maroc coorganise le tournoi avec l'Espagne et le Portugal. Villes, stades, tr
 
 Morocco Fan Guide est un guide indépendant tenu par un passionné de football qui vit au Maroc. Chaque guide existe en français et en anglais et affiche sa date de mise à jour. Le site est gratuit, sans compte ni formulaire.
 
+Retrouvez-nous aussi sur [Instagram](https://www.instagram.com/moroccofanguide/) et sur [Facebook](https://www.facebook.com/moroccofanguide).
+
 ---
 
 Certains liens peuvent être des liens affiliés : si vous réservez par leur intermédiaire, nous pouvons recevoir une commission, sans surcoût pour vous.

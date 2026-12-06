@@ -162,6 +162,8 @@ Morocco co-hosts the tournament with Spain and Portugal. Cities, stadiums, trans
 
 Morocco Fan Guide is an independent guide run by a football fan who lives in Morocco. Every guide comes in English and French and shows its update date. The site is free, with no account and no form.
 
+You can also find us on [Instagram](https://www.instagram.com/moroccofanguide/) and [Facebook](https://www.facebook.com/moroccofanguide).
+
 ---
 
 Some links may be affiliate links: if you book through them, we may earn a commission at no extra cost to you.
