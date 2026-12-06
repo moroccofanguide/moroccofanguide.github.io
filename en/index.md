@@ -10,11 +10,21 @@ A practical guide, written from Morocco
 
 # Morocco for visitors and football fans
 
-13 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one showing its update date.
+14 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one showing its update date.
 
-[See the 13 guides](#guides)
+[See the 14 guides](#guides)
 
 ## Latest articles
+
+[![The ksar of Aït-Ben-Haddou, a fortified earthen village by the river](https://moroccofanguide.com/img/benhaddou-500.jpg)](https://moroccofanguide.com/en/morocco-road-trip/)
+
+Getting there
+
+### [Morocco road trip: itineraries](https://moroccofanguide.com/en/morocco-road-trip/)
+
+Morocco road trip by rental car: three itineraries travellers describe, distances, realistic average speed, police checks and parking. Dated 2025 testimonies.
+
+6 December 2026 · 3 min read
 
 [![The ramparts and citadel of Essaouira facing the ocean](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/en/essaouira/)
 

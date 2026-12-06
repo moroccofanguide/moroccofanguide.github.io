@@ -10,11 +10,21 @@ Guide pratique, écrit depuis le Maroc
 
 # Le Maroc pour les visiteurs et les supporters
 
-13 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
+14 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
 
-[Voir les 13 guides](#guides)
+[Voir les 14 guides](#guides)
 
 ## Derniers articles
+
+[![Le ksar d'Aït-Ben-Haddou, village fortifié en terre au bord de l'oued](https://moroccofanguide.com/img/benhaddou-500.jpg)](https://moroccofanguide.com/road-trip-maroc/)
+
+Venir au Maroc
+
+### [Road trip au Maroc : itinéraires](https://moroccofanguide.com/road-trip-maroc/)
+
+Road trip au Maroc en voiture de location : trois itinéraires évoqués par des voyageurs, distances, vitesse moyenne réaliste, contrôles de police et parkings. Témoignages datés de 2025.
+
+6 décembre 2026 · 3 min de lecture
 
 [![Les remparts et la citadelle d'Essaouira face à l'océan](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/essaouira/)
 
