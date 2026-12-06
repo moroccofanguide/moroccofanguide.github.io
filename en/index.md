@@ -24,7 +24,7 @@ Marrakech
 
 Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
 
-3 December 2026 · 3 min read
+6 December 2026 · 4 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/quad-biking-agafay-marrakech/)
 

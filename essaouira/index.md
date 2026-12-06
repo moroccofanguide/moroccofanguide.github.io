@@ -3,7 +3,7 @@
 > Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
 URL: https://moroccofanguide.com/essaouira/  
-Mis à jour: 2026-12-03
+Mis à jour: 2026-12-06
 
 Depuis Marrakech, comptez environ 3 heures de route pour rejoindre Essaouira, en bus, en grand taxi privé ou en excursion organisée. La journée est faisable, mais courte : avec une nuit sur place, vous profitez vraiment de la médina, du port et de la plage.
 
@@ -13,7 +13,8 @@ Depuis Marrakech, comptez environ 3 heures de route pour rejoindre Essaouira, en
 2. [Une journée ou une nuit ?](#s2)
 3. [Que faire à Essaouira](#s3)
 4. [Vent, plage et baignade](#s4)
-5. [Questions fréquentes](#faq)
+5. [Ce que racontent les voyageurs](#s5)
+6. [Questions fréquentes](#faq)
 
 ## Aller à Essaouira depuis Marrakech
 
@@ -51,6 +52,14 @@ Chaque année en juin, le Festival Gnaoua et musiques du monde anime la ville. L
 ## Vent, plage et baignade
 
 La plage est large, mais le vent souffle souvent fort. C'est un atout pour le kitesurf et la planche à voile, moins pour bronzer. Une famille venue en juin 2025 [décrit une plage très ventée et une eau froide](https://allergytraveller.com/essaouira-in-a-day). Une autre raconte que [les enfants se sont tout de même baignés en octobre](https://oureverywhereview.com/?p=2376), dans une eau fraîche. Emportez un coupe-vent, même en été, et respectez les consignes de baignade sur place.
+
+## Ce que racontent les voyageurs
+
+Les récits de voyageurs récents se ressemblent. La route paraît plus longue que prévu : [deux familles parties à 8 h 30 en grand taxi privé ont mis plus d'une heure rien que pour sortir de Marrakech](https://oureverywhereview.com/?p=2376) et ont trouvé la journée trop courte. Une autre famille, en juin 2025, a payé environ 100 £ pour un taxi privé à quatre, et [conseille plutôt de rester deux jours](https://allergytraveller.com/essaouira-in-a-day).
+
+Sur place, le vent est la première chose que l'on remarque, dès l'arrivée selon [un visiteur venu en octobre 2025](https://bewilderedinmorocco.com/is-essaouira-worth-visiting-a-windy-atlantic-gem/), qui compte environ 3 h de bus depuis Marrakech. La médina se parcourt en quelques heures, les commerçants y sont décrits comme peu insistants, et un autre récit garde un bon souvenir du poisson grillé au port. Deux à trois jours leur semblent un bon rythme.
+
+Ce sont des témoignages, pas des mesures : les prix cités datent de juin et d'octobre 2025 et peuvent avoir changé.
 
 Réserver Essaouira
 

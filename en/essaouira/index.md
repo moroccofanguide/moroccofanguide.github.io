@@ -3,7 +3,7 @@
 > Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
 
 URL: https://moroccofanguide.com/en/essaouira/  
-Updated: 2026-12-03
+Updated: 2026-12-06
 
 Allow about 3 hours to get from Marrakech to Essaouira, by bus, private grand taxi or organised tour. A day trip works but feels short: with a night there you can properly enjoy the medina, the port and the beach.
 
@@ -13,7 +13,8 @@ Allow about 3 hours to get from Marrakech to Essaouira, by bus, private grand ta
 2. [Day trip or overnight?](#s2)
 3. [What to do in Essaouira](#s3)
 4. [Wind, beach and swimming](#s4)
-5. [Frequently asked questions](#faq)
+5. [What travellers report](#s5)
+6. [Frequently asked questions](#faq)
 
 ## Getting from Marrakech to Essaouira
 
@@ -51,6 +52,14 @@ Every June the Gnaoua and World Music Festival takes over the town. The 28th edi
 ## Wind, beach and swimming
 
 The beach is wide, but the wind is often strong. That is great for kitesurfing and windsurfing, less so for sunbathing. A family visiting in June 2025 [describe a very windy beach and cold water](https://allergytraveller.com/essaouira-in-a-day). Another say [their children still swam in October](https://oureverywhereview.com/?p=2376), in chilly water. Bring a windproof layer, even in summer, and follow local swimming advice.
+
+## What travellers report
+
+Recent traveller accounts tell a similar story. The road feels longer than planned: [two families who left at 8:30 in a private grand taxi spent over an hour just getting out of Marrakech](https://oureverywhereview.com/?p=2376) and found the day too short. Another family, in June 2025, paid about £100 for a private taxi for four and [suggest staying two days instead](https://allergytraveller.com/essaouira-in-a-day).
+
+On the ground, the wind is the first thing people notice, from the moment they arrive according to [a visitor in October 2025](https://bewilderedinmorocco.com/is-essaouira-worth-visiting-a-windy-atlantic-gem/), who counts about 3 hours by bus from Marrakech. The medina can be walked in a few hours, sellers are described as not very pushy, and another account has fond memories of grilled fish at the port. Two to three days feels like the right pace to them.
+
+These are testimonies, not measurements: the prices quoted date from June and October 2025 and may have changed.
 
 Book Essaouira
 

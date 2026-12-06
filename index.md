@@ -24,7 +24,7 @@ Marrakech
 
 Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
-3 décembre 2026 · 3 min de lecture
+6 décembre 2026 · 4 min de lecture
 
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/quad-agafay-marrakech/)
 
