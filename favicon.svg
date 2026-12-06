@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img"><title>Morocco Fan Guide</title>
-<rect width="256" height="256" rx="52" fill="#1F3D36"/>
-<g transform="translate(128 128) scale(0.78) translate(-128 -128)"><path fill="#E0B25C" fill-rule="evenodd" d="M21,205 V115 A64,64 0 0 1 128,67.6 A64,64 0 0 1 235,115 V205 Z M63,205 V115 A22,22 0 0 1 107,115 V205 Z M149,205 V115 A22,22 0 0 1 193,115 V205 Z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" ><rect x="0" y="0" width="256" height="256" rx="58" fill="#1F3D36"/><path d="M62 206 L62 76 L128 150 L194 76" fill="none" stroke="#F6F2EC" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 0)"/><circle cx="194" cy="200" r="24" fill="#E0B25C"/><circle cx="194" cy="200" r="9" fill="#1F3D36"/></svg>

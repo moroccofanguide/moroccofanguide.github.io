@@ -244,7 +244,7 @@ img { background: var(--sand); }
 /* Reste, partout : marque, menu, surtitres, fil d'Ariane, date, sommaire, crédits */
 .brand { font-size: 1.08rem; color: var(--muted); }
 .logo { width: 24px; height: 24px; }
-.logo path { fill: var(--faint); }
+.logo { opacity: .8; }
 .nav a, .lang { color: var(--muted); font-size: .76rem; }
 .nav a:hover, .lang:hover { color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
