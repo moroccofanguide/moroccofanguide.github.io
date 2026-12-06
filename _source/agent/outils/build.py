@@ -206,7 +206,10 @@ def render(p, pages):
     nav = (tab(t['home'], TAB_HOME[lang], 'home', 'nav-home')
            + ''.join(tab(h, l, k) for (h, l), k in zip(t['nav'], TAB_KEYS)) + '<span class="t-pill" aria-hidden="true"></span>')
     other_lang = 'en' if lang == 'fr' else 'fr'
-    lang_link = f'<a class="lang" href="{p["alt"]}" hreflang="{other_lang}" lang="{other_lang}">{t["other"]}</a>'
+    lang_lab = {'en': 'Passer le site en anglais', 'fr': 'Switch the site to French'}[other_lang]
+    lang_link = (f'<div class="lang-switch" role="group" aria-label="{"Langue" if lang == "fr" else "Language"}">'
+                 f'<span class="lang-opt on" lang="{lang}" aria-current="true">{lang.upper()}</span>'
+                 f'<a class="lang-opt" href="{p["alt"]}" hreflang="{other_lang}" lang="{other_lang}" aria-label="{lang_lab}">{other_lang.upper()}</a></div>')
     articles = by_date(q for q in pages if q['lang'] == lang and q['type'] == 'article')
     links = ''.join(f'<li><a href="{q["path"]}">{e(q.get("short", q["title"]))}</a></li>' for q in articles)
     nb = str(sum(q['lang'] == lang and q['type'] == 'article' for q in pages))
