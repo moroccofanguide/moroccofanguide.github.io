@@ -1,4 +1,4 @@
-# Morocco Fan Guide – Le Maroc pour les visiteurs et les supporters
+# Guide Maroc Coupe du monde 2030 : visiteurs et supporters
 
 > Guide pratique du Maroc : traversée en bateau depuis l'Espagne ou la France, excursions, grandes villes et Coupe du monde 2030.
 
@@ -8,7 +8,7 @@ URL: https://moroccofanguide.com/
 
 Guide pratique, écrit depuis le Maroc
 
-# Le Maroc pour les visiteurs et les supporters
+# Guide Maroc Coupe du monde 2030 : visiteurs et supporters
 
 14 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
 
@@ -22,7 +22,7 @@ Venir au Maroc
 
 ### [Road trip au Maroc : itinéraires](https://moroccofanguide.com/road-trip-maroc/)
 
-Road trip au Maroc en voiture de location : trois itinéraires évoqués par des voyageurs, distances, vitesse moyenne réaliste, contrôles de police et parkings. Témoignages datés de 2025.
+Road trip au Maroc en voiture de location : trois itinéraires, distances, vitesse moyenne réaliste, contrôles de police et parkings, selon des voyageurs.
 
 6 décembre 2026 · 3 min de lecture
 

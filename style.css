@@ -374,3 +374,7 @@ a.lang-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px
   .lang-switch { order: 0; margin-left: 0; margin-right: 0; }
   .lang-opt { min-width: 44px; height: 36px; }
 }
+
+/* Bande d'expression clé (accueil) */
+.topband { margin: 0; background: #1F3D36; color: #F6F2EC; font-size: 14px; line-height: 1.4; padding: 6px 0; text-align: center; }
+.topband .wrap { display: block; }
