@@ -1,4 +1,4 @@
-# Guide Maroc Coupe du monde 2030 : visiteurs et supporters
+# Bateau Espagne Maroc, excursions et villes : le guide pratique
 
 > Guide pratique du Maroc : traversée en bateau depuis l'Espagne ou la France, excursions, grandes villes et Coupe du monde 2030.
 
@@ -8,7 +8,7 @@ URL: https://moroccofanguide.com/
 
 Guide pratique, écrit depuis le Maroc
 
-# Guide Maroc Coupe du monde 2030 : visiteurs et supporters
+# Bateau Espagne Maroc, excursions et villes : le guide pratique
 
 14 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
 

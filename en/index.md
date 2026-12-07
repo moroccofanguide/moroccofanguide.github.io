@@ -1,4 +1,4 @@
-# Morocco World Cup 2030 guide for visitors and football fans
+# Ferry Spain to Morocco, day trips and cities: the practical guide
 
 > Practical Morocco guide: ferry from Spain or France, day trips, the main cities and the 2030 World Cup.
 
@@ -8,7 +8,7 @@ URL: https://moroccofanguide.com/en/
 
 A practical guide, written from Morocco
 
-# Morocco World Cup 2030 guide for visitors and football fans
+# Ferry Spain to Morocco, day trips and cities: the practical guide
 
 14 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one showing its update date.
 
