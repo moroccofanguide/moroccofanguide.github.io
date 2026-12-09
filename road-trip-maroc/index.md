@@ -1,6 +1,6 @@
 # Road trip au Maroc : itinéraires, distances et temps de route
 
-> Road trip au Maroc en voiture de location : trois itinéraires évoqués par des voyageurs, distances, vitesse moyenne réaliste, contrôles de police et parkings. Témoignages datés de 2025.
+> Road trip au Maroc en voiture de location : trois itinéraires, distances, vitesse moyenne réaliste, contrôles de police et parkings, selon des voyageurs.
 
 URL: https://moroccofanguide.com/road-trip-maroc/  
 Mis à jour: 2026-12-06
