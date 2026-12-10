@@ -33,3 +33,11 @@ le relancer après une régénération par build.py n'est pas utile et peut cré
 3. Générer : depuis `_source/agent/`, `python3 outils/build.py` écrit dans `_source/agent/site/` ; copier ce dossier à la
    racine du dépôt (sans supprimer `_source/`).
 4. Committer la source et le site dans le même commit.
+
+## Règles du site
+
+### Taille minimale du texte (2026-12-07, abdallah : « texte trop petit ici!!! »)
+- Aucun texte visible sous **14 px** servis (0,875 rem), sur PC comme sur téléphone, dans toutes les langues : catégories, dates, légendes, crédits photo, pied de page, mentions, onglets, boutons, formulaires.
+- Cartes d'articles : catégorie ≥ 14 px, date et temps de lecture ≥ 14,4 px, extrait ≥ 15 px, titre ≥ 16,8 px. Texte courant des articles ≥ 16 px.
+- Dans `static/style.css`, jamais de `font-size` sous `.875rem`, jamais en px sous 14. Une page ou un contenu avec son propre style (ex. vérificateur de taxi) suit la même règle.
+- **Contrôle** (avant et après chaque changement de style ou de gabarit) : `node outils/controle-tailles.js https://moroccofanguide.com` (toutes les pages du sitemap, 320/390/1280 px, hors cache). Sort « OK » ou la liste des textes trop petits. À lancer aussi à J+1 et J+3.

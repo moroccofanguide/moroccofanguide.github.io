@@ -258,6 +258,7 @@ def render(p, pages):
                    + '</p></div>')
     fq = faq(p['body'], lang) if p['type'] == 'article' else None
     faq_ld = f'  <script type="application/ld+json">{json.dumps(fq, ensure_ascii=False)}</script>\n' if fq else ''
+    band = f'<p class="topband"><span class="wrap">{e(p["band"])}</span></p>\n  ' if p.get('band') else ''
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -282,9 +283,9 @@ def render(p, pages):
   <meta property="og:locale" content="{'fr_FR' if lang == 'fr' else 'en_GB'}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/favicon-b.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-b.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon-b.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/fonts/source-serif-4-latin-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css?v={CSS_V}">
@@ -292,8 +293,8 @@ def render(p, pages):
 {faq_ld}</head>
 <body>
   <a class="skip" href="#contenu">{t['skip']}</a>
-  <header class="site-header"><div class="wrap">
-    <a class="brand" href="{t['home']}"><svg class="logo" width="30" height="30" viewBox="0 0 256 256" aria-hidden="true"><path fill="#A8432A" fill-rule="evenodd" d="M24,203 V113 A60,60 0 0 1 128,72.21 A60,60 0 0 1 232,113 V203 Z M56,203 V113 A28,28 0 0 1 112,113 V203 Z M144,203 V113 A28,28 0 0 1 200,113 V203 Z"/></svg>Morocco Fan Guide</a>
+  {band}<header class="site-header"><div class="wrap">
+    <a class="brand" href="{t['home']}"><svg class="logo" width="30" height="30" viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="58" fill="#1F3D36"/><path d="M62 206 L62 76 L128 150 L194 76" fill="none" stroke="#F6F2EC" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 0)"/><circle cx="194" cy="200" r="24" fill="#E0B25C"/><circle cx="194" cy="200" r="9" fill="#1F3D36"/></svg>Morocco Fan Guide</a>
     {lang_link}
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="burger" aria-hidden="true"></span>Menu</button>
     <nav class="nav" id="nav">{nav}</nav>

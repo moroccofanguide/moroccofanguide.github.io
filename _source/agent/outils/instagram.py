@@ -103,21 +103,16 @@ def reel_ig():
         raise SystemExit(f'Reel déjà publié sur Instagram le {deja[cle]["date"]}')
     leg = legende_texte()
     lang = 'fr' if re.search(r'[éèàùç]| le | la | les ', leg) else 'en'
-    leg = f"{leg}\n\n{BIO[lang]}\n\n{TAGS[lang]}"
-    taille = os.path.getsize(mp4)
-    print(f'Reel : {mp4} ({taille // 1024} Ko)\nLégende :\n' + leg)
+    leg = f"{leg}\n\n{BIO[lang]}"
+    # L'API Instagram Login exige une adresse publique : le fichier est hébergé sur le site (static/video/, voir publier.py).
+    nom = os.path.basename(mp4)
+    url = DOMAIN + '/video/' + nom
+    print('Reel :', url, '\nLégende :\n' + leg)
     if '--essai' in sys.argv:
         return
-    c = graph('POST', str(CONF['user_id']) + '/media', media_type='REELS', upload_type='resumable',
-              caption=leg, share_to_feed='true')
-    req = urllib.request.Request(c['uri'], data=open(mp4, 'rb').read(), method='POST', headers={
-        'Authorization': 'OAuth ' + CONF['token'], 'offset': '0', 'file_size': str(taille)})
-    try:
-        with urllib.request.urlopen(req, timeout=600) as r:
-            if not json.load(r).get('success'):
-                raise SystemExit('Envoi du Reel non confirmé : rien publié')
-    except urllib.error.HTTPError as e:
-        raise SystemExit(f'Envoi du Reel refusé ({e.code})')
+    if urllib.request.urlopen(urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'curl/8'}), timeout=30).status != 200:
+        raise SystemExit('Fichier absent du site : copie-le dans static/video/ et publie le site avant')
+    c = graph('POST', str(CONF['user_id']) + '/media', media_type='REELS', video_url=url, caption=leg, share_to_feed='true')
     publier_media(c['id'], cle, lang, {'reel': True})
 
 
