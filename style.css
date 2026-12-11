@@ -23,7 +23,7 @@ html, body { overflow-wrap: break-word; }
 /* Filet de sécurité : jamais de défilement horizontal, même si un script tiers (Travelpayouts Drive) ajoute un élément trop large */
 html, body { overflow-x: hidden; }
 @supports (overflow-x: clip) { html, body { overflow-x: clip; } }
-body { margin: 0; font-family: var(--sans); color: var(--text); background: var(--paper); line-height: 1.7; font-size: 18px; }
+body { margin: 0; font-family: var(--sans); color: var(--text); background: var(--paper); line-height: 1.7; font-size: 1.125rem; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--accent-dark); }
@@ -184,7 +184,7 @@ th { font-weight: 700; color: var(--ink); border-bottom: 2px solid var(--ink); }
 /* Pied de page */
 .site-footer { margin-top: 64px; border-radius: 28px 28px 0 0; background: var(--green); color: rgba(255,255,255,.8); font-size: .9rem; }
 .site-footer .wrap { padding-top: 40px; padding-bottom: 28px; display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
-.site-footer h4 { font-family: var(--serif); color: #fff; font-size: 1.05rem; margin: 0 0 10px; }
+.site-footer h3 { font-family: var(--serif); color: #fff; font-size: 1.05rem; line-height: inherit; letter-spacing: normal; margin: 0 0 10px; }
 .site-footer p { margin: 0 0 8px; }
 .site-footer a { color: #fff; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
@@ -258,7 +258,7 @@ img { background: var(--sand); }
 .article .toc a { color: var(--text); }
 .tip strong:first-child { color: var(--ink); }
 .site-footer { font-size: 0.875rem; color: rgba(255,255,255,.7); }
-.site-footer h4 { font-size: .92rem; color: rgba(255,255,255,.9); }
+.site-footer h3 { font-size: .92rem; color: rgba(255,255,255,.9); }
 .site-footer a { color: rgba(255,255,255,.82); }
 .legal .wrap { font-size: 0.875rem; }
 @media (max-width: 760px) {
@@ -376,8 +376,8 @@ a.lang-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px
 }
 
 /* Bande d'expression clé (accueil) */
-.topband { margin: 0; background: #1F3D36; color: #F6F2EC; font-size: 14px; line-height: 1.4; padding: 6px 0; text-align: center; }
-.topband .wrap { display: block; }
+.topband { margin: 0; background: #1F3D36; color: #F6F2EC; font-size: .875rem; line-height: 1.4; padding: 6px 0; text-align: center; }
+.topband .wrap { display: block; min-height: 0; }
 /* Couverture : le texte fixe la hauteur si le titre est long (sinon il déborde sous l'en-tête) */
 .cover { display: grid; align-items: end; min-height: min(78vh, 680px); }
 .cover-img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; }
