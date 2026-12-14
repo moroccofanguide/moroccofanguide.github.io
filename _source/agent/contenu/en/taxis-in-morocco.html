@@ -70,7 +70,7 @@
   function r(n){return Math.round(n);}
   function show(cls,head,text){
     out.className='tc-out'+(cls?' '+cls:'');
-    out.innerHTML='';
+    out.replaceChildren();
     var p1=document.createElement('p');p1.className='tc-verdict';p1.textContent=head;
     var p2=document.createElement('p');p2.textContent=text;
     out.appendChild(p1);out.appendChild(p2);

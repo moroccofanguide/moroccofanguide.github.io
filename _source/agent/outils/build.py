@@ -209,7 +209,7 @@ def render(p, pages):
     lang_lab = {'en': 'Passer le site en anglais', 'fr': 'Switch the site to French'}[other_lang]
     lang_link = (f'<div class="lang-switch" role="group" aria-label="{"Langue" if lang == "fr" else "Language"}">'
                  f'<span class="lang-opt on" lang="{lang}" aria-current="true">{lang.upper()}</span>'
-                 f'<a class="lang-opt" href="{p["alt"]}" hreflang="{other_lang}" lang="{other_lang}" aria-label="{lang_lab}">{other_lang.upper()}</a></div>')
+                 f'<a class="lang-opt" href="{p["alt"]}" hreflang="{other_lang}" aria-label="{lang_lab}">{other_lang.upper()}</a></div>')
     articles = by_date(q for q in pages if q['lang'] == lang and q['type'] == 'article')
     links = ''.join(f'<li><a href="{q["path"]}">{e(q.get("short", q["title"]))}</a></li>' for q in articles)
     nb = str(sum(q['lang'] == lang and q['type'] == 'article' for q in pages))
@@ -220,6 +220,8 @@ def render(p, pages):
     p['md'] = markdown(p, body)
     # Encadré de réservation : la description d'un lien est un texte à part, petit, sous le lien (après le Markdown, inchangé)
     body = re.sub(r'<aside class="book">.*?</aside>', lambda m: re.sub(r'</a> — (.*?)</li>', r'</a> <span class="book-d">\1</span></li>', m.group(0), flags=re.S), body, flags=re.S)
+    body = body.replace('<nav class="toc">', f'<nav class="toc" aria-label="{"Sommaire" if lang == "fr" else "Contents"}">')
+    body = body.replace('<div class="table-wrap">', f'<div class="table-wrap" tabindex="0" role="group" aria-label="{"Tableau" if lang == "fr" else "Table"}">')
     hero = IMAGES[p['image']]
     ld = {'@context': 'https://schema.org', 'inLanguage': lang, 'url': url, 'description': p['description'],
           'image': DOMAIN + hero['file']}
@@ -230,18 +232,18 @@ def render(p, pages):
                    'publisher': {'@type': 'Organization', 'name': 'Morocco Fan Guide'}})
         figure = (f'<figure class="lead-img">{img(p["image"], lang, [], big=True, eager=True)}'
                   f'<figcaption>{credit(p["image"], lang)}</figcaption></figure>')
-        top = (f'<header class="article-head wrap"><p class="crumbs"><a href="{t["home"]}">{t["crumb_home"]}</a> / '
+        top = (f'<div class="article-head wrap" role="region" aria-label="{"Titre" if lang == "fr" else "Title"}"><p class="crumbs"><a href="{t["home"]}">{t["crumb_home"]}</a> / '
                f'{e(p.get("crumb", ""))}</p><h1>{re.sub(" ([:;?!])", "\u00a0\\1", e(p["title"]))}</h1>'
                f'<p class="byline">{t["by"]} · {t["published" if p["updated"] == p.get("published") else "updated"]} '
                f'{fmt_date(p["updated"], lang)} · '
-               f'{reading_time(p["body"])} {t["read"]}</p></header>'
-               f'<div class="wrap wide">{figure}</div>'
+               f'{reading_time(p["body"])} {t["read"]}</p></div>'
+               f'<div class="wrap wide" role="region" aria-label="{"Photo" if lang == "fr" else "Lead photo"}">{figure}</div>'
                f'<main id="contenu" class="wrap article">{body}</main>'
                f'{share_bar(p, t, url)}')
     elif p['type'] == 'page':
         ld.update({'@type': 'WebPage', 'name': p['title'], 'dateModified': p['updated']})
-        top = (f'<header class="article-head wrap"><p class="crumbs"><a href="{t["home"]}">{t["crumb_home"]}</a> / '
-               f'{e(p.get("crumb", ""))}</p><h1>{re.sub(" ([:;?!])", "\u00a0\\1", e(p["title"]))}</h1></header>'
+        top = (f'<div class="article-head wrap" role="region" aria-label="{"Titre" if lang == "fr" else "Title"}"><p class="crumbs"><a href="{t["home"]}">{t["crumb_home"]}</a> / '
+               f'{e(p.get("crumb", ""))}</p><h1>{re.sub(" ([:;?!])", "\u00a0\\1", e(p["title"]))}</h1></div>'
                f'<main id="contenu" class="wrap article">{body}</main>')
     else:
         ld.update({'@type': 'WebSite', 'name': 'Morocco Fan Guide'})
@@ -253,12 +255,12 @@ def render(p, pages):
             seen.append(k)
     credits = ''
     if seen:
-        credits = (f'<div class="wrap photo-credits"><p><strong>{t["photos"]}</strong> — '
+        credits = (f'<aside class="wrap photo-credits" aria-label="{e(t["photos"])}"><p><strong>{t["photos"]}</strong> — '
                    + ' · '.join(f'{e(IMAGES[k]["alt_" + lang])} : {credit(k, lang).split(" : ", 1)[1]}' for k in seen)
-                   + '</p></div>')
+                   + '</p></aside>')
     fq = faq(p['body'], lang) if p['type'] == 'article' else None
     faq_ld = f'  <script type="application/ld+json">{json.dumps(fq, ensure_ascii=False)}</script>\n' if fq else ''
-    band = f'<p class="topband"><span class="wrap">{e(p["band"])}</span></p>\n  ' if p.get('band') else ''
+    band = f'<p class="topband"><span class="wrap">{e(p["band"])}</span></p>' if p.get('band') else ''
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -293,19 +295,19 @@ def render(p, pages):
 {faq_ld}</head>
 <body>
   <a class="skip" href="#contenu">{t['skip']}</a>
-  {band}<header class="site-header"><div class="wrap">
+  <header class="site-header">{band}<div class="wrap">
     <a class="brand" href="{t['home']}"><svg class="logo" width="30" height="30" viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="58" fill="#1F3D36"/><path d="M62 206 L62 76 L128 150 L194 76" fill="none" stroke="#F6F2EC" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 0)"/><circle cx="194" cy="200" r="24" fill="#E0B25C"/><circle cx="194" cy="200" r="9" fill="#1F3D36"/></svg>Morocco Fan Guide</a>
     {lang_link}
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="burger" aria-hidden="true"></span>Menu</button>
-    <nav class="nav" id="nav">{nav}</nav>
+    <nav class="nav" id="nav" aria-label="{"Menu principal" if lang == "fr" else "Main menu"}">{nav}</nav>
   </div></header>
   {top}
   {credits}
   <footer class="site-footer">
     <div class="wrap">
-      <div><h4>{t['f_about'][0]}</h4><p>{t['f_about'][1]}</p></div>
-      <div><h4>{t['f_links']}</h4><ul>{links}</ul></div>
-      <div><h4>{t['f_info']}</h4><p>{t['aff']}</p><p>{t['cookies']}</p><p><a href="{t['about'][0]}">{t['about'][1]}</a> · <a href="{t['privacy'][0]}">{t['privacy'][1]}</a></p></div>
+      <div><h3>{t['f_about'][0]}</h3><p>{t['f_about'][1]}</p></div>
+      <div><h3>{t['f_links']}</h3><ul>{links}</ul></div>
+      <div><h3>{t['f_info']}</h3><p>{t['aff']}</p><p>{t['cookies']}</p><p><a href="{t['about'][0]}">{t['about'][1]}</a> · <a href="{t['privacy'][0]}">{t['privacy'][1]}</a></p></div>
     </div>
     <div class="legal"><div class="wrap">{t['indep']}</div></div>
   </footer>
