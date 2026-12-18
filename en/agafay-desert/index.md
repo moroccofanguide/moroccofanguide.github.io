@@ -3,7 +3,7 @@
 > Agafay from Marrakech: getting there, quad, buggy and camel rides, dinner in a tent, desert camps, best season and booking tips.
 
 URL: https://moroccofanguide.com/en/agafay-desert/  
-Updated: 2026-10-24
+Updated: 2026-12-18
 
 Less than an hour from Marrakech, the Agafay desert is the easiest way to get a taste of the desert during a city break. There are no big sand dunes here, but a stony landscape of ochre hills facing the High Atlas peaks, often snow-capped in winter. Here is how to get there, which activities to choose and what to know before booking an evening or a night in a desert camp. For other outings, see our [day trips from Marrakech](https://moroccofanguide.com/en/day-trips-from-marrakech/).
 
@@ -33,7 +33,7 @@ Lengths and contents are indicative: each provider builds its own packages, so c
 
 ## Getting there from Marrakech
 
-The desert starts about thirty kilometres from the city. Allow roughly 45 minutes to an hour by road depending on the camp, heading towards Lalla Takerkoust; the last stretch is often a dirt track.
+The desert starts about forty kilometres from the city. Allow roughly 45 minutes to an hour by road depending on the camp, heading towards Lalla Takerkoust; the last stretch is often a dirt track.
 
 - **Tour with transport:** the most common option. Most packages include pick-up from your hotel or riad and a drop-off in the evening.
 - **Private transfer or grand taxi:** handy if your camp has no shuttle; ask the camp or your accommodation to arrange the ride.
@@ -63,7 +63,7 @@ To make more of it, stay the night. Agafay has many camps: simple, comfortable t
 
 ### What travellers say
 
-Travellers report mixed experiences. [One visitor on a day trip](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (about an hour's drive) combined a quad ride, a sunset camel ride and dinner at a camp facing the snow-capped Atlas, and wished they had stayed the night. [A couple on a group tour](https://passportandstamps.com/?p=25958) enjoyed the quad ride (around forty minutes on stony tracks) but found the dinner just average, with lots of dust and crowds in high season; they recommend a scarf, sunglasses, closed shoes and a light jacket, and advise against the camel ride. These are individual accounts, not a rule: quality varies a lot from one camp and operator to another.
+Travellers report mixed experiences. [One visitor on a day trip](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (about an hour's drive) combined a quad ride, a sunset camel ride and dinner at a camp facing the snow-capped Atlas, and wished they had stayed the night. [A couple on a group tour](https://passportandstamps.com/?p=25958) enjoyed the quad ride (around forty minutes on stony tracks) but found the dinner just average, with lots of dust but no feeling of crowding; they recommend a scarf, sunglasses, closed shoes and a light jacket, and advise against the camel ride. These are individual accounts, not a rule: quality varies a lot from one camp and operator to another.
 
 ## When to go and what to bring
 

@@ -3,7 +3,7 @@
 > Marrakech la nuit est-elle sûre ? Où sortir, arnaques de Jemaa el-Fna, rentrer au riad, conseils aux femmes seules, par un habitant du Maroc.
 
 URL: https://moroccofanguide.com/marrakech-la-nuit-securite/  
-Mis à jour: 2026-10-19
+Mis à jour: 2026-12-18
 
 Disons-le franchement : oui, on peut se promener à Marrakech le soir (ou à « Kech », comme disent les jeunes d'ici), et c'est même l'un des meilleurs moments pour découvrir la ville. Mais pas n'importe où ni n'importe comment. Les touristes qui ont un problème la nuit sont presque toujours ceux qui ont quitté, sans s'en rendre compte, les endroits animés où tout le monde les attend. Voici où aller, ce qui peut réellement arriver et comment l'éviter, par quelqu'un qui vit au Maroc.
 
@@ -91,7 +91,7 @@ Dans les quartiers touristiques, une femme seule peut sortir le soir, mais elle 
 
 ## En cas de problème
 
-N'ayez pas peur de réclamer : au Maroc, les touristes sont pris au sérieux. Pour un problème sérieux, appelez la **police au 190** (pompiers et ambulance : 150), d'après les [conseils aux voyageurs britanniques](https://www.gov.uk/foreign-travel-advice/morocco/getting-help). Comment réclamer, quelles preuves garder, quels conseils officiels lire avant de partir : tout est dans notre guide [le Maroc est-il un pays sûr ?](https://moroccofanguide.com/maroc-pays-sur/)
+N'ayez pas peur de réclamer : au Maroc, les touristes sont pris au sérieux. Pour un problème sérieux, appelez la **police au 19 ou au 112** (pompiers et ambulance : 15), d'après l'[ambassade de France au Maroc](https://ma.diplomatie.gouv.fr/fr/urgence). Comment réclamer, quelles preuves garder, quels conseils officiels lire avant de partir : tout est dans notre guide [le Maroc est-il un pays sûr ?](https://moroccofanguide.com/maroc-pays-sur/)
 
 Sortir le soir à Marrakech
 

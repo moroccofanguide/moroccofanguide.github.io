@@ -3,7 +3,7 @@
 <channel>
   <title>Morocco Fan Guide (English)</title>
   <link>https://moroccofanguide.com/en/</link>
-  <description>An independent guide run by a football fan who lives in Morocco. Free, in English and French, with the update date on every guide.</description>
+  <description>An independent guide run by a football fan who lives in Morocco. Free, in English and French, with a date on every guide.</description>
   <language>en-GB</language>
   <atom:link href="https://moroccofanguide.com/en/pinterest.xml" rel="self" type="application/rss+xml"/>
   <item>
@@ -73,7 +73,7 @@
     <title>Morocco Prices: Coffee 12-17 DH, Tea 8-15 DH, Taxis, Meals</title>
     <link>https://moroccofanguide.com/en/morocco-prices/</link>
     <guid isPermaLink="true">https://moroccofanguide.com/en/morocco-prices/</guid>
-    <description>How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a metered petit taxi under 20 DH: real local prices.</description>
+    <description>How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.</description>
     <pubDate>Sat, 17 Oct 2026 08:00:00 +0000</pubDate>
     <enclosure url="https://moroccofanguide.com/img/agadir.jpg" length="101311" type="image/jpeg"/>
     <media:content url="https://moroccofanguide.com/img/agadir.jpg" medium="image" type="image/jpeg" width="960" height="720"/>

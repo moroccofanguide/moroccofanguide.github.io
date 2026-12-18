@@ -3,7 +3,7 @@
 > Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
 URL: https://moroccofanguide.com/essaouira/  
-Mis à jour: 2026-12-06
+Mis à jour: 2026-12-18
 
 Depuis Marrakech, comptez environ 3 heures de route pour rejoindre Essaouira, en bus, en grand taxi privé ou en excursion organisée. La journée est faisable, mais courte : avec une nuit sur place, vous profitez vraiment de la médina, du port et de la plage.
 
@@ -27,11 +27,11 @@ Depuis Marrakech, comptez environ 3 heures de route pour rejoindre Essaouira, en
 
 Durées indicatives. Les horaires et tarifs des bus changent : vérifiez-les auprès de la compagnie ([Supratours](https://www.supratours.ma), [CTM](https://ctm.ma)) avant de partir.
 
-La sortie de Marrakech peut être lente. Une famille partie en grand taxi un matin d'octobre [rapporte plus d'une heure pour quitter les embouteillages](https://oureverywhereview.com/?p=2376) (récit publié en janvier 2026). Pour les règles de prix des taxis, voyez notre guide des [taxis au Maroc](https://moroccofanguide.com/taxis-maroc/).
+La sortie de Marrakech peut être lente. Deux familles parties ensemble en grand taxi un matin d'octobre [rapportent plus d'une heure pour quitter les embouteillages](https://oureverywhereview.com/?p=2376) (récit publié en janvier 2026). Pour les règles de prix des taxis, voyez notre guide des [taxis au Maroc](https://moroccofanguide.com/taxis-maroc/).
 
 ## Une journée ou une nuit ?
 
-Les récits récents vont dans le même sens. La famille citée plus haut a jugé l'aller-retour [trop long pour une seule journée](https://oureverywhereview.com/?p=2376). Une autre, venue en taxi privé, [conseille plutôt deux jours](https://allergytraveller.com/essaouira-in-a-day) (juin 2025). Un blog tenu depuis le Maroc [recommande deux à trois jours](https://bewilderedinmorocco.com/is-essaouira-worth-visiting-a-windy-atlantic-gem/) (octobre 2025).
+Les récits récents vont dans le même sens. Les familles citées plus haut ont jugé l'aller-retour [trop long pour une seule journée](https://oureverywhereview.com/?p=2376). Une autre, venue en taxi privé, [conseille plutôt deux jours](https://allergytraveller.com/essaouira-in-a-day) (juin 2025). Un blog tenu depuis le Maroc [recommande deux à trois jours](https://bewilderedinmorocco.com/is-essaouira-worth-visiting-a-windy-atlantic-gem/) (octobre 2025).
 
 **Astuce :** si vous n'avez qu'une journée, partez tôt, choisissez un retour tardif et limitez-vous à la médina, aux remparts et au port.
 
@@ -51,7 +51,7 @@ Chaque année en juin, le Festival Gnaoua et musiques du monde anime la ville. L
 
 ## Vent, plage et baignade
 
-La plage est large, mais le vent souffle souvent fort. C'est un atout pour le kitesurf et la planche à voile, moins pour bronzer. Une famille venue en juin 2025 [décrit une plage très ventée et une eau froide](https://allergytraveller.com/essaouira-in-a-day). Une autre raconte que [les enfants se sont tout de même baignés en octobre](https://oureverywhereview.com/?p=2376), dans une eau fraîche. Emportez un coupe-vent, même en été, et respectez les consignes de baignade sur place.
+La plage est large, mais le vent souffle souvent fort. C'est un atout pour le kitesurf et la planche à voile, moins pour bronzer. Une famille venue en juin 2025 [décrit une plage très ventée et une eau froide](https://allergytraveller.com/essaouira-in-a-day). Une autre raconte que [les enfants ont tout de même pataugé et joué dans le sable en octobre](https://oureverywhereview.com/?p=2376), dans une eau fraîche. Emportez un coupe-vent, même en été, et respectez les consignes de baignade sur place.
 
 ## Ce que racontent les voyageurs
 

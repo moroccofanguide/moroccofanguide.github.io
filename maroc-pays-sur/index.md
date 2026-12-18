@@ -3,7 +3,7 @@
 > Le Maroc est-il sûr pour les touristes ? Vrais risques, prix touriste, circulation, comment réclamer et numéros d'urgence, par un habitant du Maroc.
 
 URL: https://moroccofanguide.com/maroc-pays-sur/  
-Mis à jour: 2026-10-17
+Mis à jour: 2026-12-18
 
 C'est la question que se posent presque tous les visiteurs avant leur premier voyage. La réponse courte : oui, le Maroc est une destination sûre pour les touristes, à condition de connaître quelques règles que les habitants appliquent sans y penser. Voici ce qu'il faut savoir, par quelqu'un qui vit au Maroc, avec les sources officielles à consulter avant de partir.
 
@@ -59,11 +59,12 @@ Un touriste qui vit une mauvaise expérience au Maroc ne doit pas hésiter à le
 
 ## Numéros d'urgence et conseils officiels
 
-- **Police :** 190
-- **Pompiers et ambulance :** 150
+- **Police :** 19 ou 112
+- **Protection civile (pompiers et ambulance) :** 15
+- **SAMU (urgence médicale) :** 141
 - **Gendarmerie royale** (hors des villes) : 177
 
-Numéros indiqués par les [conseils aux voyageurs du gouvernement britannique](https://www.gov.uk/foreign-travel-advice/morocco/getting-help). Avant de partir, lisez la fiche [Maroc de France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/) ou celle de votre pays : les grandes villes touristiques comme Marrakech ne font pas partie des zones déconseillées, mais les recommandations peuvent évoluer.
+Numéros publiés par l'[ambassade de France au Maroc](https://ma.diplomatie.gouv.fr/fr/urgence) (page mise à jour le 28 avril 2026). Les [conseils aux voyageurs britanniques](https://www.gov.uk/foreign-travel-advice/morocco/getting-help) indiquent de leur côté 190 pour la police et 150 pour les pompiers et l'ambulance. Avant de partir, lisez la fiche [Maroc de France Diplomatie](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/) ou celle de votre pays : les grandes villes touristiques comme Marrakech ne font pas partie des zones déconseillées, mais les recommandations peuvent évoluer.
 
 À lire aussi : [la traversée en bateau entre l'Espagne et le Maroc](https://moroccofanguide.com/traversee-bateau-espagne-maroc/) (durée, distance, prix du billet et ports).
 
@@ -75,7 +76,7 @@ Oui, dans les villes et régions touristiques. Le risque principal est l'arnaque
 
 ### Que faire si on se fait arnaquer ou voler au Maroc ?
 
-Pour un vol ou une agression, allez voir la police (190). Pour un service non conforme, réclamez calmement auprès du responsable de l'établissement, preuves à l'appui : reçus, photos, réservation.
+Pour un vol ou une agression, allez voir la police (19 ou 112). Pour un service non conforme, réclamez calmement auprès du responsable de l'établissement, preuves à l'appui : reçus, photos, réservation.
 
 ### Pourquoi les prix semblent-ils bas au Maroc ?
 
@@ -83,7 +84,7 @@ Parce que le pouvoir d'achat local est bien plus faible qu'en Europe : une bague
 
 ### Quel est le numéro de la police au Maroc ?
 
-Le 190 pour la police, le 150 pour les pompiers et l'ambulance, et le 177 pour la gendarmerie royale hors des villes.
+Le 19 ou le 112 pour la police, le 15 pour les pompiers et l'ambulance, le 141 pour le SAMU et le 177 pour la gendarmerie royale hors des villes.
 
 Cet article reflète l'expérience d'un habitant du Maroc et les conseils officiels disponibles au moment de sa rédaction. La situation peut évoluer : vérifiez les conseils aux voyageurs de votre pays avant de partir.
 

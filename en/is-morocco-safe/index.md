@@ -3,7 +3,7 @@
 > Is Morocco safe for tourists? The real risks, the tourist-price trap, traffic, how to complain and emergency numbers, from someone who lives in Morocco.
 
 URL: https://moroccofanguide.com/en/is-morocco-safe/  
-Updated: 2026-10-17
+Updated: 2026-12-18
 
 It is the question almost every visitor asks before a first trip. The short answer: yes, Morocco is a safe destination for tourists, as long as you know a few rules that locals follow without thinking. Here is what you need to know, from someone who lives in Morocco, with the official sources to check before you go.
 
@@ -59,11 +59,12 @@ A tourist who has a bad experience in Morocco should not hesitate to say so:
 
 ## Emergency numbers and official advice
 
-- **Police:** 190
-- **Fire and ambulance:** 150
+- **Police:** 19 or 112
+- **Civil protection (fire and ambulance):** 15
+- **SAMU (medical emergency):** 141
 - **Royal Gendarmerie** (outside cities): 177
 
-Numbers as listed in the [UK government's travel advice for Morocco](https://www.gov.uk/foreign-travel-advice/morocco/getting-help). Before you go, read your own government's advice too: the big tourist cities such as Marrakech are not among the areas the French government advises against, but recommendations can change.
+Numbers published by the [French Embassy in Morocco](https://ma.diplomatie.gouv.fr/fr/urgence) (in French, page updated 28 April 2026). The [UK travel advice](https://www.gov.uk/foreign-travel-advice/morocco/getting-help) lists 190 for the police and 150 for fire and ambulance. Before you go, read your own government's advice too: the big tourist cities such as Marrakech are not among the areas the French government advises against, but recommendations can change.
 
 See also: [the ferry from Spain to Morocco](https://moroccofanguide.com/en/ferry-spain-morocco/) (crossing time, distance, ticket prices and ports).
 
@@ -75,7 +76,7 @@ Yes, in the tourist cities and regions. The main risk is scams or opportunistic 
 
 ### What should I do if I am scammed or robbed in Morocco?
 
-For theft or assault, go to the police (190). For a service that isn't what was agreed, complain calmly to the manager, with evidence: receipts, photos, your booking.
+For theft or assault, go to the police (19 or 112). For a service that isn't what was agreed, complain calmly to the manager, with evidence: receipts, photos, your booking.
 
 ### Why do prices seem low in Morocco?
 
@@ -83,7 +84,7 @@ Because local purchasing power is far lower than in Europe: a baguette costs 1 t
 
 ### What is the police number in Morocco?
 
-190 for the police, 150 for fire and ambulance, and 177 for the Royal Gendarmerie outside cities.
+19 or 112 for the police, 15 for fire and ambulance, 141 for SAMU, and 177 for the Royal Gendarmerie outside cities.
 
 This article reflects the experience of someone who lives in Morocco and the official advice available at the time of writing. Things can change: check your own government's travel advice before you go.
 

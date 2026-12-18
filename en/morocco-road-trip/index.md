@@ -3,7 +3,7 @@
 > Morocco road trip by rental car: three itineraries travellers describe, distances, realistic average speed, police checks and parking. Dated 2025 testimonies.
 
 URL: https://moroccofanguide.com/en/morocco-road-trip/  
-Updated: 2026-12-06
+Updated: 2026-12-18
 
 A Morocco road trip is tempting, but distances and driving times surprise almost everyone who plans one. This page gathers what travellers reported in 2025 about their routes by car. These are testimonies, not measurements: always check your rental conditions and road conditions before you go.
 
@@ -17,9 +17,9 @@ A Morocco road trip is tempting, but distances and driving times surprise almost
 
 ## Three itineraries travellers describe
 
-- **Marrakech, the Atlas and the Atlantic coast, about 1,500 km.** One traveller did this circuit in a rental car from 9 to 25 November 2025 and wrote it up on {rs}. It crosses the Tizi n'Tichka and Tizi n'Test passes and reaches the Atlantic.
-- **A 9-day loop from Rabat.** In February 2025, a couple planned on {r1}: Rabat, Marrakech, Imlil, Aït Ben Haddou, Ouarzazate, the Chegaga dunes, then back to Rabat, about 26 hours of driving according to Google Maps. Another traveller advised dropping the Imlil detour, about 130 km extra, and starting from Marrakech instead.
-- **Three days between Tangier, Casablanca and Marrakech.** A plan discussed in March 2025 on {r2}: one reply estimates the route at about 1,500 km for a 5-day stay with 3 full days. The traveller, writing back in May 2025, mostly liked being able to stop wherever they wanted.
+- **Marrakech, the Atlas and the Atlantic coast, about 1,500 km.** One traveller did this circuit in a rental car from 9 to 25 November 2025 and wrote it up on [a travellers' forum](https://community.ricksteves.com/travel-forum/trip-reports/morocco-nov-2025). It crosses the Tizi n'Tichka and Tizi n'Test passes and reaches the Atlantic.
+- **A 9-day loop from Rabat.** In February 2025, a couple planned on [a Routard forum (in French)](https://www.routard.com/forums/t/roadtrip-maroc-avril-2025-depart-de-rabat/449834): Rabat, Marrakech, Imlil, Aït Ben Haddou, Ouarzazate, the Chegaga dunes, then back to Rabat, about 26 hours of driving according to Google Maps. Another traveller advised dropping the Imlil detour, about 130 km extra, and starting from Marrakech instead.
+- **Three days between Tangier, Casablanca and Marrakech.** A plan discussed in March 2025 on [another Routard thread (in French)](https://www.routard.com/forums/t/mini-road-trip-de-3-jours-tanger-marrakech-avril-2025/453770): one reply says it means about 1,500 km of driving. The traveller, writing back in May 2025, mostly liked being able to stop wherever they wanted.
 
 For a city-focused stay, see [things to do in Marrakech](https://moroccofanguide.com/en/things-to-do-in-marrakech/), [Essaouira from Marrakech](https://moroccofanguide.com/en/essaouira/) or [day trips from Marrakech](https://moroccofanguide.com/en/day-trips-from-marrakech/) without renting a car.
 

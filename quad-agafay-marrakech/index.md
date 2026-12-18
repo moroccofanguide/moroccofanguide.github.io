@@ -3,7 +3,7 @@
 > Quad à Agafay : âge minimum, permis, durée de la sortie, tenue, sécurité et points à vérifier avant de réserver depuis Marrakech.
 
 URL: https://moroccofanguide.com/quad-agafay-marrakech/  
-Mis à jour: 2026-10-29
+Mis à jour: 2026-12-18
 
 Le quad est l'activité la plus demandée dans le désert d'Agafay, à moins d'une heure de Marrakech. Voici les réponses aux questions que l'on se pose avant de réserver : faut-il un permis, à partir de quel âge, combien de temps dure la sortie, que porter et quoi vérifier chez le prestataire. Pour le reste du désert (dîner sous tente, nuit en camp, dromadaire), voir notre guide du [désert d'Agafay](https://moroccofanguide.com/desert-agafay/).
 
@@ -42,7 +42,7 @@ C'est la différence la plus importante entre les offres. Une sortie « quad » 
 
 ## Ce que racontent des voyageurs
 
-Deux récits récents donnent une idée du ressenti. [Un couple parti en sortie de groupe](https://passportandstamps.com/?p=25958) (septembre 2025) décrit une quarantaine de minutes de quad sur des pistes rocailleuses, avec beaucoup de poussière et de monde en haute saison, et conseille foulard, lunettes, chaussures fermées et petite veste. [Un autre récit](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (décembre 2025) raconte une journée qui enchaîne quad, dromadaire au coucher du soleil et dîner dans un camp, avec de la fraîcheur dès que le soleil disparaît. Ce sont des expériences individuelles, pas une règle : la qualité dépend du prestataire, de la saison et de la taille du groupe.
+Deux récits récents donnent une idée du ressenti. [Un couple parti en sortie de groupe](https://passportandstamps.com/?p=25958) (septembre 2025) décrit une quarantaine de minutes de quad sur des pistes rocailleuses, avec beaucoup de poussière mais sans impression de foule, et conseille foulard, lunettes, chaussures fermées et petite veste. [Un autre récit](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (décembre 2025) raconte une journée qui enchaîne quad, dromadaire au coucher du soleil et dîner dans un camp, avec de la fraîcheur dès que le soleil disparaît. Ce sont des expériences individuelles, pas une règle : la qualité dépend du prestataire, de la saison et de la taille du groupe.
 
 ## Tenue et conseils pratiques
 

@@ -3,7 +3,7 @@
 > Jemaa el-Fna, the souks, Koutoubia, Bahia Palace, Majorelle Garden, Ben Youssef Madrasa: what to see in Marrakech and how to plan 2 to 3 days.
 
 URL: https://moroccofanguide.com/en/things-to-do-in-marrakech/  
-Updated: 2026-12-03
+Updated: 2026-12-18
 
 Marrakech is Morocco's most visited city, and it is easy to see why: a UNESCO-listed medina, palaces with carved cedar ceilings, colourful gardens and a main square, Jemaa el-Fna, that hardly ever sleeps. Here are 10 places to see, grouped by area to save time, plus a plan for two or three days.
 
@@ -71,7 +71,7 @@ El Badi Palace was begun in 1578 by the Saadian sultan Ahmad al-Mansur; only hug
 
 ### Majorelle Garden and the Yves Saint Laurent Museum
 
-Created from 1923 by the painter Jacques Majorelle, this garden of cacti, bamboo and pools, with its vivid blue villa, was bought in 1980 by Yves Saint Laurent and Pierre Bergé to save it from a property development. The Yves Saint Laurent Museum, opened in 2017, is on the same street. It is one of the city's most visited sights: buy your tickets in advance on the official website and aim for an early slot.
+Created from 1923 by the painter Jacques Majorelle, this garden of cacti, bamboo and pools, with its vivid blue studio, was bought in 1980 by Yves Saint Laurent and Pierre Bergé to save it from a property development. The Yves Saint Laurent Museum, opened in 2017, is on the same street. It is one of the city's most visited sights: buy your tickets in advance on the official website and aim for an early slot.
 
 The official [Jardin Majorelle website](https://www.jardinmajorelle.com/) states that tickets are sold **online only** (ticket office tickets.jardinmajorelle.com) and that tickets bought from unauthorised sites do not give access; the garden opens daily from 8 am to 5.30 pm (last entry 5 pm). Travellers report that a booked ticket does not mean no queue: [one winter visitor](https://theflowerscout.substack.com/p/jardin-majorelle) describes a long line on the pavement for a morning slot, then a garden already packed, with queues at the photo spots; [another](https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/), who arrived around 8 am for the 8.30 slot, found the villa full about ten minutes after opening and recommends the first or one of the last slots, on a weekday. Tickets, museum hours and Villa Oasis: see our full guide to the [Majorelle Garden](https://moroccofanguide.com/en/majorelle-garden/).
 

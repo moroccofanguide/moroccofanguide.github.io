@@ -1,9 +1,9 @@
 # Prix au Maroc : combien coûtent thé, café, petit-déjeuner et taxi ?
 
-> Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi au compteur moins de 20 DH en ville : les prix locaux réels, par un habitant.
+> Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi moins de 20 DH la course courte : les prix locaux réels, par un habitant.
 
 URL: https://moroccofanguide.com/prix-maroc/  
-Mis à jour: 2026-10-17
+Mis à jour: 2026-12-18
 
 Combien coûte un taxi, un thé ou un petit-déjeuner au Maroc ? La question compte plus qu'il n'y paraît : beaucoup de visiteurs paient deux ou trois fois le prix local sans même s'en rendre compte, parce qu'ils comparent avec les prix de chez eux. Voici des repères concrets, donnés par quelqu'un qui vit au Maroc, pour savoir ce qui est normal et ce qui ne l'est pas.
 

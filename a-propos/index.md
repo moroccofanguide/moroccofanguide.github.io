@@ -3,7 +3,7 @@
 > Qui écrit Morocco Fan Guide, comment les informations sont vérifiées, comment l'IA est utilisée et comment le site se finance.
 
 URL: https://moroccofanguide.com/a-propos/  
-Mis à jour: 2026-10-21
+Mis à jour: 2026-12-18
 
 Je vis au Maroc, à Agadir, et j'ai créé Morocco Fan Guide pour donner aux visiteurs les conseils que je donnerais à un ami : comment se déplacer, combien les choses coûtent vraiment, et comment profiter du pays sans mauvaise surprise, en particulier en vue de la Coupe du monde 2030.
 
@@ -16,7 +16,7 @@ Des conseils concrets : se déplacer, connaître les vrais prix, éviter les arn
 - **Mon expérience d'abord.** Les repères sur les taxis, les prix, la sécurité et la vie quotidienne viennent de ce que je vis au Maroc. Les prix sont des ordres de grandeur, qui varient selon la ville, le quartier et la saison.
 - **L'avis d'autres voyageurs.** Je complète avec des retours récents de voyageurs (forums, vidéos, récits), toujours présentés comme tels et avec un lien vers leur source.
 - **Des faits vérifiés.** Je m'appuie sur des outils de recherche et d'intelligence artificielle, puis chaque fait est vérifié auprès des sources officielles quand elles existent : conseils aux voyageurs des gouvernements français et britannique, autorités marocaines, UNESCO, compagnies de transport. Les avis, prix et anecdotes ne sont jamais inventés.
-- **Mises à jour.** Chaque article indique sa date de mise à jour. Les informations dépassées sont corrigées ou retirées.
+- **Mises à jour.** Chaque article indique sa date de publication ou de mise à jour. Les informations dépassées sont corrigées ou retirées.
 
 ## Comment le site se finance
 

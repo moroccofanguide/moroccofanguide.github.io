@@ -3,7 +3,7 @@
 <channel>
   <title>Morocco Fan Guide</title>
   <link>https://moroccofanguide.com/</link>
-  <description>Guide indépendant tenu par un passionné de football qui vit au Maroc. Gratuit, en français et en anglais, avec la date de mise à jour sur chaque guide.</description>
+  <description>Guide indépendant tenu par un passionné de football qui vit au Maroc. Gratuit, en français et en anglais, avec une date sur chaque guide.</description>
   <language>fr-FR</language>
   <atom:link href="https://moroccofanguide.com/pinterest.xml" rel="self" type="application/rss+xml"/>
   <item>
@@ -64,7 +64,7 @@
     <title>Prix taxi Marrakech et Maroc : compteur, grands taxis, VTC</title>
     <link>https://moroccofanguide.com/taxis-maroc/</link>
     <guid isPermaLink="true">https://moroccofanguide.com/taxis-maroc/</guid>
-    <description>Prix d&#x27;un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH en ville), grands taxis, inDrive, par un habitant.</description>
+    <description>Prix d&#x27;un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH la course courte), grands taxis, inDrive, par un habitant.</description>
     <pubDate>Sat, 17 Oct 2026 08:00:00 +0000</pubDate>
     <enclosure url="https://moroccofanguide.com/img/tanger.jpg" length="234268" type="image/jpeg"/>
     <media:content url="https://moroccofanguide.com/img/tanger.jpg" medium="image" type="image/jpeg" width="960" height="708"/>
@@ -73,7 +73,7 @@
     <title>Prix au Maroc : café 12-17 DH, thé 8-15 DH, taxi, repas</title>
     <link>https://moroccofanguide.com/prix-maroc/</link>
     <guid isPermaLink="true">https://moroccofanguide.com/prix-maroc/</guid>
-    <description>Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi au compteur moins de 20 DH en ville : les prix locaux réels, par un habitant.</description>
+    <description>Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi moins de 20 DH la course courte : les prix locaux réels, par un habitant.</description>
     <pubDate>Sat, 17 Oct 2026 08:00:00 +0000</pubDate>
     <enclosure url="https://moroccofanguide.com/img/agadir.jpg" length="101311" type="image/jpeg"/>
     <media:content url="https://moroccofanguide.com/img/agadir.jpg" medium="image" type="image/jpeg" width="960" height="720"/>

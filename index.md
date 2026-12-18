@@ -10,7 +10,7 @@ Guide pratique, écrit depuis le Maroc
 
 # Bateau Espagne Maroc, excursions et villes : le guide pratique
 
-14 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun avec sa date de mise à jour.
+14 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
 
 [Voir les 14 guides](#guides)
 
@@ -24,7 +24,7 @@ Venir au Maroc
 
 Road trip au Maroc en voiture de location : trois itinéraires, distances, vitesse moyenne réaliste, contrôles de police et parkings, selon des voyageurs.
 
-6 décembre 2026 · 3 min de lecture
+18 décembre 2026 · 3 min de lecture
 
 [![Les remparts et la citadelle d'Essaouira face à l'océan](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/essaouira/)
 
@@ -34,7 +34,7 @@ Marrakech
 
 Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
-6 décembre 2026 · 4 min de lecture
+18 décembre 2026 · 4 min de lecture
 
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/quad-agafay-marrakech/)
 
@@ -44,7 +44,7 @@ Marrakech
 
 Quad à Agafay : âge minimum, permis, durée de la sortie, tenue, sécurité et points à vérifier avant de réserver depuis Marrakech.
 
-29 octobre 2026 · 5 min de lecture
+18 décembre 2026 · 5 min de lecture
 
 [![L'ancien atelier bleu Majorelle et son bassin entourés de cactus, au Jardin Majorelle à Marrakech](https://moroccofanguide.com/img/majorelle-500.jpg)](https://moroccofanguide.com/jardin-majorelle/)
 
@@ -54,7 +54,7 @@ Marrakech
 
 Jardin Majorelle : billets sur le seul site officiel, horaires, musée YSL et musée berbère, meilleur créneau pour éviter la foule.
 
-22 octobre 2026 · 6 min de lecture
+18 décembre 2026 · 6 min de lecture
 
 [![La place Jemaa el-Fna à Marrakech en fin de journée](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/jemaa-el-fna/)
 
@@ -82,9 +82,9 @@ Se déplacer
 
 ### [Taxis au Maroc : le mode d'emploi](https://moroccofanguide.com/taxis-maroc/)
 
-Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH en ville), grands taxis, inDrive, par un habitant.
+Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH la course courte), grands taxis, inDrive, par un habitant.
 
-17 octobre 2026 · 6 min de lecture
+18 décembre 2026 · 6 min de lecture
 
 [![La plage d'Agadir au coucher du soleil](https://moroccofanguide.com/img/agadir-500.jpg)](https://moroccofanguide.com/prix-maroc/)
 
@@ -92,9 +92,9 @@ Conseils pratiques
 
 ### [Prix au Maroc : les repères d'un local](https://moroccofanguide.com/prix-maroc/)
 
-Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi au compteur moins de 20 DH en ville : les prix locaux réels, par un habitant.
+Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi moins de 20 DH la course courte : les prix locaux réels, par un habitant.
 
-17 octobre 2026 · 3 min de lecture
+18 décembre 2026 · 3 min de lecture
 
 [![La place Jemaa el-Fna à Marrakech en fin de journée](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/marrakech-la-nuit-securite/)
 
@@ -104,7 +104,7 @@ Marrakech
 
 Marrakech la nuit est-elle sûre ? Où sortir, arnaques de Jemaa el-Fna, rentrer au riad, conseils aux femmes seules, par un habitant du Maroc.
 
-19 octobre 2026 · 7 min de lecture
+18 décembre 2026 · 7 min de lecture
 
 [![La tour Hassan et ses colonnes à Rabat](https://moroccofanguide.com/img/rabat-500.jpg)](https://moroccofanguide.com/maroc-pays-sur/)
 
@@ -114,7 +114,7 @@ Conseils pratiques
 
 Le Maroc est-il sûr pour les touristes ? Vrais risques, prix touriste, circulation, comment réclamer et numéros d'urgence, par un habitant du Maroc.
 
-17 octobre 2026 · 5 min de lecture
+18 décembre 2026 · 5 min de lecture
 
 [![Tente berbère dans le désert de pierre d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-tente-500.jpg)](https://moroccofanguide.com/desert-agafay/)
 
@@ -124,7 +124,7 @@ Marrakech
 
 Agafay depuis Marrakech : accès, quad, buggy, dromadaire, dîner sous tente, nuit en camp, meilleure saison et conseils pour bien choisir.
 
-24 octobre 2026 · 6 min de lecture
+18 décembre 2026 · 6 min de lecture
 
 [![La place Jemaa el-Fna à Marrakech en fin de journée](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/que-faire-a-marrakech/)
 
@@ -134,7 +134,7 @@ Marrakech
 
 Jemaa el-Fna, souks, Koutoubia, palais de la Bahia, jardin Majorelle, médersa Ben Youssef : que voir à Marrakech et comment organiser 2-3 jours.
 
-3 décembre 2026 · 8 min de lecture
+18 décembre 2026 · 8 min de lecture
 
 [![Ferry rapide à quai dans le port de Tarifa, avant le départ pour Tanger](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/traversee-bateau-espagne-maroc/)
 
@@ -144,7 +144,7 @@ Venir au Maroc
 
 Bateau Espagne – Maroc : 1 h depuis Tarifa, 1 h 30 à 2 h depuis Algésiras, prix du billet à pied ou en voiture, ports d'arrivée, Sète et conseils pour l'été.
 
-27 octobre 2026 · 5 min de lecture
+18 décembre 2026 · 5 min de lecture
 
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/excursions-depuis-marrakech/)
 
@@ -170,7 +170,7 @@ Le Maroc coorganise le tournoi avec l'Espagne et le Portugal. Villes, stades, tr
 
 ## Qui sommes-nous ?
 
-Morocco Fan Guide est un guide indépendant tenu par un passionné de football qui vit au Maroc. Chaque guide existe en français et en anglais et affiche sa date de mise à jour. Le site est gratuit, sans compte ni formulaire.
+Morocco Fan Guide est un guide indépendant tenu par un passionné de football qui vit au Maroc. Chaque guide existe en français et en anglais et affiche sa date de publication ou de mise à jour. Le site est gratuit, sans compte ni formulaire.
 
 Retrouvez-nous aussi sur [Instagram](https://www.instagram.com/moroccofanguide/) et sur [Facebook](https://www.facebook.com/moroccofanguide).
 

@@ -3,7 +3,7 @@
 > Majorelle Garden: buy tickets on the only official site, opening hours, YSL and Berber museums, and the best time slot to avoid crowds.
 
 URL: https://moroccofanguide.com/en/majorelle-garden/  
-Updated: 2026-10-22
+Updated: 2026-12-18
 
 The Jardin Majorelle is the most visited site in Marrakech: a garden of cacti, palms and bamboo around a former studio painted an intense blue, now one of Morocco's best-known images. A visit needs a little planning: tickets are sold online only, on a single official website, and the crowds build quickly. Here is how to buy the right ticket, which opening hours to remember and how to combine the garden with the museums next door. For the rest of the city, see our guide to [things to do in Marrakech](https://moroccofanguide.com/en/things-to-do-in-marrakech/).
 
@@ -55,7 +55,7 @@ On **Wednesdays** the Yves Saint Laurent museum and the Villa Oasis private gard
 
 ## What visitors say
 
-Recent accounts agree: even with a booked ticket, you queue. One traveller who took the 8:30 am slot found a queue already formed when she arrived around 8 am, and the garden packed ten minutes after getting in; she suggests at least an hour on site, two with the Berber museum ([report on Third Eye Traveller](https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/), January 2026). Another visitor, on a winter morning, describes queuing on the pavement while coaches and horse carriages dropped off more visitors, and admits that "the photo-posing crowd did spoil it for me a little" ([report on The Flower Scout](https://theflowerscout.substack.com/p/jardin-majorelle), April 2025).
+Recent accounts agree: even with a booked ticket, you queue. One traveller who took the 8:30 am slot found a queue already formed when she arrived around 8 am, and the villa packed just ten minutes later; she suggests at least an hour on site, two with the Berber museum ([report on Third Eye Traveller](https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/), January 2026). Another visitor, on a winter morning, describes queuing on the pavement while coaches and horse carriages dropped off more visitors, and admits that "the photo-posing crowd did spoil it for me a little" ([report on The Flower Scout](https://theflowerscout.substack.com/p/jardin-majorelle), April 2025).
 
 The takeaway: book the first slot, arrive a little early, and accept that the garden is never truly empty. These are travellers' accounts, not our own visit.
 

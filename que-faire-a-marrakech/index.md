@@ -3,7 +3,7 @@
 > Jemaa el-Fna, souks, Koutoubia, palais de la Bahia, jardin Majorelle, médersa Ben Youssef : que voir à Marrakech et comment organiser 2-3 jours.
 
 URL: https://moroccofanguide.com/que-faire-a-marrakech/  
-Mis à jour: 2026-12-03
+Mis à jour: 2026-12-18
 
 Marrakech est la ville la plus visitée du Maroc, et l'on comprend vite pourquoi : une médina classée au patrimoine mondial de l'UNESCO, des palais aux plafonds de cèdre sculpté, des jardins colorés et une place, Jemaa el-Fna, qui ne s'endort presque jamais. Voici 10 lieux à voir, regroupés par quartier pour gagner du temps, et un programme pour deux ou trois jours.
 
@@ -71,7 +71,7 @@ Le palais El Badi fut lancé en 1578 par le sultan saadien Ahmed al-Mansour ; il
 
 ### Le jardin Majorelle et le musée Yves Saint Laurent
 
-Créé à partir de 1923 par le peintre Jacques Majorelle, ce jardin de cactus, de bambous et de bassins, avec sa villa d'un bleu intense, a été racheté en 1980 par Yves Saint Laurent et Pierre Bergé pour le sauver d'un projet immobilier. Le musée Yves Saint Laurent, ouvert en 2017, se trouve dans la même rue. C'est l'un des sites les plus visités de la ville : achetez vos billets à l'avance sur le site officiel et visez un créneau tôt le matin.
+Créé à partir de 1923 par le peintre Jacques Majorelle, ce jardin de cactus, de bambous et de bassins, avec son atelier d'un bleu intense, a été racheté en 1980 par Yves Saint Laurent et Pierre Bergé pour le sauver d'un projet immobilier. Le musée Yves Saint Laurent, ouvert en 2017, se trouve dans la même rue. C'est l'un des sites les plus visités de la ville : achetez vos billets à l'avance sur le site officiel et visez un créneau tôt le matin.
 
 Le site officiel du [jardin Majorelle](https://www.jardinmajorelle.com/) précise que les billets s'achètent **uniquement en ligne** (billetterie tickets.jardinmajorelle.com) et que ceux vendus par des sites non autorisés ne donnent pas accès au jardin ; le jardin ouvre tous les jours de 8 h à 17 h 30 (dernier accès à 17 h). Des voyageurs rapportent qu'un billet réservé n'évite pas la file : [une visiteuse en hiver](https://theflowerscout.substack.com/p/jardin-majorelle) décrit une longue queue sur le trottoir pour un créneau matinal, puis un jardin déjà bondé, avec des files devant les points photo ; [une autre](https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/), arrivée vers 8 h pour le créneau de 8 h 30, trouve la villa pleine une dizaine de minutes après l'ouverture et conseille le premier ou l'un des derniers créneaux, en semaine. Billets, horaires des musées et Villa Oasis : voir notre guide complet du [Jardin Majorelle](https://moroccofanguide.com/jardin-majorelle/).
 

@@ -3,7 +3,7 @@
 > Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
 
 URL: https://moroccofanguide.com/en/essaouira/  
-Updated: 2026-12-06
+Updated: 2026-12-18
 
 Allow about 3 hours to get from Marrakech to Essaouira, by bus, private grand taxi or organised tour. A day trip works but feels short: with a night there you can properly enjoy the medina, the port and the beach.
 
@@ -27,11 +27,11 @@ Allow about 3 hours to get from Marrakech to Essaouira, by bus, private grand ta
 
 Journey times are indicative. Bus timetables and fares change: check with the company ([Supratours](https://www.supratours.ma), [CTM](https://ctm.ma)) before you travel.
 
-Getting out of Marrakech can be slow. A family travelling by grand taxi one October morning [report more than an hour just to clear the traffic](https://oureverywhereview.com/?p=2376) (published January 2026). For fare rules, see our guide to [taxis in Morocco](https://moroccofanguide.com/en/taxis-in-morocco/).
+Getting out of Marrakech can be slow. Two families travelling together by grand taxi one October morning [report more than an hour just to clear the traffic](https://oureverywhereview.com/?p=2376) (published January 2026). For fare rules, see our guide to [taxis in Morocco](https://moroccofanguide.com/en/taxis-in-morocco/).
 
 ## Day trip or overnight?
 
-Recent accounts point the same way. The family above found the return journey [too long for a single day](https://oureverywhereview.com/?p=2376). Another, who came by private taxi, [suggest two days instead](https://allergytraveller.com/essaouira-in-a-day) (June 2025). A blog written from Morocco [recommends two to three days](https://bewilderedinmorocco.com/is-essaouira-worth-visiting-a-windy-atlantic-gem/) (October 2025).
+Recent accounts point the same way. The families above found the return journey [too long for a single day](https://oureverywhereview.com/?p=2376). Another, who came by private taxi, [suggest two days instead](https://allergytraveller.com/essaouira-in-a-day) (June 2025). A blog written from Morocco [recommends two to three days](https://bewilderedinmorocco.com/is-essaouira-worth-visiting-a-windy-atlantic-gem/) (October 2025).
 
 **Tip:** if you only have one day, leave early, take a late return and stick to the medina, the ramparts and the port.
 
@@ -51,7 +51,7 @@ Every June the Gnaoua and World Music Festival takes over the town. The 28th edi
 
 ## Wind, beach and swimming
 
-The beach is wide, but the wind is often strong. That is great for kitesurfing and windsurfing, less so for sunbathing. A family visiting in June 2025 [describe a very windy beach and cold water](https://allergytraveller.com/essaouira-in-a-day). Another say [their children still swam in October](https://oureverywhereview.com/?p=2376), in chilly water. Bring a windproof layer, even in summer, and follow local swimming advice.
+The beach is wide, but the wind is often strong. That is great for kitesurfing and windsurfing, less so for sunbathing. A family visiting in June 2025 [describe a very windy beach and cold water](https://allergytraveller.com/essaouira-in-a-day). Another say [their children still waded and played in the sand in October](https://oureverywhereview.com/?p=2376), in chilly water. Bring a windproof layer, even in summer, and follow local swimming advice.
 
 ## What travellers report
 

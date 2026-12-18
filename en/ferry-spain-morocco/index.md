@@ -3,13 +3,13 @@
 > Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, ticket prices on foot or by car, arrival ports, Sète crossings and summer tips.
 
 URL: https://moroccofanguide.com/en/ferry-spain-morocco/  
-Updated: 2026-10-27
+Updated: 2026-12-18
 
 Taking the ferry is still the easiest way to bring your own car to Morocco, and often the cheapest when travelling as a group. From southern Spain the crossing takes just one to two hours; from France, expect one to nearly two days at sea. Here are the routes, the arrival ports and our tips for choosing.
 
 ## Quick answers: crossing time, distance, ticket price
 
-- **Crossing time**: about 1 h from Tarifa to Tanger Ville, 1 h 30 to 2 h from Algeciras to Tanger Med, about 35 to 48 h from Sète.
+- **Crossing time**: about 1 h from Tarifa to Tanger Ville, 1 h 30 to 2 h from Algeciras to Tanger Med, about 38 to 48 h from Sète.
 - **Distance**: the Strait of Gibraltar is only about 14 km wide at its narrowest; the Tarifa – Tangier crossing is about 31 to 35 km.
 - **Ticket price** (one way, booking-site figures from 2026, check when you book): about €38 to €60 on foot from Tarifa to Tanger Ville; about €160 to €270 for a car and driver from Algeciras to Tanger Med off-peak, much more in summer.
 
@@ -30,8 +30,8 @@ Taking the ferry is still the easiest way to bring your own car to Morocco, and 
 | Algeciras (Spain) | Tanger Med | 1 h 30 to 2 h | Cars and campervans; the busiest route |
 | Motril (Spain) | Tanger Med, Nador, Al Hoceima | 5 h to 8 h depending on the port | Travellers coming from Granada or Madrid |
 | Almería (Spain) | Nador | about 6 h to 8 h | Eastern Morocco (Nador, Oujda, Saïdia) |
-| Sète (France) | Tanger Med, Nador | about 35 h to 48 h depending on port and operator | Travellers from southern France avoiding the drive through Spain |
-| Barcelona (Spain) | Tanger Med | about 24 h to 32 h | Travellers from north-eastern Spain and France |
+| Sète (France) | Tanger Med, Nador | about 38 h to 48 h depending on the port (GNV) | Travellers from southern France avoiding the drive through Spain |
+| Barcelona (Spain) | Tanger Med | about 31 h outbound, 37 h back (GNV) | Travellers from north-eastern Spain and France |
 
 Crossing times vary with the operator, the ship and the weather: always check the exact schedule when you book.
 
@@ -51,7 +51,7 @@ For Nador, Oujda, Berkane or Saïdia, the routes to Nador save you driving acros
 
 ### Leaving from France: Sète – Tanger Med or Nador
 
-Sète is France's main passenger port for Morocco. The crossing takes about 35 to 48 hours depending on the arrival port and the operator, which spares you the drive across Spain. A cabin is strongly recommended. Departures increase sharply in summer.
+Sète is France's main passenger port for Morocco. The crossing takes about 38 to 48 hours depending on the arrival port and the operator, which spares you the drive across Spain. A cabin is strongly recommended. Departures increase sharply in summer.
 
 ## Booking for the summer: our tips
 
@@ -78,7 +78,7 @@ Partner links: if you book through them, we earn a small commission at no extra 
 
 ### How long is the ferry from Spain to Morocco?
 
-About 1 hour from Tarifa to Tanger Ville and 1 h 30 to 2 hours from Algeciras to Tanger Med. Routes to Nador take longer, and from Sète in France allow about 35 to 48 hours.
+About 1 hour from Tarifa to Tanger Ville and 1 h 30 to 2 hours from Algeciras to Tanger Med. Routes to Nador take longer, and from Sète in France allow about 38 to 48 hours.
 
 ### How far is Morocco from Spain by ferry?
 

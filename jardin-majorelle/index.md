@@ -3,7 +3,7 @@
 > Jardin Majorelle : billets sur le seul site officiel, horaires, musée YSL et musée berbère, meilleur créneau pour éviter la foule.
 
 URL: https://moroccofanguide.com/jardin-majorelle/  
-Mis à jour: 2026-10-22
+Mis à jour: 2026-12-18
 
 Le Jardin Majorelle est le site le plus visité de Marrakech : un jardin de cactus, de palmiers et de bambous autour d'un ancien atelier peint d'un bleu intense, devenu l'une des images les plus connues du Maroc. Sa visite se prépare : les billets ne se vendent qu'en ligne, sur un seul site officiel, et la foule arrive vite. Voici comment acheter le bon billet, quels horaires retenir et comment combiner le jardin avec les musées voisins. Pour le reste de la ville, voir notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
 
@@ -55,7 +55,7 @@ Le **mercredi**, le musée Yves Saint Laurent et le jardin privé de la Villa Oa
 
 ## Ce qu'en disent les visiteurs
 
-Les récits récents se rejoignent : même avec un billet réservé, on fait la queue. Une voyageuse qui a pris le créneau de 8 h 30 raconte avoir trouvé une file déjà formée en arrivant vers 8 h, et un jardin bondé dix minutes après l'entrée ; elle conseille au moins une heure sur place, deux avec le musée berbère ([récit sur Third Eye Traveller](https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/), janvier 2026). Une autre visiteuse, venue un matin d'hiver, décrit la file sur le trottoir pendant que cars et calèches déposent d'autres visiteurs, et reconnaît que la foule venue prendre la pose « a un peu gâché » sa visite ([récit sur The Flower Scout](https://theflowerscout.substack.com/p/jardin-majorelle), avril 2025).
+Les récits récents se rejoignent : même avec un billet réservé, on fait la queue. Une voyageuse qui a pris le créneau de 8 h 30 raconte avoir trouvé une file déjà formée en arrivant vers 8 h, et une villa bondée dix minutes plus tard ; elle conseille au moins une heure sur place, deux avec le musée berbère ([récit sur Third Eye Traveller](https://thirdeyetraveller.com/how-to-visit-jardin-majorelle-marrakech/), janvier 2026). Une autre visiteuse, venue un matin d'hiver, décrit la file sur le trottoir pendant que cars et calèches déposent d'autres visiteurs, et reconnaît que la foule venue prendre la pose « a un peu gâché » sa visite ([récit sur The Flower Scout](https://theflowerscout.substack.com/p/jardin-majorelle), avril 2025).
 
 Ce qu'on en retient : réservez le premier créneau, arrivez un peu avant l'heure, et acceptez que le jardin ne soit jamais vraiment désert. Ces deux récits sont des témoignages de voyageurs, pas notre propre visite.
 

@@ -3,7 +3,7 @@
 > Agafay depuis Marrakech : accès, quad, buggy, dromadaire, dîner sous tente, nuit en camp, meilleure saison et conseils pour bien choisir.
 
 URL: https://moroccofanguide.com/desert-agafay/  
-Mis à jour: 2026-10-24
+Mis à jour: 2026-12-18
 
 À moins d'une heure de Marrakech, le désert d'Agafay est la façon la plus simple de goûter au désert pendant un séjour en ville. Pas de grandes dunes de sable ici, mais un paysage minéral de collines ocre, face aux sommets du Haut Atlas souvent enneigés en hiver. Voici comment y aller, quelles activités choisir et ce qu'il faut savoir avant de réserver une soirée ou une nuit en camp. Pour les autres sorties, voir aussi nos [excursions depuis Marrakech](https://moroccofanguide.com/excursions-depuis-marrakech/).
 
@@ -33,7 +33,7 @@ Durées et contenus indicatifs : chaque prestataire compose ses propres formules
 
 ## Comment y aller depuis Marrakech
 
-Le désert commence à une trentaine de kilomètres de la ville. Comptez environ 45 minutes à 1 heure de route selon le camp, en direction de Lalla Takerkoust ; les derniers kilomètres se font souvent sur piste.
+Le désert commence à une quarantaine de kilomètres de la ville. Comptez environ 45 minutes à 1 heure de route selon le camp, en direction de Lalla Takerkoust ; les derniers kilomètres se font souvent sur piste.
 
 - **Excursion avec transport :** la solution la plus courante. La plupart des formules incluent la prise en charge à l'hôtel ou au riad et le retour le soir.
 - **Transfert privé ou grand taxi :** pratique si vous avez réservé un camp qui ne propose pas de navette ; demandez au camp ou à votre hébergement d'organiser le trajet.
@@ -63,7 +63,7 @@ Pour aller plus loin, dormez sur place. Agafay compte de nombreux camps : tentes
 
 ### Ce qu'en disent des voyageurs
 
-Des voyageurs rapportent des expériences contrastées. [Un récit d'excursion à la journée](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (environ une heure de route) enchaîne quad, dromadaire au coucher du soleil et dîner dans un camp face à l'Atlas enneigé, avec le regret de ne pas y avoir dormi. [Un couple parti en sortie de groupe](https://passportandstamps.com/?p=25958) a apprécié le quad (une quarantaine de minutes sur des pistes caillouteuses) mais a trouvé le dîner correct sans plus, beaucoup de poussière et de monde en haute saison ; ils conseillent un foulard, des lunettes, des chaussures fermées et une petite veste, et déconseillent la balade à dos de dromadaire. Ce sont des récits individuels, pas une règle : la qualité varie beaucoup d'un camp et d'un prestataire à l'autre.
+Des voyageurs rapportent des expériences contrastées. [Un récit d'excursion à la journée](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (environ une heure de route) enchaîne quad, dromadaire au coucher du soleil et dîner dans un camp face à l'Atlas enneigé, avec le regret de ne pas y avoir dormi. [Un couple parti en sortie de groupe](https://passportandstamps.com/?p=25958) a apprécié le quad (une quarantaine de minutes sur des pistes caillouteuses) mais a trouvé le dîner correct sans plus, beaucoup de poussière, sans impression de foule ; ils conseillent un foulard, des lunettes, des chaussures fermées et une petite veste, et déconseillent la balade à dos de dromadaire. Ce sont des récits individuels, pas une règle : la qualité varie beaucoup d'un camp et d'un prestataire à l'autre.
 
 ## Quand y aller et que prévoir
 

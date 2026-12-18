@@ -3,7 +3,7 @@
 > Quad biking in Agafay: minimum age, licence, how long it lasts, what to wear, safety and what to check before booking from Marrakech.
 
 URL: https://moroccofanguide.com/en/quad-biking-agafay-marrakech/  
-Updated: 2026-10-29
+Updated: 2026-12-18
 
 Quad biking is the most popular activity in the Agafay desert, less than an hour from Marrakech. Here are the answers to the questions people ask before booking: do you need a licence, how old must you be, how long does the ride last, what to wear and what to check with the operator. For the rest of the desert (dinner in a tent, a night in a camp, camel rides), see our guide to the [Agafay desert](https://moroccofanguide.com/en/agafay-desert/).
 
@@ -42,7 +42,7 @@ This is the biggest difference between offers. A "quad ride" can mean a short lo
 
 ## What travellers report
 
-Two recent accounts give an idea of the experience. [A couple on a group outing](https://passportandstamps.com/?p=25958) (September 2025) describe about forty minutes of quad biking on rocky tracks, with a lot of dust and crowds in high season, and recommend a scarf, sunglasses, closed shoes and a light jacket. [Another account](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (December 2025) tells of a day combining a quad ride, a sunset camel ride and dinner in a camp, with the air turning cool as soon as the sun goes down. These are individual experiences, not rules: quality depends on the operator, the season and the group size.
+Two recent accounts give an idea of the experience. [A couple on a group outing](https://passportandstamps.com/?p=25958) (September 2025) describe about forty minutes of quad biking on rocky tracks, with a lot of dust but no feeling of crowding, and recommend a scarf, sunglasses, closed shoes and a light jacket. [Another account](https://www.poshinprogress.com/blogs/why-the-agafay-desert-was-the-most-magical-part-of-our-marrakesh-trip) (December 2025) tells of a day combining a quad ride, a sunset camel ride and dinner in a camp, with the air turning cool as soon as the sun goes down. These are individual experiences, not rules: quality depends on the operator, the season and the group size.
 
 ## What to wear and practical tips
 

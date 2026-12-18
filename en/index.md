@@ -10,7 +10,7 @@ A practical guide, written from Morocco
 
 # Ferry Spain to Morocco, day trips and cities: the practical guide
 
-14 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one showing its update date.
+14 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
 
 [See the 14 guides](#guides)
 
@@ -24,7 +24,7 @@ Getting there
 
 Morocco road trip by rental car: three itineraries travellers describe, distances, realistic average speed, police checks and parking. Dated 2025 testimonies.
 
-6 December 2026 · 3 min read
+18 December 2026 · 3 min read
 
 [![The ramparts and citadel of Essaouira facing the ocean](https://moroccofanguide.com/img/essaouira-500.jpg)](https://moroccofanguide.com/en/essaouira/)
 
@@ -34,7 +34,7 @@ Marrakech
 
 Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
 
-6 December 2026 · 4 min read
+18 December 2026 · 4 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/quad-biking-agafay-marrakech/)
 
@@ -44,7 +44,7 @@ Marrakech
 
 Quad biking in Agafay: minimum age, licence, how long it lasts, what to wear, safety and what to check before booking from Marrakech.
 
-29 October 2026 · 5 min read
+18 December 2026 · 5 min read
 
 [![The former Majorelle-blue studio and its pool surrounded by cacti, Jardin Majorelle, Marrakech](https://moroccofanguide.com/img/majorelle-500.jpg)](https://moroccofanguide.com/en/majorelle-garden/)
 
@@ -54,7 +54,7 @@ Marrakech
 
 Majorelle Garden: buy tickets on the only official site, opening hours, YSL and Berber museums, and the best time slot to avoid crowds.
 
-22 October 2026 · 6 min read
+18 December 2026 · 6 min read
 
 [![Jemaa el-Fna square in Marrakech in the late afternoon](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/en/jemaa-el-fna/)
 
@@ -92,9 +92,9 @@ Travel tips
 
 ### [Prices in Morocco: a local's benchmarks](https://moroccofanguide.com/en/morocco-prices/)
 
-How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a metered petit taxi under 20 DH: real local prices.
+How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.
 
-17 October 2026 · 3 min read
+18 December 2026 · 3 min read
 
 [![Hassan Tower and its columns in Rabat](https://moroccofanguide.com/img/rabat-500.jpg)](https://moroccofanguide.com/en/is-morocco-safe/)
 
@@ -104,7 +104,7 @@ Travel tips
 
 Is Morocco safe for tourists? The real risks, the tourist-price trap, traffic, how to complain and emergency numbers, from someone who lives in Morocco.
 
-17 October 2026 · 4 min read
+18 December 2026 · 5 min read
 
 [![Jemaa el-Fna square in Marrakech in the late afternoon](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/en/is-marrakech-safe-at-night/)
 
@@ -114,7 +114,7 @@ Marrakech
 
 Is it safe to walk in Marrakech at night? Where to go, Jemaa el-Fna scams, getting back to your riad and tips for women travelling alone, from a local.
 
-19 October 2026 · 7 min read
+18 December 2026 · 7 min read
 
 [![A Berber tent in the stony Agafay desert, with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-tente-500.jpg)](https://moroccofanguide.com/en/agafay-desert/)
 
@@ -124,7 +124,7 @@ Marrakech
 
 Agafay from Marrakech: getting there, quad, buggy and camel rides, dinner in a tent, desert camps, best season and booking tips.
 
-24 October 2026 · 5 min read
+18 December 2026 · 5 min read
 
 [![Jemaa el-Fna square in Marrakech in the late afternoon](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/en/things-to-do-in-marrakech/)
 
@@ -134,7 +134,7 @@ Marrakech
 
 Jemaa el-Fna, the souks, Koutoubia, Bahia Palace, Majorelle Garden, Ben Youssef Madrasa: what to see in Marrakech and how to plan 2 to 3 days.
 
-3 December 2026 · 7 min read
+18 December 2026 · 7 min read
 
 [![Fast ferry docked in Tarifa harbour before leaving for Tangier](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/en/ferry-spain-morocco/)
 
@@ -144,7 +144,7 @@ Getting to Morocco
 
 Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, ticket prices on foot or by car, arrival ports, Sète crossings and summer tips.
 
-27 October 2026 · 5 min read
+18 December 2026 · 5 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/day-trips-from-marrakech/)
 
@@ -170,7 +170,7 @@ Morocco co-hosts the tournament with Spain and Portugal. Cities, stadiums, trans
 
 ## About us
 
-Morocco Fan Guide is an independent guide run by a football fan who lives in Morocco. Every guide comes in English and French and shows its update date. The site is free, with no account and no form.
+Morocco Fan Guide is an independent guide run by a football fan who lives in Morocco. Every guide comes in English and French and shows its publication or update date. The site is free, with no account and no form.
 
 You can also find us on [Instagram](https://www.instagram.com/moroccofanguide/) and [Facebook](https://www.facebook.com/moroccofanguide).
 

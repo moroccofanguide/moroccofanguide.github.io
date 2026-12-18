@@ -3,7 +3,7 @@
 > Is it safe to walk in Marrakech at night? Where to go, Jemaa el-Fna scams, getting back to your riad and tips for women travelling alone, from a local.
 
 URL: https://moroccofanguide.com/en/is-marrakech-safe-at-night/  
-Updated: 2026-10-19
+Updated: 2026-12-18
 
 Let me say it straight: yes, you can walk around Marrakech at night (or "Kech", as young people here call it), and the evening is one of the best times to experience the city. But not everywhere, and not any old way. The visitors who run into trouble after dark are almost always the ones who drifted, without noticing, out of the busy areas where everyone expects them to be. Here is where to go, what can actually happen and how to avoid it, from someone who lives in Morocco.
 
@@ -91,7 +91,7 @@ In the tourist areas, a woman on her own can go out in the evening, but she will
 
 ## If something goes wrong
 
-Don't be afraid to complain: in Morocco, tourists are taken seriously. For anything serious, call the **police on 190** (fire and ambulance: 150), as listed in the [UK travel advice](https://www.gov.uk/foreign-travel-advice/morocco/getting-help). How to complain, what evidence to keep and which official advice to read before you go: it is all in our guide [is Morocco safe?](https://moroccofanguide.com/en/is-morocco-safe/)
+Don't be afraid to complain: in Morocco, tourists are taken seriously. For anything serious, call the **police on 19 or 112** (fire and ambulance: 15), as listed by the [French Embassy in Morocco](https://ma.diplomatie.gouv.fr/fr/urgence) (in French). How to complain, what evidence to keep and which official advice to read before you go: it is all in our guide [is Morocco safe?](https://moroccofanguide.com/en/is-morocco-safe/)
 
 Evenings out in Marrakech
 

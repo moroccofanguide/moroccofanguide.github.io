@@ -1,9 +1,9 @@
 # Taxis au Maroc : petits taxis, grands taxis et applis VTC, le mode d'emploi
 
-> Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH en ville), grands taxis, inDrive, par un habitant.
+> Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH la course courte), grands taxis, inDrive, par un habitant.
 
 URL: https://moroccofanguide.com/taxis-maroc/  
-Mis à jour: 2026-10-17
+Mis à jour: 2026-12-18
 
 Au Maroc, le taxi est le moyen de transport le plus pratique pour un visiteur, et aussi celui où l'on se fait le plus facilement avoir quand on ne connaît pas les règles. Petits taxis, grands taxis, applications de VTC : voici comment ça marche vraiment, et les réflexes à prendre pour payer le juste prix, par quelqu'un qui vit au Maroc.
 
