@@ -1,10 +1,10 @@
-"""Publie site/ sur GitHub Pages (moroccofanguide/moroccofanguide.github.io) en UN seul commit :
+"""Publie site/ sur GitHub (moroccofanguide/moroccofanguide.github.io) puis sur Cloudflare Workers, en UN seul commit :
 ajoute ou modifie les fichiers changés. Ne supprime JAMAIS rien (un autre agent publie aussi sur ce dépôt).
 Refuse de publier si le dépôt a changé depuis outils/.base-sha d'une façon que site/ ne reproduit pas
 (lancer outils/synchro.py pour voir quoi reconstituer).
 Usage : python3 -I outils/publier.py "message du commit"
 """
-import base64, hashlib, json, os, sys, urllib.request, urllib.error
+import base64, hashlib, json, os, subprocess, sys, urllib.request, urllib.error
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import synchro
@@ -14,6 +14,13 @@ REPO = 'moroccofanguide/moroccofanguide.github.io'
 AUTEUR = {'name': 'Morocco Fan Guide', 'email': 'webmaster@moroccofanguide.com'}  # identité des commits (domaine .com)
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
 MSG = sys.argv[1] if len(sys.argv) > 1 else 'Mise à jour du site'
+
+
+def cloudflare():
+    """moroccofanguide.com est servi par Cloudflare : un push sur GitHub seul n'est pas en ligne."""
+    r = subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloudflare', 'deployer.py'), '--si-nouveau'])
+    if r.returncode:
+        raise SystemExit('PUBLICATION NON EN LIGNE : envoi à Cloudflare échoué (relancer outils/cloudflare/deployer.py)')
 
 
 def api(method, path, body=None):
@@ -66,6 +73,7 @@ for path in sorted(set(remote) - set(local)):
 if not entries:
     print('rien à publier')
     open(synchro.BASE_FILE, 'w').write(head)
+    cloudflare()
     raise SystemExit(0)
 _, new_tree = api('POST', '/git/trees', {'base_tree': commit['tree']['sha'], 'tree': entries})
 _, new_commit = api('POST', '/git/commits', {'message': MSG, 'author': AUTEUR, 'tree': new_tree['sha'], 'parents': [head]})
@@ -73,6 +81,7 @@ api('PATCH', '/git/refs/heads/main', {'sha': new_commit['sha']})  # sans force :
 open(synchro.BASE_FILE, 'w').write(new_commit['sha'])
 print('\n'.join(changes))
 print('commit', new_commit['sha'][:7])
+cloudflare()
 
 # Signale les pages nouvelles ou modifiées à IndexNow (Bing, Yandex, Seznam, Naver… ; Google ne l'utilise pas)
 INDEXNOW_KEY = '771ca46f2c99484aadff63b91614f89d'
