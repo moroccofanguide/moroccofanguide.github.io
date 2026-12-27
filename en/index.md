@@ -10,11 +10,21 @@ A practical guide, written from Morocco
 
 # Ferry Spain to Morocco, day trips and cities: the practical guide
 
-14 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
+15 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
 
-[See the 14 guides](#guides)
+[See the 15 guides](#guides)
 
 ## Latest articles
+
+[![Fast ferry docked in Tarifa harbour before leaving for Tangier](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/en/sete-tangier-ferry/)
+
+Getting to Morocco
+
+### [Sète to Tangier ferry](https://moroccofanguide.com/en/sete-tangier-ferry/)
+
+Sète to Tanger Med by ferry: 39 to 48 hours at sea, starting fares, cabin or seat, when to reach the port, documents and possible delays.
+
+21 December 2026 · 4 min read
 
 [![The ksar of Aït-Ben-Haddou, a fortified earthen village by the river](https://moroccofanguide.com/img/benhaddou-500.jpg)](https://moroccofanguide.com/en/morocco-road-trip/)
 
@@ -144,7 +154,7 @@ Getting to Morocco
 
 Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, ticket prices on foot or by car, arrival ports, Sète crossings and summer tips.
 
-18 December 2026 · 5 min read
+21 December 2026 · 5 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/day-trips-from-marrakech/)
 

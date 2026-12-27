@@ -43,6 +43,14 @@ def arg(nom):
     return sys.argv[sys.argv.index(nom) + 1] if nom in sys.argv else None
 
 
+def en_ligne(url):
+    try:
+        req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'curl/8'})
+        return urllib.request.urlopen(req, timeout=30).status == 200
+    except urllib.error.HTTPError:
+        return False
+
+
 def attendre(cid):
     for _ in range(40):
         etat = graph('GET', cid, fields='status_code').get('status_code')
@@ -140,7 +148,11 @@ if __name__ == '__main__':
     if '--publier' not in sys.argv:
         sys.exit(0)
     deja = json.load(open(DEJA)) if os.path.exists(DEJA) else {}
-    a = prochain(deja)
+    # Un article construit mais pas encore en ligne (404) n'est pas partagé.
+    absents = {}
+    while (a := prochain({**deja, **absents})) and not en_ligne(a['url']):
+        print('Pas en ligne, ignoré :', a['url'])
+        absents[a['url']] = {}
     if not a:
         print('Tous les articles sont déjà partagés sur Instagram.')
         sys.exit(0)

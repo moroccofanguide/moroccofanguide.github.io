@@ -3,7 +3,7 @@
 > Bateau Espagne – Maroc : 1 h depuis Tarifa, 1 h 30 à 2 h depuis Algésiras, prix du billet à pied ou en voiture, ports d'arrivée, Sète et conseils pour l'été.
 
 URL: https://moroccofanguide.com/traversee-bateau-espagne-maroc/  
-Mis à jour: 2026-12-18
+Mis à jour: 2026-12-21
 
 Prendre le bateau reste la façon la plus simple de venir au Maroc avec sa voiture, et souvent la moins chère quand on voyage à plusieurs. Depuis le sud de l'Espagne, la traversée dure à peine une à deux heures ; depuis la France, comptez de une à près de deux journées de mer. Voici les lignes, les ports d'arrivée et nos conseils pour choisir.
 
@@ -51,7 +51,7 @@ Pour Nador, Oujda, Berkane ou Saïdia, les lignes vers Nador évitent de travers
 
 ### Vous partez de France : Sète – Tanger Med ou Nador
 
-Le port de Sète est le principal port français de passagers vers le Maroc. La traversée dure de 38 à 48 heures environ selon le port d'arrivée et la compagnie, ce qui évite de traverser toute l'Espagne en voiture. Une cabine est vivement conseillée. Le nombre de départs augmente fortement en été.
+Le port de Sète est le principal port français de passagers vers le Maroc. La traversée dure de 38 à 48 heures environ selon le port d'arrivée et la compagnie, ce qui évite de traverser toute l'Espagne en voiture. Une cabine est vivement conseillée. Le nombre de départs augmente fortement en été. Tous les détails dans notre guide [Sète – Tanger en bateau](https://moroccofanguide.com/sete-tanger-bateau/).
 
 ## Réserver pour l'été : nos conseils
 
@@ -65,6 +65,7 @@ Le port de Sète est le principal port français de passagers vers le Maroc. La 
 Dormir à l'arrivée
 
 - [Voir les hôtels à Tanger sur Booking.com](https://www.booking.com/city/ma/tangier.fr.html) — pratique après une traversée tardive vers Tanger Ville ou Tanger Med
+- [Voir les hôtels à Sète sur Booking.com](https://www.booking.com/city/fr/sete.fr.html) — si vous partez de France, arrivez la veille
 
 Liens partenaires : si vous réservez par ce biais, nous touchons une petite commission, sans surcoût pour vous.
 

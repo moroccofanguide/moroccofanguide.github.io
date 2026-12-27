@@ -10,11 +10,21 @@ Guide pratique, écrit depuis le Maroc
 
 # Bateau Espagne Maroc, excursions et villes : le guide pratique
 
-14 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
+15 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
 
-[Voir les 14 guides](#guides)
+[Voir les 15 guides](#guides)
 
 ## Derniers articles
+
+[![Ferry rapide à quai dans le port de Tarifa, avant le départ pour Tanger](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/sete-tanger-bateau/)
+
+Venir au Maroc
+
+### [Sète – Tanger en bateau](https://moroccofanguide.com/sete-tanger-bateau/)
+
+Sète – Tanger Med en bateau : 39 à 48 h de mer, prix d'appel, cabine ou fauteuil, heure d'arrivée au port, documents et retards à prévoir.
+
+21 décembre 2026 · 4 min de lecture
 
 [![Le ksar d'Aït-Ben-Haddou, village fortifié en terre au bord de l'oued](https://moroccofanguide.com/img/benhaddou-500.jpg)](https://moroccofanguide.com/road-trip-maroc/)
 
@@ -144,7 +154,7 @@ Venir au Maroc
 
 Bateau Espagne – Maroc : 1 h depuis Tarifa, 1 h 30 à 2 h depuis Algésiras, prix du billet à pied ou en voiture, ports d'arrivée, Sète et conseils pour l'été.
 
-18 décembre 2026 · 5 min de lecture
+21 décembre 2026 · 5 min de lecture
 
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/excursions-depuis-marrakech/)
 

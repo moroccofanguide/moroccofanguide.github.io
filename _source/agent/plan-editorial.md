@@ -48,11 +48,11 @@ Nouveaux articles : préférer « Sète – Tanger en bateau » (question préci
 
 - 2026-12-03 — Essaouira depuis Marrakech (/essaouira/ · /en/essaouira/) — « essaouira maroc » 9 900, KD 8 ; 3 témoignages (allergytraveller.com 2025-06, bewilderedinmorocco.com 2025-10, oureverywhereview.com 2026-01) ; vécu de l'auteur bienvenu pour la mise à jour
 
+- 2026-12-21 — Sète – Tanger en bateau (/sete-tanger-bateau/ · /en/sete-tangier-ferry/) : ÉCRIT ET CONSTRUIT, PAS EN LIGNE (publier.py non autorisé à la session de la routine) ; 2 avis Trustpilot 2026 (un seul site)
+
 ## À écrire (ordre de priorité — revu le 2026-10-16 d'après les SERP Google FR mobile)
 Règle de priorité : d'abord les requêtes où de PETITS sites sont en tête (place prenable par un site neuf),
 avec intention de réservation ; les requêtes tenues par des opérateurs ou gros comparateurs viennent après.
-1. Sète – Tanger en bateau : durée (39-48 h), ports, conseils — « sete tanger » / « sete tanger bateau » 5 400, KD 0
-   (opérateurs en tête : viser les questions pratiques). [ancien n° 2, devenu 1 le 2026-10-29 : quad publié ; 2026-11-02 : brouillon écrit, bloqué faute de vécu (contenu/brouillons/sete-tanger-bateau.md), 3 questions à l'auteur ; ne pas publier avant contenu/vecu/sete-tanger-bateau.md]
 4. Chefchaouen : que faire, comment y aller depuis Tanger ou Fès — « chefchaouen » 40 500, KD 8 (SERP à vérifier). [2026-11-12 : essayé, prix du bus contradictoires, aucun témoignage daté ; attend contenu/vecu/chefchaouen.md]
 5. Aéroport de Marrakech-Ménara : rejoindre la ville (taxi, bus, transfert) — « aeroport marrakech » 8 100, KD 0.
 6. Coupe du monde 2030 au Maroc : villes, stades — « cdm maroc » 2 900 (sources officielles uniquement).

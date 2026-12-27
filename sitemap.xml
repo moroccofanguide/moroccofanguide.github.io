@@ -85,6 +85,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/morocco-road-trip/"/>
   </url>
   <url>
+    <loc>https://moroccofanguide.com/sete-tanger-bateau/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/sete-tanger-bateau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/sete-tangier-ferry/"/>
+  </url>
+  <url>
     <loc>https://moroccofanguide.com/souks-marrakech/</loc>
     <lastmod>2026-10-19</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/souks-marrakech/"/>
@@ -98,7 +104,7 @@
   </url>
   <url>
     <loc>https://moroccofanguide.com/traversee-bateau-espagne-maroc/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/traversee-bateau-espagne-maroc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/ferry-spain-morocco/"/>
   </url>
@@ -128,7 +134,7 @@
   </url>
   <url>
     <loc>https://moroccofanguide.com/en/ferry-spain-morocco/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/traversee-bateau-espagne-maroc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/ferry-spain-morocco/"/>
   </url>
@@ -191,6 +197,12 @@
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/quad-agafay-marrakech/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/quad-biking-agafay-marrakech/"/>
+  </url>
+  <url>
+    <loc>https://moroccofanguide.com/en/sete-tangier-ferry/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/sete-tanger-bateau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/sete-tangier-ferry/"/>
   </url>
   <url>
     <loc>https://moroccofanguide.com/en/taxis-in-morocco/</loc>
