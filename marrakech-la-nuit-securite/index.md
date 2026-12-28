@@ -3,7 +3,7 @@
 > Marrakech la nuit est-elle sûre ? Où sortir, arnaques de Jemaa el-Fna, rentrer au riad, conseils aux femmes seules, par un habitant du Maroc.
 
 URL: https://moroccofanguide.com/marrakech-la-nuit-securite/  
-Mis à jour: 2026-12-18
+Mis à jour: 2026-12-28
 
 Disons-le franchement : oui, on peut se promener à Marrakech le soir (ou à « Kech », comme disent les jeunes d'ici), et c'est même l'un des meilleurs moments pour découvrir la ville. Mais pas n'importe où ni n'importe comment. Les touristes qui ont un problème la nuit sont presque toujours ceux qui ont quitté, sans s'en rendre compte, les endroits animés où tout le monde les attend. Voici où aller, ce qui peut réellement arriver et comment l'éviter, par quelqu'un qui vit au Maroc.
 
@@ -103,6 +103,10 @@ Liens partenaires : si vous réservez par ce biais, nous touchons une petite com
 Pour vos journées à Marrakech, voir aussi notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
 
 ## Questions fréquentes
+
+### Est-ce que Marrakech craint le soir ?
+
+Non, pas dans les quartiers animés comme Jemaa el-Fna, Guéliz ou l'Hivernage. Le risque est surtout le vol opportuniste et les petites arnaques, pas la violence. Évitez les rues désertes et mal éclairées.
 
 ### Marrakech est-elle dangereuse la nuit ?
 

@@ -3,7 +3,7 @@
 > Taxis in Morocco: metered petit taxis (under 20 DH for a short ride, 20 to 30 DH for 4 km), avoiding the tourist price, grands taxis and inDrive, from a local.
 
 URL: https://moroccofanguide.com/en/taxis-in-morocco/  
-Updated: 2026-10-17
+Updated: 2026-12-28
 
 In Morocco, taxis are the most practical way for a visitor to get around, and also where you are most easily overcharged if you don't know the rules. Petit taxis, grands taxis, ride-hailing apps: here is how it really works, and the habits that make you pay the right price, from someone who lives in Morocco.
 
@@ -88,6 +88,8 @@ If you use it anyway:
 For a pedestrian, the most concrete danger is traffic. In big cities, many scooters ride fast and brush past people, even in medina lanes. Keep your distance, look both ways before crossing and step against the wall when a scooter comes through. And if a driver loses their temper, stay very calm and don't answer back. For evenings in Marrakech, see also [is Marrakech safe at night?](https://moroccofanguide.com/en/is-marrakech-safe-at-night/)
 
 See also: [the ferry from Spain to Morocco](https://moroccofanguide.com/en/ferry-spain-morocco/) (crossing time, distance, ticket prices and ports).
+
+Also read: [Morocco road trip: itineraries, distances and driving times](https://moroccofanguide.com/en/morocco-road-trip/).
 
 ## Frequently asked questions
 

@@ -1,6 +1,6 @@
-# Ferry Spain to Morocco, day trips and cities: the practical guide
+# Morocco travel guide: day trips, cities and how to get there
 
-> Practical Morocco guide: ferry from Spain or France, day trips, the main cities and the 2030 World Cup.
+> Practical Morocco guide: day trips, the main cities, getting there by ferry or road trip, and the 2030 World Cup.
 
 URL: https://moroccofanguide.com/en/
 
@@ -8,7 +8,7 @@ URL: https://moroccofanguide.com/en/
 
 A practical guide, written from Morocco
 
-# Ferry Spain to Morocco, day trips and cities: the practical guide
+# Morocco travel guide: day trips, cities and how to get there
 
 16 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
 
@@ -104,7 +104,7 @@ Getting around
 
 Taxis in Morocco: metered petit taxis (under 20 DH for a short ride, 20 to 30 DH for 4 km), avoiding the tourist price, grands taxis and inDrive, from a local.
 
-17 October 2026 · 6 min read
+28 December 2026 · 6 min read
 
 [![Agadir beach at sunset](https://moroccofanguide.com/img/agadir-500.jpg)](https://moroccofanguide.com/en/morocco-prices/)
 
@@ -114,7 +114,7 @@ Travel tips
 
 How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.
 
-18 December 2026 · 3 min read
+28 December 2026 · 3 min read
 
 [![Hassan Tower and its columns in Rabat](https://moroccofanguide.com/img/rabat-500.jpg)](https://moroccofanguide.com/en/is-morocco-safe/)
 
@@ -164,7 +164,7 @@ Getting to Morocco
 
 Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, ticket prices on foot or by car, arrival ports, Sète crossings and summer tips.
 
-21 December 2026 · 5 min read
+28 December 2026 · 5 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/day-trips-from-marrakech/)
 

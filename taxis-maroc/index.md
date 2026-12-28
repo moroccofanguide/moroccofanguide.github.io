@@ -3,7 +3,7 @@
 > Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH la course courte), grands taxis, inDrive, par un habitant.
 
 URL: https://moroccofanguide.com/taxis-maroc/  
-Mis à jour: 2026-12-18
+Mis à jour: 2026-12-28
 
 Au Maroc, le taxi est le moyen de transport le plus pratique pour un visiteur, et aussi celui où l'on se fait le plus facilement avoir quand on ne connaît pas les règles. Petits taxis, grands taxis, applications de VTC : voici comment ça marche vraiment, et les réflexes à prendre pour payer le juste prix, par quelqu'un qui vit au Maroc.
 
@@ -88,6 +88,8 @@ Si vous l'utilisez quand même :
 Pour un piéton, le danger le plus concret est la circulation. Dans les grandes villes, beaucoup de deux-roues roulent vite et frôlent les passants, jusque dans les ruelles des médinas. Gardez vos distances, regardez des deux côtés avant de traverser et serrez le mur quand une moto arrive. Et si un conducteur s'emporte, restez très calme et ne répondez pas. Pour vos soirées à Marrakech, voir aussi [Marrakech la nuit : est-ce sûr ?](https://moroccofanguide.com/marrakech-la-nuit-securite/)
 
 À lire aussi : [la traversée en bateau entre l'Espagne et le Maroc](https://moroccofanguide.com/traversee-bateau-espagne-maroc/) (durée, distance, prix du billet et ports).
+
+À lire aussi : [road trip au Maroc : itinéraires, distances et temps de route](https://moroccofanguide.com/road-trip-maroc/).
 
 ## Questions fréquentes
 

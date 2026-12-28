@@ -3,7 +3,7 @@
 > Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, ticket prices on foot or by car, arrival ports, Sète crossings and summer tips.
 
 URL: https://moroccofanguide.com/en/ferry-spain-morocco/  
-Updated: 2026-12-21
+Updated: 2026-12-28
 
 Taking the ferry is still the easiest way to bring your own car to Morocco, and often the cheapest when travelling as a group. From southern Spain the crossing takes just one to two hours; from France, expect one to nearly two days at sea. Here are the routes, the arrival ports and our tips for choosing.
 
@@ -74,6 +74,8 @@ Partner links: if you book through them, we earn a small commission at no extra 
 - **A valid passport** for every traveller, children included. Depending on your nationality, you may need a visa: check with the Moroccan consulate.
 - **With a vehicle:** the registration document, your driving licence and insurance valid in Morocco (check that Morocco, code "MA", appears on your green card; otherwise, border insurance can be bought on arrival).
 - If the vehicle is not yours, an authorisation from the owner is required.
+
+Also read: [Morocco road trip: itineraries, distances and driving times](https://moroccofanguide.com/en/morocco-road-trip/).
 
 ## Frequently asked questions
 

@@ -104,7 +104,7 @@ Se déplacer
 
 Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH la course courte), grands taxis, inDrive, par un habitant.
 
-18 décembre 2026 · 6 min de lecture
+28 décembre 2026 · 6 min de lecture
 
 [![La plage d'Agadir au coucher du soleil](https://moroccofanguide.com/img/agadir-500.jpg)](https://moroccofanguide.com/prix-maroc/)
 
@@ -114,7 +114,7 @@ Conseils pratiques
 
 Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi moins de 20 DH la course courte : les prix locaux réels, par un habitant.
 
-18 décembre 2026 · 3 min de lecture
+28 décembre 2026 · 3 min de lecture
 
 [![La place Jemaa el-Fna à Marrakech en fin de journée](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/marrakech-la-nuit-securite/)
 
@@ -124,7 +124,7 @@ Marrakech
 
 Marrakech la nuit est-elle sûre ? Où sortir, arnaques de Jemaa el-Fna, rentrer au riad, conseils aux femmes seules, par un habitant du Maroc.
 
-18 décembre 2026 · 7 min de lecture
+28 décembre 2026 · 8 min de lecture
 
 [![La tour Hassan et ses colonnes à Rabat](https://moroccofanguide.com/img/rabat-500.jpg)](https://moroccofanguide.com/maroc-pays-sur/)
 
@@ -164,7 +164,7 @@ Venir au Maroc
 
 Bateau Espagne – Maroc : 1 h depuis Tarifa, 1 h 30 à 2 h depuis Algésiras, prix du billet à pied ou en voiture, ports d'arrivée, Sète et conseils pour l'été.
 
-21 décembre 2026 · 5 min de lecture
+28 décembre 2026 · 5 min de lecture
 
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/excursions-depuis-marrakech/)
 

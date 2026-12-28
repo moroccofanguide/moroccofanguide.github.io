@@ -3,9 +3,11 @@
 > How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.
 
 URL: https://moroccofanguide.com/en/morocco-prices/  
-Updated: 2026-12-18
+Updated: 2026-12-28
 
 How much does a taxi, a mint tea or a breakfast cost in Morocco? The question matters more than it seems: many visitors pay two or three times the local price without even noticing, because they compare with prices back home. Here are concrete benchmarks from someone who lives in Morocco, so you know what is normal and what is not.
+
+**In short:** a coffee costs 12 to 17 DH, a tea 8 to 15 DH, a quality breakfast 35 to 80 or 90 DH, and a short metered petit taxi ride under 20 DH. Benchmarks noted by a local, in Agadir and Marrakech.
 
 **In this guide**
 
@@ -53,6 +55,8 @@ Petit taxis run on the meter only, with no negotiated fare. In Marrakech, during
 - **In a taxi**, the meter, always.
 
 See also: [the ferry from Spain to Morocco](https://moroccofanguide.com/en/ferry-spain-morocco/) (crossing time, distance, ticket prices and ports).
+
+Also read: [Morocco road trip: itineraries, distances and driving times](https://moroccofanguide.com/en/morocco-road-trip/).
 
 ## Frequently asked questions
 
