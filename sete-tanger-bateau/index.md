@@ -73,6 +73,8 @@ Des passagers qui ont publié [un avis sur Trustpilot](https://fr-be.trustpilot.
 
 Sète convient si vous partez du sud-est de la France et voulez éviter la route. Si vous préférez une mer courte, descendez jusqu'à Algésiras ou Tarifa : la traversée dure alors une à deux heures, avec bien plus de départs. Notre guide du [bateau pour le Maroc](https://moroccofanguide.com/traversee-bateau-espagne-maroc/) compare toutes les lignes. À l'arrivée, lisez aussi nos conseils sur les [taxis au Maroc](https://moroccofanguide.com/taxis-maroc/).
 
+De Tanger, vous pouvez continuer vers [Chefchaouen, la ville bleue](https://moroccofanguide.com/chefchaouen/).
+
 ## Questions fréquentes
 
 ### Combien de temps dure le bateau entre Sète et Tanger ?

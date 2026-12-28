@@ -41,6 +41,8 @@ The November 2025 traveller says ["Driving is chaotic but everyone seems to know
 
 In the February 2025 thread, one traveller suggests starting from Marrakech rather than Rabat, and aiming for Merzouga if the desert is the goal. For trips between cities without a car, see our pages on [taxis](https://moroccofanguide.com/en/taxis-in-morocco/) and the [ferry from Spain](https://moroccofanguide.com/en/ferry-spain-morocco/).
 
+Heading north? Read our guide to [Chefchaouen, the blue town](https://moroccofanguide.com/en/chefchaouen/).
+
 ## Frequently asked questions
 
 ### What average speed should I plan for on a Morocco road trip?

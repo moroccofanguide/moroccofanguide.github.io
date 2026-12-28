@@ -13,6 +13,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/"/>
   </url>
   <url>
+    <loc>https://moroccofanguide.com/chefchaouen/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/chefchaouen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/chefchaouen/"/>
+  </url>
+  <url>
     <loc>https://moroccofanguide.com/confidentialite/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/confidentialite/"/>
@@ -119,6 +125,12 @@
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/desert-agafay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/agafay-desert/"/>
+  </url>
+  <url>
+    <loc>https://moroccofanguide.com/en/chefchaouen/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/chefchaouen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/chefchaouen/"/>
   </url>
   <url>
     <loc>https://moroccofanguide.com/en/day-trips-from-marrakech/</loc>

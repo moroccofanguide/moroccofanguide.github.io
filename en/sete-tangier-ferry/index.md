@@ -73,6 +73,8 @@ Passengers who posted [reviews on Trustpilot](https://fr-be.trustpilot.com/revie
 
 Sète suits you if you start from south-east France and want to avoid driving. If you prefer a short sea crossing, drive down to Algeciras or Tarifa: it takes one to two hours, with far more sailings. Our [ferry to Morocco guide](https://moroccofanguide.com/en/ferry-spain-morocco/) compares every route. Before landing, also read our advice on [taxis in Morocco](https://moroccofanguide.com/en/taxis-in-morocco/).
 
+From Tangier you can carry on to [Chefchaouen, the blue town](https://moroccofanguide.com/en/chefchaouen/).
+
 ## Frequently asked questions
 
 ### How long is the ferry from Sète to Tangier?

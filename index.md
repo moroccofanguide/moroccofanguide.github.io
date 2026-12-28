@@ -10,11 +10,21 @@ Guide pratique, écrit depuis le Maroc
 
 # Bateau Espagne Maroc, excursions et villes : le guide pratique
 
-15 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
+16 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
 
-[Voir les 15 guides](#guides)
+[Voir les 16 guides](#guides)
 
 ## Derniers articles
+
+[![Ruelle bleue de la médina de Chefchaouen](https://moroccofanguide.com/img/chefchaouen-500.jpg)](https://moroccofanguide.com/chefchaouen/)
+
+Voyager au Maroc
+
+### [Chefchaouen](https://moroccofanguide.com/chefchaouen/)
+
+Chefchaouen depuis Tanger ou Fès : bus ou grand taxi, temps de route, médina bleue, coucher de soleil, cascades d'Akchour et durée conseillée.
+
+28 décembre 2026 · 3 min de lecture
 
 [![Ferry rapide à quai dans le port de Tarifa, avant le départ pour Tanger](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/sete-tanger-bateau/)
 

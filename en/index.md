@@ -10,11 +10,21 @@ A practical guide, written from Morocco
 
 # Ferry Spain to Morocco, day trips and cities: the practical guide
 
-15 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
+16 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
 
-[See the 15 guides](#guides)
+[See the 16 guides](#guides)
 
 ## Latest articles
+
+[![A blue alley in the medina of Chefchaouen](https://moroccofanguide.com/img/chefchaouen-500.jpg)](https://moroccofanguide.com/en/chefchaouen/)
+
+Travelling in Morocco
+
+### [Chefchaouen](https://moroccofanguide.com/en/chefchaouen/)
+
+Chefchaouen from Tangier or Fez: bus or grand taxi, journey times, the blue medina, sunset viewpoint, Akchour waterfalls and how long to stay.
+
+28 December 2026 · 3 min read
 
 [![Fast ferry docked in Tarifa harbour before leaving for Tangier](https://moroccofanguide.com/img/ferry-500.jpg)](https://moroccofanguide.com/en/sete-tangier-ferry/)
 

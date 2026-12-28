@@ -41,6 +41,8 @@ Le voyageur de novembre 2025 décrit une conduite chaotique, mais où chacun sem
 
 Sur le fil de février 2025, un voyageur suggère de partir de Marrakech plutôt que de Rabat, et de viser Merzouga si l'objectif est le désert. Pour les trajets entre villes sans voiture, voyez nos pages sur les [taxis](https://moroccofanguide.com/taxis-maroc/) et la [traversée en bateau depuis l'Espagne](https://moroccofanguide.com/traversee-bateau-espagne-maroc/).
 
+Sur la route du nord, lisez notre guide de [Chefchaouen, la ville bleue](https://moroccofanguide.com/chefchaouen/).
+
 ## Questions fréquentes
 
 ### Quelle vitesse moyenne prévoir pour un road trip au Maroc ?
