@@ -114,7 +114,7 @@ Travel tips
 
 How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.
 
-28 December 2026 · 3 min read
+30 December 2026 · 3 min read
 
 [![Hassan Tower and its columns in Rabat](https://moroccofanguide.com/img/rabat-500.jpg)](https://moroccofanguide.com/en/is-morocco-safe/)
 
@@ -162,9 +162,9 @@ Getting to Morocco
 
 ### [Ferry to Morocco: every crossing](https://moroccofanguide.com/en/ferry-spain-morocco/)
 
-Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, ticket prices on foot or by car, arrival ports, Sète crossings and summer tips.
+Ferry from Spain to Morocco: 1 h from Tarifa, 1 h 30 to 2 h from Algeciras, a 14 km strait, ticket prices on foot or by car, arrival ports.
 
-28 December 2026 · 5 min read
+30 December 2026 · 5 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/day-trips-from-marrakech/)
 

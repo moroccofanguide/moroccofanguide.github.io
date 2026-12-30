@@ -1,9 +1,9 @@
 # Bateau pour le Maroc : toutes les traversées depuis l'Espagne et la France
 
-> Bateau Espagne – Maroc : 1 h depuis Tarifa, 1 h 30 à 2 h depuis Algésiras, prix du billet à pied ou en voiture, ports d'arrivée, Sète et conseils pour l'été.
+> Bateau Espagne – Maroc : 1 h depuis Tarifa, 1 h 30 à 2 h depuis Algésiras, détroit de 14 km, prix du billet à pied ou en voiture, ports d'arrivée.
 
 URL: https://moroccofanguide.com/traversee-bateau-espagne-maroc/  
-Mis à jour: 2026-12-28
+Mis à jour: 2026-12-30
 
 Prendre le bateau reste la façon la plus simple de venir au Maroc avec sa voiture, et souvent la moins chère quand on voyage à plusieurs. Depuis le sud de l'Espagne, la traversée dure à peine une à deux heures ; depuis la France, comptez de une à près de deux journées de mer. Voici les lignes, les ports d'arrivée et nos conseils pour choisir.
 

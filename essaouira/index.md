@@ -3,9 +3,11 @@
 > Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
 URL: https://moroccofanguide.com/essaouira/  
-Mis à jour: 2026-12-18
+Mis à jour: 2026-12-30
 
 Depuis Marrakech, comptez environ 3 heures de route pour rejoindre Essaouira, en bus, en grand taxi privé ou en excursion organisée. La journée est faisable, mais courte : avec une nuit sur place, vous profitez vraiment de la médina, du port et de la plage.
+
+**En bref :** Comptez environ 3 heures de route, en bus, en grand taxi privé ou en excursion organisée. Les compagnies de bus Supratours et CTM assurent la liaison, environ 3 h de bus depuis Marrakech. Partez tôt pour une journée complète, car la médina et le port se visitent à pied en quelques heures.
 
 **Au sommaire**
 

@@ -3,9 +3,11 @@
 > Jardin Majorelle : billets sur le seul site officiel, horaires, musée YSL et musée berbère, meilleur créneau pour éviter la foule.
 
 URL: https://moroccofanguide.com/jardin-majorelle/  
-Mis à jour: 2026-12-18
+Mis à jour: 2026-12-30
 
 Le Jardin Majorelle est le site le plus visité de Marrakech : un jardin de cactus, de palmiers et de bambous autour d'un ancien atelier peint d'un bleu intense, devenu l'une des images les plus connues du Maroc. Sa visite se prépare : les billets ne se vendent qu'en ligne, sur un seul site officiel, et la foule arrive vite. Voici comment acheter le bon billet, quels horaires retenir et comment combiner le jardin avec les musées voisins. Pour le reste de la ville, voir notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
+
+**En bref :** Des guides publiés en 2026 indiquent environ 170 DH pour le jardin seul, adulte non résident, contre 150 DH en 2023. Le musée berbère et le musée Yves Saint Laurent coûtent en plus. Les billets se réservent sur la billetterie officielle, et les créneaux du matin partent en premier.
 
 **Au sommaire**
 
