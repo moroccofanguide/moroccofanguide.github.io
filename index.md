@@ -10,11 +10,21 @@ Guide pratique, écrit depuis le Maroc
 
 # Bateau Espagne Maroc, excursions et villes : le guide pratique
 
-16 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
+17 guides pratiques en français pour venir au Maroc, s'y déplacer et profiter des villes avant la Coupe du monde 2030. Gratuits, chacun daté.
 
-[Voir les 16 guides](#guides)
+[Voir les 17 guides](#guides)
 
 ## Derniers articles
+
+[![Le minaret de la Koutoubia au-dessus des toits de Marrakech](https://moroccofanguide.com/img/marrakech-500.jpg)](https://moroccofanguide.com/aeroport-marrakech/)
+
+Marrakech
+
+### [Aéroport de Marrakech : rejoindre la ville](https://moroccofanguide.com/aeroport-marrakech/)
+
+De l'aéroport de Marrakech à la médina : bus 19 à 30 MAD, taxi (prix indicatifs de jour et de nuit), transfert réservé et erreurs à éviter.
+
+31 décembre 2026 · 3 min de lecture
 
 [![Ruelle bleue de la médina de Chefchaouen](https://moroccofanguide.com/img/chefchaouen-500.jpg)](https://moroccofanguide.com/chefchaouen/)
 
@@ -104,7 +114,7 @@ Se déplacer
 
 Prix d'un taxi à Marrakech et au Maroc : petit taxi au compteur (moins de 20 DH la course courte), grands taxis, inDrive, par un habitant.
 
-28 décembre 2026 · 6 min de lecture
+28 décembre 2026 · 7 min de lecture
 
 [![La plage d'Agadir au coucher du soleil](https://moroccofanguide.com/img/agadir-500.jpg)](https://moroccofanguide.com/prix-maroc/)
 

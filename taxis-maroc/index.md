@@ -20,7 +20,7 @@ Au Maroc, le taxi est le moyen de transport le plus pratique pour un visiteur, e
 
 ## Petits taxis : la règle du compteur
 
-Les **petits taxis** circulent à l'intérieur des villes. Leur couleur change selon la ville : beiges à Marrakech, rouges à Casablanca, par exemple. C'est le moyen le plus simple pour vos trajets en ville et pour rentrer le soir.
+Les **petits taxis** circulent à l'intérieur des villes. Leur couleur change selon la ville : beiges à Marrakech, rouges à Casablanca, par exemple. C'est le moyen le plus simple pour vos trajets en ville et pour rentrer le soir. À l'arrivée en avion, voir [de l'aéroport de Marrakech à la ville](https://moroccofanguide.com/aeroport-marrakech/).
 
 La règle d'or : **exigez le compteur et ne demandez jamais de prix pour une course**. Un chauffeur qui refuse le compteur et vous annonce un forfait vous fera presque toujours payer bien trop cher : descendez et prenez le suivant, il y en a toujours un autre.
 

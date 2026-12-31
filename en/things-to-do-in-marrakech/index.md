@@ -114,7 +114,7 @@ Partner links: if you book through them, we earn a small commission at no extra 
 - **Touts:** in the medina, politely decline improvised "guides" offering to show you the way; book a licensed guide in advance instead.
 - **Haggling:** it is part of the game in the souks; keep smiling and set yourself a maximum price.
 - **Dress:** clothes covering shoulders and knees are appreciated in the medina.
-- **Getting there:** Marrakech has an international airport; driving from Europe, see our guide to [ferries to Morocco](https://moroccofanguide.com/en/ferry-spain-morocco/).
+- **Getting there:** Marrakech has an international airport (see [how to get from the airport into town](https://moroccofanguide.com/en/marrakech-airport-to-city/)); driving from Europe, see our guide to [ferries to Morocco](https://moroccofanguide.com/en/ferry-spain-morocco/).
 
 ## Frequently asked questions
 

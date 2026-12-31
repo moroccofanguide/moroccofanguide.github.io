@@ -114,7 +114,7 @@ Liens partenaires : si vous réservez par ce biais, nous touchons une petite com
 - **Guides et rabatteurs :** dans la médina, déclinez poliment les « guides » improvisés qui proposent de vous montrer le chemin ; préférez un guide agréé réservé à l'avance.
 - **Marchandage :** dans les souks, il fait partie du jeu ; restez souriant et fixez-vous un prix maximal.
 - **Tenue :** une tenue couvrant épaules et genoux est appréciée dans la médina.
-- **Pour venir :** Marrakech dispose d'un aéroport international ; depuis l'Europe en voiture, voir notre guide des [traversées en bateau vers le Maroc](https://moroccofanguide.com/traversee-bateau-espagne-maroc/).
+- **Pour venir :** Marrakech dispose d'un aéroport international (voir [comment rejoindre la ville depuis l'aéroport](https://moroccofanguide.com/aeroport-marrakech/)) ; depuis l'Europe en voiture, voir notre guide des [traversées en bateau vers le Maroc](https://moroccofanguide.com/traversee-bateau-espagne-maroc/).
 
 ## Questions fréquentes
 

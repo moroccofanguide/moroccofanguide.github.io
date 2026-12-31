@@ -10,11 +10,21 @@ A practical guide, written from Morocco
 
 # Morocco travel guide: day trips, cities and how to get there
 
-16 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
+17 practical guides in English on getting to Morocco, getting around and enjoying the cities ahead of the 2030 World Cup. Free, each one dated.
 
-[See the 16 guides](#guides)
+[See the 17 guides](#guides)
 
 ## Latest articles
+
+[![The Koutoubia minaret above the rooftops of Marrakech](https://moroccofanguide.com/img/marrakech-500.jpg)](https://moroccofanguide.com/en/marrakech-airport-to-city/)
+
+Marrakech
+
+### [Marrakech airport to the city](https://moroccofanguide.com/en/marrakech-airport-to-city/)
+
+Marrakech airport to the medina: bus 19 for 30 MAD, taxi fare ranges by day and night, pre-booked transfers and the mistakes to avoid.
+
+31 December 2026 · 3 min read
 
 [![A blue alley in the medina of Chefchaouen](https://moroccofanguide.com/img/chefchaouen-500.jpg)](https://moroccofanguide.com/en/chefchaouen/)
 

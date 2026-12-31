@@ -20,7 +20,7 @@ In Morocco, taxis are the most practical way for a visitor to get around, and al
 
 ## Petit taxis: the meter rule
 
-**Petit taxis** operate within cities. Their colour depends on the city: beige in Marrakech and red in Casablanca, for example. They are the simplest option for trips around town and for getting back in the evening.
+**Petit taxis** operate within cities. Their colour depends on the city: beige in Marrakech and red in Casablanca, for example. They are the simplest option for trips around town and for getting back in the evening. Arriving by plane? See [Marrakech airport to the city](https://moroccofanguide.com/en/marrakech-airport-to-city/).
 
 The golden rule: **insist on the meter and never ask for a price for the ride**. A driver who refuses the meter and quotes you a flat fare will almost always overcharge you: get out and take the next one, there is always another.
 

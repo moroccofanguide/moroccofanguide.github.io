@@ -13,6 +13,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/"/>
   </url>
   <url>
+    <loc>https://moroccofanguide.com/aeroport-marrakech/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/aeroport-marrakech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/marrakech-airport-to-city/"/>
+  </url>
+  <url>
     <loc>https://moroccofanguide.com/chefchaouen/</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/chefchaouen/"/>
@@ -179,6 +185,12 @@
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/jardin-majorelle/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/majorelle-garden/"/>
+  </url>
+  <url>
+    <loc>https://moroccofanguide.com/en/marrakech-airport-to-city/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moroccofanguide.com/aeroport-marrakech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moroccofanguide.com/en/marrakech-airport-to-city/"/>
   </url>
   <url>
     <loc>https://moroccofanguide.com/en/marrakech-souks/</loc>
