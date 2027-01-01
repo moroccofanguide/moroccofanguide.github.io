@@ -37,6 +37,7 @@ Idées DataForSEO (Google Ads France, 27/10, 5 728 idées, fichier donnees/20261
 Nouveaux articles : préférer « Sète – Tanger en bateau » (question précise, KD 0) à des sujets génériques.
 
 ## Publiés
+- 2026-12-31 : Aéroport de Marrakech vers la ville (/aeroport-marrakech/, /en/marrakech-airport-to-city/).
 - 2026-10-15 — Bateau pour le Maroc (/traversee-bateau-espagne-maroc/ · /en/ferry-spain-morocco/)
 - 2026-10-15 — Excursions depuis Marrakech (/excursions-depuis-marrakech/ · /en/day-trips-from-marrakech/) — « excursion marrakech » 2 900/mois
 - 2026-10-16 — Que faire à Marrakech (/que-faire-a-marrakech/ · /en/things-to-do-in-marrakech/) — 4 400/mois
@@ -55,7 +56,6 @@ Nouveaux articles : préférer « Sète – Tanger en bateau » (question préci
 ## À écrire (ordre de priorité — revu le 2026-10-16 d'après les SERP Google FR mobile)
 Règle de priorité : d'abord les requêtes où de PETITS sites sont en tête (place prenable par un site neuf),
 avec intention de réservation ; les requêtes tenues par des opérateurs ou gros comparateurs viennent après.
-5. Aéroport de Marrakech-Ménara : rejoindre la ville (taxi, bus, transfert) — « aeroport marrakech » 8 100, KD 0.
 6. Coupe du monde 2030 au Maroc : villes, stades — « cdm maroc » 2 900 (sources officielles uniquement).
 7. Guides de villes de l'accueil (tuiles « Guide à venir » depuis le 24/10, demande d'abdallah) : Fès, Tanger, Casablanca, Rabat, Agadir — volumes à vérifier, une tuile devient cliquable dès que son guide est publié.
 8. Train Al Boraq ; Tanger Med ; assurance voiture ; Merzouga 3 jours ; Opération Marhaba.
