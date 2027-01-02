@@ -64,7 +64,7 @@ Marrakech
 
 Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
 
-18 December 2026 · 4 min read
+2 January 2027 · 4 min read
 
 [![Camels in the Agafay desert with the Atlas mountains behind](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/en/quad-biking-agafay-marrakech/)
 
@@ -84,7 +84,7 @@ Marrakech
 
 Majorelle Garden: buy tickets on the only official site, opening hours, YSL and Berber museums, and the best time slot to avoid crowds.
 
-18 December 2026 · 6 min read
+2 January 2027 · 6 min read
 
 [![Jemaa el-Fna square in Marrakech in the late afternoon](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/en/jemaa-el-fna/)
 
@@ -124,7 +124,7 @@ Travel tips
 
 How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.
 
-30 December 2026 · 3 min read
+2 January 2027 · 4 min read
 
 [![Hassan Tower and its columns in Rabat](https://moroccofanguide.com/img/rabat-500.jpg)](https://moroccofanguide.com/en/is-morocco-safe/)
 

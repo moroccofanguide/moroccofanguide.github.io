@@ -3,7 +3,7 @@
 > How much does a coffee cost in Morocco? 12 to 17 DH, mint tea 8 to 15 DH, a short metered taxi ride under 20 DH: real local prices.
 
 URL: https://moroccofanguide.com/en/morocco-prices/  
-Updated: 2026-12-30
+Updated: 2027-01-02
 
 How much does a taxi, a mint tea or a breakfast cost in Morocco? The question matters more than it seems: many visitors pay two or three times the local price without even noticing, because they compare with prices back home. Here are concrete benchmarks from someone who lives in Morocco, so you know what is normal and what is not.
 
@@ -16,7 +16,8 @@ How much does a taxi, a mint tea or a breakfast cost in Morocco? The question ma
 3. [Taxis](#s3)
 4. [Other everyday benchmarks](#s4)
 5. [Good habits](#s5)
-6. [Frequently asked questions](#faq)
+6. [Dates to know in 2027](#s6)
+7. [Frequently asked questions](#faq)
 
 ## Why everything seems "cheap"
 
@@ -54,6 +55,14 @@ Petit taxis run on the meter only, with no negotiated fare. In Marrakech, during
 - **Check the bill**: dishes added "for you to taste", drinks you did not order.
 - **In a taxi**, the meter, always.
 
+## Dates to know in 2027
+
+**National public holidays**: 1 January, 11 January, 14 January (Amazigh New Year), 1 May, 30 July, 14 August, 20 and 21 August, 31 October, 6 November and 18 November.
+
+**Religious holidays, provisional dates** because they depend on the sighting of the moon: Ramadan from 8 February, Eid al-Fitr on 10 and 11 March, Eid al-Adha on 17 May (the 18th is also a day off for government offices), Islamic New Year on 6 June, Mawlid on 15 August.
+
+Dates noted on 1 January 2027 from [timeanddate.com](https://www.timeanddate.com/holidays/morocco/2027) and [officeholidays.com](https://www.officeholidays.com/countries/morocco/2027), calendar websites and not official sources. They can vary by one day. Hours and prices can change during these periods: check before you go.
+
 See also: [the ferry from Spain to Morocco](https://moroccofanguide.com/en/ferry-spain-morocco/) (crossing time, distance, ticket prices and ports).
 
 Also read: [Morocco road trip: itineraries, distances and driving times](https://moroccofanguide.com/en/morocco-road-trip/).
@@ -76,7 +85,7 @@ In Agadir, a quality breakfast costs between 35 and 80 or 90 DH. At that price i
 
 Always ask the price first, compare with local rather than European prices, and insist on the meter in a taxi.
 
-Guide prices from someone who lives in Morocco, October 2026. They can vary with the city, the place and the season.
+Guide prices from someone who lives in Morocco, October 2026, to check before you go. They can vary with the city, the place and the season.
 
 ---
 

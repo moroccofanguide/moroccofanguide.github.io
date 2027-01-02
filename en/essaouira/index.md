@@ -3,7 +3,7 @@
 > Marrakech to Essaouira by bus, taxi or tour, day trip or overnight, wind, swimming, medina and fishing port. Practical tips.
 
 URL: https://moroccofanguide.com/en/essaouira/  
-Updated: 2026-12-18
+Updated: 2027-01-02
 
 Allow about 3 hours to get from Marrakech to Essaouira, by bus, private grand taxi or organised tour. A day trip works but feels short: with a night there you can properly enjoy the medina, the port and the beach.
 
@@ -47,7 +47,7 @@ The port is a highlight: boats, nets, gulls and fish stalls. Travellers describe
 
 ### The Gnaoua festival
 
-Every June the Gnaoua and World Music Festival takes over the town. The 28th edition has been [announced for 24 to 26 June 2027](https://fr.le360.ma/culture/festival-gnaoua-2026-plus-de-300000-festivaliers_ZVUHIQCWUBED3PG727SLTSZ7IQ/) (source in French). Book accommodation well ahead for those dates.
+Every June the Gnaoua and World Music Festival takes over the town. The 28th edition has been [announced for 24 to 26 June 2027](https://www.festival-gnaoua.net/) by the festival. Book accommodation well ahead for those dates.
 
 ## Wind, beach and swimming
 

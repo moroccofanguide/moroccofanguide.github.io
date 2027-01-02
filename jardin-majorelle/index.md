@@ -3,11 +3,11 @@
 > Jardin Majorelle : billets sur le seul site officiel, horaires, musée YSL et musée berbère, meilleur créneau pour éviter la foule.
 
 URL: https://moroccofanguide.com/jardin-majorelle/  
-Mis à jour: 2026-12-30
+Mis à jour: 2027-01-02
 
 Le Jardin Majorelle est le site le plus visité de Marrakech : un jardin de cactus, de palmiers et de bambous autour d'un ancien atelier peint d'un bleu intense, devenu l'une des images les plus connues du Maroc. Sa visite se prépare : les billets ne se vendent qu'en ligne, sur un seul site officiel, et la foule arrive vite. Voici comment acheter le bon billet, quels horaires retenir et comment combiner le jardin avec les musées voisins. Pour le reste de la ville, voir notre guide [que faire à Marrakech](https://moroccofanguide.com/que-faire-a-marrakech/).
 
-**En bref :** Des guides publiés en 2026 indiquent environ 170 DH pour le jardin seul, adulte non résident, contre 150 DH en 2023. Le musée berbère et le musée Yves Saint Laurent coûtent en plus. Les billets se réservent sur la billetterie officielle, et les créneaux du matin partent en premier.
+**En bref :** Le site officiel du jardin indique 170 DH au tarif public et 75 DH pour les résidents au Maroc (relevé le 1er janvier 2027, à vérifier avant le départ). Le musée berbère et le musée Yves Saint Laurent coûtent en plus. Les billets se réservent sur la billetterie officielle, et les créneaux du matin partent en premier.
 
 **Au sommaire**
 
@@ -28,7 +28,7 @@ Le Jardin Majorelle est le site le plus visité de Marrakech : un jardin de cact
 | Jardin privé de la Villa Oasis | 8 h - 16 h 30 (dernier accès 16 h) | Fermé le mercredi | 20 à 30 min |
 | Musée Yves Saint Laurent Marrakech (rue voisine) | 10 h - 18 h (dernier accès 17 h 30) | Fermé le mercredi | 1 h |
 
-Horaires indicatifs relevés en octobre 2026 sur le [site officiel du Jardin Majorelle](https://www.jardinmajorelle.com/) et sur sa [billetterie](https://tickets.jardinmajorelle.com/) : ils peuvent changer (fermetures temporaires des musées pour les expositions, ramadan). Vérifiez avant de partir.
+Horaires de la page d'accueil du [site officiel du Jardin Majorelle](https://www.jardinmajorelle.com/), relevés le 1er janvier 2027. Une autre page du même site donne des horaires un peu différents (ouverture à 8 h 30, fermeture jusqu'à 18 h 30) et ils peuvent changer (fermetures temporaires des musées pour les expositions, ramadan). Horaires indicatifs, à vérifier avant le départ.
 
 ## Acheter son billet sans se faire avoir
 
@@ -36,7 +36,7 @@ Depuis 2023, il n'y a plus de guichet à l'entrée : **les billets s'achètent u
 
 - **Méfiez-vous des sites qui imitent la billetterie** ou revendent l'entrée plus cher. Tapez l'adresse vous-même plutôt que de cliquer sur une annonce.
 - **Choisissez votre formule :** jardin seul, jardin et musée berbère, ou billet combiné avec le musée Yves Saint Laurent.
-- **Prix :** des guides publiés en 2026 indiquent environ 170 DH pour l'entrée du jardin seul pour un adulte non résident (150 DH en 2023), avec un tarif réduit pour les étudiants et les enfants. Le tarif exact s'affiche sur la billetterie au moment de l'achat.
+- **Prix :** le site officiel du jardin indique 170 DH au tarif public et 75 DH pour les résidents au Maroc (relevé le 1er janvier 2027), avec des tarifs réduits pour les étudiants et la gratuité pour les enfants de moins de 10 ans accompagnés. Le tarif exact s'affiche sur la billetterie au moment de l'achat.
 - **Gardez le billet sur votre téléphone** (e-mail de confirmation avec le code QR) et présentez-vous à l'heure de votre créneau.
 
 **Astuce :** les créneaux du matin partent en premier, surtout le week-end et au printemps ou en automne. Réservez dès que vos dates sont fixées.
@@ -83,7 +83,7 @@ Non. Les billets se vendent uniquement en ligne, pour une date et un créneau ho
 
 ### Combien coûte l'entrée du Jardin Majorelle ?
 
-Des guides publiés en 2026 indiquent environ 170 DH pour le jardin seul pour un adulte non résident, davantage avec le musée berbère ou le musée Yves Saint Laurent. Le prix exact s'affiche sur la billetterie officielle.
+Le site officiel indique 170 DH au tarif public pour le jardin seul (relevé le 1er janvier 2027), davantage avec le musée berbère ou le musée Yves Saint Laurent, dont nous n'avons pas pu lire les tarifs. Le prix exact s'affiche sur la billetterie officielle.
 
 ### Quel jour le Jardin Majorelle est-il fermé ?
 

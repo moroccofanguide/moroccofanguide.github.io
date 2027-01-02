@@ -3,7 +3,7 @@
 > Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
 URL: https://moroccofanguide.com/essaouira/  
-Mis à jour: 2026-12-30
+Mis à jour: 2027-01-02
 
 Depuis Marrakech, comptez environ 3 heures de route pour rejoindre Essaouira, en bus, en grand taxi privé ou en excursion organisée. La journée est faisable, mais courte : avec une nuit sur place, vous profitez vraiment de la médina, du port et de la plage.
 
@@ -49,7 +49,7 @@ Le port est l'un des moments forts : barques, filets, mouettes et étals de pois
 
 ### Le festival Gnaoua
 
-Chaque année en juin, le Festival Gnaoua et musiques du monde anime la ville. La 28e édition est [annoncée du 24 au 26 juin 2027](https://fr.le360.ma/culture/festival-gnaoua-2026-plus-de-300000-festivaliers_ZVUHIQCWUBED3PG727SLTSZ7IQ/). Réservez votre hébergement très en avance à ces dates.
+Chaque année en juin, le Festival Gnaoua et musiques du monde anime la ville. La 28e édition est [annoncée du 24 au 26 juin 2027 par le festival](https://www.festival-gnaoua.net/). Réservez votre hébergement très en avance à ces dates.
 
 ## Vent, plage et baignade
 

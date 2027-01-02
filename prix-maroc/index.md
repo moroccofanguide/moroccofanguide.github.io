@@ -3,7 +3,7 @@
 > Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi moins de 20 DH la course courte : les prix locaux réels, par un habitant.
 
 URL: https://moroccofanguide.com/prix-maroc/  
-Mis à jour: 2026-12-30
+Mis à jour: 2027-01-02
 
 Combien coûte un taxi, un thé ou un petit-déjeuner au Maroc ? La question compte plus qu'il n'y paraît : beaucoup de visiteurs paient deux ou trois fois le prix local sans même s'en rendre compte, parce qu'ils comparent avec les prix de chez eux. Voici des repères concrets, donnés par quelqu'un qui vit au Maroc, pour savoir ce qui est normal et ce qui ne l'est pas.
 
@@ -16,7 +16,8 @@ Combien coûte un taxi, un thé ou un petit-déjeuner au Maroc ? La question com
 3. [Taxis](#s3)
 4. [Autres repères du quotidien](#s4)
 5. [Les bons réflexes](#s5)
-6. [Questions fréquentes](#faq)
+6. [Dates à connaître en 2027](#s6)
+7. [Questions fréquentes](#faq)
 
 ## Pourquoi tout semble « pas cher »
 
@@ -54,6 +55,14 @@ Le petit taxi roule exclusivement au compteur, sans prix négocié. À Marrakech
 - **Vérifiez l'addition** : plats ajoutés « pour goûter », boissons non commandées.
 - **Pour le taxi**, le compteur, toujours.
 
+## Dates à connaître en 2027
+
+**Jours fériés nationaux** : 1er janvier, 11 janvier, 14 janvier (Nouvel an amazigh), 1er mai, 30 juillet, 14 août, 20 et 21 août, 31 octobre, 6 novembre et 18 novembre.
+
+**Fêtes religieuses, dates prévisionnelles** car elles dépendent de l'observation de la lune : Ramadan à partir du 8 février, Aïd al-Fitr les 10 et 11 mars, Aïd al-Adha le 17 mai (le 18 est aussi férié pour les administrations), Nouvel an hégirien le 6 juin, Mawlid le 15 août.
+
+Dates relevées le 1er janvier 2027 sur [timeanddate.com](https://www.timeanddate.com/holidays/morocco/2027) et [officeholidays.com](https://www.officeholidays.com/countries/morocco/2027), sites de calendriers et non sources officielles. Elles peuvent varier d'un jour. Horaires et prix peuvent changer pendant ces périodes : vérifiez avant le départ.
+
 À lire aussi : [la traversée en bateau entre l'Espagne et le Maroc](https://moroccofanguide.com/traversee-bateau-espagne-maroc/) (durée, distance, prix du billet et ports).
 
 À lire aussi : [road trip au Maroc : itinéraires, distances et temps de route](https://moroccofanguide.com/road-trip-maroc/).
@@ -76,7 +85,7 @@ Entre 12 et 17 DH, ce dernier prix concernant plutôt les cafés les plus chers.
 
 Demandez toujours le prix avant, comparez avec les prix locaux plutôt qu'européens, et exigez le compteur en taxi.
 
-Prix indicatifs relevés par un habitant du Maroc en octobre 2026. Ils peuvent varier selon la ville, l'établissement et la saison.
+Prix indicatifs relevés par un habitant du Maroc en octobre 2026, à vérifier avant le départ. Ils peuvent varier selon la ville, l'établissement et la saison.
 
 ---
 

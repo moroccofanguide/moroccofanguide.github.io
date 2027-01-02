@@ -3,7 +3,7 @@
 > Majorelle Garden: buy tickets on the only official site, opening hours, YSL and Berber museums, and the best time slot to avoid crowds.
 
 URL: https://moroccofanguide.com/en/majorelle-garden/  
-Updated: 2026-12-18
+Updated: 2027-01-02
 
 The Jardin Majorelle is the most visited site in Marrakech: a garden of cacti, palms and bamboo around a former studio painted an intense blue, now one of Morocco's best-known images. A visit needs a little planning: tickets are sold online only, on a single official website, and the crowds build quickly. Here is how to buy the right ticket, which opening hours to remember and how to combine the garden with the museums next door. For the rest of the city, see our guide to [things to do in Marrakech](https://moroccofanguide.com/en/things-to-do-in-marrakech/).
 
@@ -26,7 +26,7 @@ The Jardin Majorelle is the most visited site in Marrakech: a garden of cacti, p
 | Villa Oasis private garden | 8 am - 4:30 pm (last entry 4 pm) | Closed on Wednesdays | 20 to 30 min |
 | Musée Yves Saint Laurent Marrakech (next street) | 10 am - 6 pm (last entry 5:30 pm) | Closed on Wednesdays | 1 hour |
 
-Indicative hours checked in October 2026 on the [official Jardin Majorelle website](https://www.jardinmajorelle.com/) and its [ticket office](https://tickets.jardinmajorelle.com/). They can change (temporary museum closures between exhibitions, Ramadan): check before you go.
+Hours from the home page of the [official Jardin Majorelle website](https://www.jardinmajorelle.com/), checked on 1 January 2027. Another page of the same site gives slightly different hours (opening at 8:30 am, closing up to 6:30 pm), and they can change (temporary museum closures between exhibitions, Ramadan). Indicative hours, check before you go.
 
 ## Buying your ticket safely
 
@@ -34,7 +34,7 @@ Since 2023 there has been no ticket desk at the entrance: **tickets are sold onl
 
 - **Beware of websites that imitate the ticket office** or resell entry at a mark-up. Type the address yourself rather than clicking on an ad.
 - **Pick your option:** garden only, garden and Berber museum, or a combined ticket with the Yves Saint Laurent museum.
-- **Price:** guides published in 2026 give about 170 MAD for garden-only entry for a non-resident adult (150 MAD in 2023), with reduced rates for students and children. The exact price is shown on the ticket office when you buy.
+- **Price:** the official website gives 170 MAD at the public rate and 75 MAD for residents of Morocco (checked on 1 January 2027), with reduced rates for students and free entry for accompanied children under 10. The exact price is shown on the ticket office when you buy.
 - **Keep the ticket on your phone** (confirmation e-mail with the QR code) and turn up at your time slot.
 
 **Tip:** morning slots go first, especially at weekends and in spring and autumn. Book as soon as your dates are fixed.
@@ -81,7 +81,7 @@ No. Tickets are sold online only, for a date and time slot, on the official tick
 
 ### How much is the entrance fee for the Majorelle Garden?
 
-Guides published in 2026 give about 170 MAD for garden-only entry for a non-resident adult, more with the Berber museum or the Yves Saint Laurent museum. The exact price is shown on the official ticket office.
+The official website gives 170 MAD at the public rate for garden-only entry (checked on 1 January 2027), more with the Berber museum or the Yves Saint Laurent museum, whose prices we could not read. The exact price is shown on the official ticket office.
 
 ### Which day is the Jardin Majorelle closed?
 

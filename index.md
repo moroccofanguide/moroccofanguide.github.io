@@ -64,7 +64,7 @@ Marrakech
 
 Essaouira depuis Marrakech : trajet en bus, taxi ou excursion, une journée ou une nuit, vent, baignade, médina et port. Conseils pratiques.
 
-30 décembre 2026 · 4 min de lecture
+2 janvier 2027 · 4 min de lecture
 
 [![Dromadaires dans le désert d'Agafay, l'Atlas en arrière-plan](https://moroccofanguide.com/img/agafay-500.jpg)](https://moroccofanguide.com/quad-agafay-marrakech/)
 
@@ -84,7 +84,7 @@ Marrakech
 
 Jardin Majorelle : billets sur le seul site officiel, horaires, musée YSL et musée berbère, meilleur créneau pour éviter la foule.
 
-30 décembre 2026 · 6 min de lecture
+2 janvier 2027 · 7 min de lecture
 
 [![La place Jemaa el-Fna à Marrakech en fin de journée](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/jemaa-el-fna/)
 
@@ -124,7 +124,7 @@ Conseils pratiques
 
 Combien coûte un café au Maroc ? 12 à 17 DH, un thé 8 à 15 DH, un petit taxi moins de 20 DH la course courte : les prix locaux réels, par un habitant.
 
-30 décembre 2026 · 3 min de lecture
+2 janvier 2027 · 4 min de lecture
 
 [![La place Jemaa el-Fna à Marrakech en fin de journée](https://moroccofanguide.com/img/jemaa-500.jpg)](https://moroccofanguide.com/marrakech-la-nuit-securite/)
 
